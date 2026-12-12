@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "path": "audit_summary.json",
+      "row_count": null,
+      "sha256": "6da755a27c23fcdba9c01f54fcfb61e7230060d7320642ac094349bd4cea5011",
+      "size_bytes": 23295,
+      "source": "src/build_audit.py",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "bronx_bin_audit.parquet",
+      "row_count": 3324,
+      "sha256": "92d30f3254e675973a71f941b864e368e4ee927446e896a19510259f958c4ed1",
+      "size_bytes": 518273,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "bronx_briefing.md",
+      "row_count": null,
+      "sha256": "e0bd73403a92edf61dcd8b4ac4ca57973154624cbb946bd3bd821712a6d5f0a0",
+      "size_bytes": 4742,
+      "source": "src/build_audit.py",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "bronx_campus_ledger.parquet",
+      "row_count": 1157,
+      "sha256": "b3f16fd273b86d9bd4b50a8a1c6c0664311e1f45c9133bfe1bae7a39ab016b0f",
+      "size_bytes": 93931,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "exclusion_ledger.parquet",
+      "row_count": 4899,
+      "sha256": "966f4d6f6931c2f44f13b61422b34fe68c4dc1b2c5c4ba7c73e8dc5529eca2ac",
+      "size_bytes": 708720,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "f00e9ffbbef7cf6a60034223cbde0fbbd08d6dd4f1f86dfff26137c1c637cbe9",
+      "size_bytes": 249,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "6d7d7aa7aa76107916ecc29ac00fe8a3b518ff3dd786665b10b20fee078c8a92",
+      "size_bytes": 2125,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "raw_profile.json",
+      "row_count": null,
+      "sha256": "3eec9af33612eb1b54ccd2f03b1bd20da14e8c2375881a4bb635ce10f60b45d1",
+      "size_bytes": 14448,
+      "source": "src/profile_raw.py",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    },
+    {
+      "path": "raw_profile.md",
+      "row_count": null,
+      "sha256": "87936d4c7ad882943b856a5854f9d00600f4d0ffee3c0a58b333631ed3bbb381",
+      "size_bytes": 4906,
+      "source": "src/profile_raw.py",
+      "utc_timestamp": "2026-12-11T21:27:34Z"
+    }
+  ],
+  "generated_utc": "2026-12-11T21:27:34Z",
+  "run_metadata": {
+    "raw_dir": "C:\\Users\\mcder\\.gemini\\antigravity\\scratch\\nyc-civic-audit\\data\\raw\\2026-12-11",
+    "raw_manifest_sha256": "13e849c163aa2e21f3a662d958db902456ff92479983b68c406447198b9a26ed",
+    "report_year": 2024
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

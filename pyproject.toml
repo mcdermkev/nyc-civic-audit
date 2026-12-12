@@ -1,0 +1,20 @@
+[project]
+name = "nyc-civic-audit"
+version = "0.1.0"
+description = "Reproducible, deterministic-first NYC Energy-Waste vs. Housing-Hazard civic audit (Bronx pilot)"
+readme = "EXPERIMENT_SPEC.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "duckdb==1.2.1",
+    "pyarrow==19.0.1",
+    "polars==1.24.0",
+    "httpx==0.28.1",
+    "openpyxl==3.1.5",
+    "scipy==1.15.2",
+    "numpy==2.2.3",
+    "pytest==8.3.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

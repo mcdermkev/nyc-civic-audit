@@ -1,0 +1,10 @@
+exclusion_reason,row_count
+included,3324
+campus_parent_or_child,995
+duplicate_bin_in_ll84,227
+missing_site_eui,134
+multi_bin_string,116
+pluto_multi_building_lot,46
+missing_pluto_match,38
+zero_or_missing_units,12
+implausible_site_eui_le0_or_gt1000,7

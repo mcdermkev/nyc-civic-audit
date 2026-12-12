@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "metadata": {
+        "actual_rows": 3406823,
+        "dataset_id": "wvxf-dwi5",
+        "expected_count": 3406823,
+        "source_url": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+        "where_clause": "boroid=2"
+      },
+      "path": "hpd_bronx.parquet",
+      "row_count": 3406823,
+      "sha256": "74d86af70a4c359d64291ae3c0374af8d5d0da764b969ed1773dda86bb03f37b",
+      "size_bytes": 150987258,
+      "source": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+      "utc_timestamp": "2026-12-11T21:26:03Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 26717,
+        "dataset_id": "5zyy-y8am",
+        "expected_count": 26717,
+        "source_url": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+        "where_clause": "upper(borough)='BRONX' OR nyc_borough_block_and_lot like '2%' OR nyc_building_identification like '2%'"
+      },
+      "path": "ll84_bronx.parquet",
+      "row_count": 26717,
+      "sha256": "ade20e9dafbf15aa1f05bf4817a6c3c6e7d5c813890f483daa7e16cb2debb6b9",
+      "size_bytes": 4276536,
+      "source": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "utc_timestamp": "2026-12-11T20:10:23Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 89384,
+        "dataset_id": "64uk-42ks",
+        "expected_count": 89384,
+        "source_url": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+        "where_clause": "borough='BX'"
+      },
+      "path": "pluto_bronx.parquet",
+      "row_count": 89384,
+      "sha256": "d1f594e6b98f4568e389223a323990f9184ba5246dfaa6db454eedb15ef6e593",
+      "size_bytes": 6104711,
+      "source": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+      "utc_timestamp": "2026-12-11T21:27:03Z"
+    }
+  ],
+  "generated_utc": "2026-12-11T21:27:03Z",
+  "run_metadata": {
+    "scope": "bronx",
+    "snapshot_date": "2026-12-11",
+    "socrata_base": "https://data.cityofnewyork.us/resource"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

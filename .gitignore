@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.parquet
+*.xlsx
+*.xls
+*.tmp
+data/raw/*
+!data/raw/*/
+data/raw/*/*
+!data/raw/*/manifest.json
+.DS_Store
+Thumbs.db
