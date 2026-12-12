@@ -1,0 +1,120 @@
+{
+  "entries": [
+    {
+      "path": "campus_entities.parquet",
+      "row_count": 61,
+      "sha256": "52a163cf35a1615e7252b707e5c1fb60b8d10b47a3294cf732ffdde97930db23",
+      "size_bytes": 12118,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "campus_entity_bins.parquet",
+      "row_count": 693,
+      "sha256": "9740238d6b89417fc1d3a197f3a9bd4b7ed373846a07aa8ea41c2a773eefb446",
+      "size_bytes": 3271,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "campus_profile.json",
+      "row_count": null,
+      "sha256": "bdea43d0352a1d6fd078a475a16cecfe5f73e5fc04b96e67d857e6394c128916",
+      "size_bytes": 3359,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "campus_profile.md",
+      "row_count": null,
+      "sha256": "3ef64285065ce37422f5dcb9874935c7c91831b3f28e95061cae50cb92f2abf2",
+      "size_bytes": 1444,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "2e40d77a34ce88af8c5f3650e9522eecc0a58699c194c0488a808ddcc62d0d79",
+      "size_bytes": 801,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "81306694b97d7fc083098b031662cb6c69e019a22920277a16320f7b365d0492",
+      "size_bytes": 242,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "3b3a9951b2f3e9847b208c44c90897e5a992c0bd801de899bd6d59cd74e60068",
+      "size_bytes": 6516,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "956a9b2452fd90903d8c7f86dbe18e7cc96dd9855f0836398ba93363ce794001",
+      "size_bytes": 286,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "52331554af96bc57186c6fe8f265e6d80b2c90a6e3c036c3defe16a65f64f9cd",
+      "size_bytes": 889,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "ce76f68558c44b4f686d5466511b8f9707f8e17626482fbda652d4a664a75dcd",
+      "size_bytes": 1978,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "7fd6ad12a8765f0ead5d102f7fa0753cc7aa0ec41786ce2a4e8cc3ac14c855cf",
+      "size_bytes": 3782,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "762247094fc3ce63ca86eba2643cb247298fca259f859e3d4eccf413bacbd4dc",
+      "size_bytes": 6494,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "0d0c1f5042fbc322d4a38cb5f403fd1da883d168f2e372378e2a1c31d2b9317f",
+      "size_bytes": 2247,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    },
+    {
+      "path": "rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "dc49d1e1998c51a086c69c7306b8faea01b7216d28ec631c3142308089a4f90f",
+      "size_bytes": 779,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:36Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:44:36Z",
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

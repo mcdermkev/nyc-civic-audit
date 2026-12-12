@@ -1,0 +1,207 @@
+{
+  "generated_utc": "2026-12-12T20:44:35Z",
+  "meter_enum_total_buildings": 71,
+  "meter_enumeration": [
+    {
+      "metered_areas_energy": "Whole Property",
+      "estimated_data_flag_elec": "No",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 53,
+      "median_electric_eui": 15.92
+    },
+    {
+      "metered_areas_energy": "Whole Property",
+      "estimated_data_flag_elec": "Yes",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 18,
+      "median_electric_eui": 19.98
+    }
+  ],
+  "whole_building_rule": "metered_areas_energy == 'Whole Property' AND electric_eui_2024 > 0 AND estimated_data_flag_elec == 'No' AND alert_lt_12m == 'Ok' AND alert_gaps == 'Ok' AND alert_no_meters == 'Ok'",
+  "electric_subset_comparisons": [
+    {
+      "subset": "full_sample",
+      "n_all": 71,
+      "n_pre1940": 11,
+      "all_eras": {
+        "label": "full_sample_all",
+        "insufficient_n": false,
+        "n_top": 8,
+        "n_iqr": 35,
+        "top_median": 0.0,
+        "iqr_median": 0.041666666666666664,
+        "top_mean": 0.07598543372249694,
+        "iqr_mean": 0.1783404198555238,
+        "rate_ratio_mean": 0.42606961329379994,
+        "mann_whitney_p": 0.23959785315121507,
+        "permutation_p": 0.42795720427957207
+      },
+      "pre1940": {
+        "label": "full_sample_pre1940",
+        "insufficient_n": false,
+        "n_top": 2,
+        "n_iqr": 5,
+        "top_median": 1.127906976744186,
+        "iqr_median": 0.13157894736842105,
+        "top_mean": 1.127906976744186,
+        "iqr_mean": 0.23976007981117844,
+        "rate_ratio_mean": 4.704315153850725,
+        "mann_whitney_p": 1.0,
+        "permutation_p": 0.27977202279772023
+      }
+    },
+    {
+      "subset": "whole_bldg_incl_estimated",
+      "n_all": 71,
+      "n_pre1940": 11,
+      "all_eras": {
+        "label": "whole_bldg_incl_estimated_all",
+        "insufficient_n": false,
+        "n_top": 8,
+        "n_iqr": 35,
+        "top_median": 0.0,
+        "iqr_median": 0.041666666666666664,
+        "top_mean": 0.07598543372249694,
+        "iqr_mean": 0.1783404198555238,
+        "rate_ratio_mean": 0.42606961329379994,
+        "mann_whitney_p": 0.23959785315121507,
+        "permutation_p": 0.42795720427957207
+      },
+      "pre1940": {
+        "label": "whole_bldg_incl_estimated_pre1940",
+        "insufficient_n": false,
+        "n_top": 2,
+        "n_iqr": 5,
+        "top_median": 1.127906976744186,
+        "iqr_median": 0.13157894736842105,
+        "top_mean": 1.127906976744186,
+        "iqr_mean": 0.23976007981117844,
+        "rate_ratio_mean": 4.704315153850725,
+        "mann_whitney_p": 1.0,
+        "permutation_p": 0.27977202279772023
+      }
+    },
+    {
+      "subset": "whole_bldg_elec_strict",
+      "n_all": 53,
+      "n_pre1940": 9,
+      "all_eras": {
+        "label": "whole_bldg_elec_strict_all",
+        "insufficient_n": false,
+        "n_top": 6,
+        "n_iqr": 27,
+        "top_median": 0.08397239263803681,
+        "iqr_median": 0.05,
+        "top_mean": 0.1532459495187215,
+        "iqr_mean": 0.20629492656526646,
+        "rate_ratio_mean": 0.7428488527091256,
+        "mann_whitney_p": 0.7778925236432211,
+        "permutation_p": 0.7612238776122388
+      },
+      "pre1940": {
+        "label": "whole_bldg_elec_strict_pre1940",
+        "insufficient_n": true,
+        "n": 9
+      }
+    },
+    {
+      "subset": "whole_bldg_agg_meter_ge2",
+      "n_all": 0,
+      "n_pre1940": 0,
+      "all_eras": {
+        "label": "whole_bldg_agg_meter_ge2_all",
+        "insufficient_n": true,
+        "n": 0
+      },
+      "pre1940": {
+        "label": "whole_bldg_agg_meter_ge2_pre1940",
+        "insufficient_n": true,
+        "n": 0
+      }
+    }
+  ],
+  "nonthermal_decomposition_pre1940": {
+    "total_nonthermal_open_class_c": 138,
+    "buckets": [
+      {
+        "bucket": "lead",
+        "total_open_class_c": 26,
+        "top_mean_per_unit": 0.047619047619047616,
+        "iqr_mean_per_unit": 0.003883495145631068,
+        "top_median_per_unit": 0.047619047619047616,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 12.261904761904761,
+        "mann_whitney_p": 0.46871658244620706,
+        "permutation_p": 0.28577142285771423
+      },
+      {
+        "bucket": "pest",
+        "total_open_class_c": 40,
+        "top_mean_per_unit": 0.13095238095238096,
+        "iqr_mean_per_unit": 0.04301977408879032,
+        "top_median_per_unit": 0.13095238095238096,
+        "iqr_median_per_unit": 0.009708737864077669,
+        "rate_ratio_mean": 3.044004384637233,
+        "mann_whitney_p": 0.8407304470798855,
+        "permutation_p": 0.5634436556344365
+      },
+      {
+        "bucket": "plaster_ceiling",
+        "total_open_class_c": 46,
+        "top_mean_per_unit": 0.0,
+        "iqr_mean_per_unit": 0.213953488372093,
+        "top_median_per_unit": 0.0,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 0.0,
+        "mann_whitney_p": 0.7518296340458492,
+        "permutation_p": 1.0
+      },
+      {
+        "bucket": "doors",
+        "total_open_class_c": 19,
+        "top_mean_per_unit": 0.08206686930091185,
+        "iqr_mean_per_unit": 0.0037383177570093455,
+        "top_median_per_unit": 0.08206686930091185,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 21.952887537993924,
+        "mann_whitney_p": 0.054483410485087085,
+        "permutation_p": 0.0443955604439556
+      },
+      {
+        "bucket": "other_non_thermal",
+        "total_open_class_c": 7,
+        "top_mean_per_unit": 0.03571428571428571,
+        "iqr_mean_per_unit": 0.011764705882352941,
+        "top_median_per_unit": 0.03571428571428571,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 3.0357142857142856,
+        "mann_whitney_p": 0.46871658244620706,
+        "permutation_p": 0.7657234276572342
+      }
+    ],
+    "top_orders_in_other_non_thermal": [
+      {
+        "ordernumber": "510",
+        "n": 3
+      },
+      {
+        "ordernumber": "790",
+        "n": 2
+      },
+      {
+        "ordernumber": "791",
+        "n": 1
+      },
+      {
+        "ordernumber": "512",
+        "n": 1
+      }
+    ]
+  }
+}

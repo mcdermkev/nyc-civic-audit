@@ -1,0 +1,247 @@
+{
+  "generated_utc": "2026-12-12T20:29:55Z",
+  "reconciliation": {
+    "total_cbl_ll84_nonfilers": 2778,
+    "single_bldg_mf_3plus": 568,
+    "campus_multibldg": 1745,
+    "other_non_mf_non_campus": 465
+  },
+  "pre1940_178_verification": {
+    "total_pre1940_nonfilers": 150,
+    "original_mean_class_c_per_unit": 0.4426848331769863,
+    "breakdown": [
+      {
+        "delinquency_class": "truly_delinquent",
+        "n_buildings": 82,
+        "total_units": 3472,
+        "total_open_class_c": "1481",
+        "mean_class_c_per_unit": 0.5251994242786548,
+        "median_class_c_per_unit": 0.33863275039745633,
+        "hpd_registered_n": 80
+      },
+      {
+        "delinquency_class": "inactive",
+        "n_buildings": 46,
+        "total_units": 2013,
+        "total_open_class_c": "595",
+        "mean_class_c_per_unit": 0.2925763158634339,
+        "median_class_c_per_unit": 0.0,
+        "hpd_registered_n": 5
+      },
+      {
+        "delinquency_class": "filed_under_alias",
+        "n_buildings": 13,
+        "total_units": 537,
+        "total_open_class_c": "72",
+        "mean_class_c_per_unit": 0.13818891836133215,
+        "median_class_c_per_unit": 0.0,
+        "hpd_registered_n": 3
+      },
+      {
+        "delinquency_class": "exempt_disputed",
+        "n_buildings": 9,
+        "total_units": 260,
+        "total_open_class_c": "304",
+        "mean_class_c_per_unit": 0.8979339685869978,
+        "median_class_c_per_unit": 0.0,
+        "hpd_registered_n": 4
+      }
+    ],
+    "truly_delinquent_vs_iqr": {
+      "label": "truly_delinq_vs_iqr_pre1940",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 82,
+        "median": 0.33863275039745633,
+        "iqr": 0.5264846041055719,
+        "mean": 0.5251994242786547,
+        "total_events": 1481,
+        "total_units": 3472
+      },
+      "group_b": {
+        "n": 1056,
+        "median": 0.14710382513661202,
+        "iqr": 0.3277777777777778,
+        "mean": 0.2727371110851845,
+        "total_events": 14036,
+        "total_units": 55429
+      },
+      "rate_ratio_mean": 1.9256617560732987,
+      "mann_whitney_u": 57005.5,
+      "mann_whitney_p": 1.6578521403776281e-06,
+      "permutation_p": 9.999000099990002e-05
+    },
+    "truly_delinquent_vs_top_decile": {
+      "label": "truly_delinq_vs_top_pre1940",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 82,
+        "median": 0.33863275039745633,
+        "iqr": 0.5264846041055719,
+        "mean": 0.5251994242786547,
+        "total_events": 1481,
+        "total_units": 3472
+      },
+      "group_b": {
+        "n": 213,
+        "median": 0.2857142857142857,
+        "iqr": 0.477088948787062,
+        "mean": 0.4323196197743463,
+        "total_events": 4117,
+        "total_units": 9215
+      },
+      "rate_ratio_mean": 1.2148405953742927,
+      "mann_whitney_u": 9392.0,
+      "mann_whitney_p": 0.31555686138200756,
+      "permutation_p": 0.2094790520947905
+    }
+  },
+  "nonfilers_1980_plus_276_profile": {
+    "total_1980_plus": 390,
+    "breakdown": [
+      {
+        "profile_bucket": "first_year_construction_lag_2024_plus",
+        "n_buildings": 163,
+        "mean_class_c_per_unit": 0.005190187563495581,
+        "hpd_registered_n": 94,
+        "filed_cy2025_n": 86
+      },
+      {
+        "profile_bucket": "filed_under_alias_bbl",
+        "n_buildings": 100,
+        "mean_class_c_per_unit": 0.006534000001691301,
+        "hpd_registered_n": 11,
+        "filed_cy2025_n": 100
+      },
+      {
+        "profile_bucket": "recent_build_2020_2023",
+        "n_buildings": 97,
+        "mean_class_c_per_unit": 0.0015323117455675953,
+        "hpd_registered_n": 52,
+        "filed_cy2025_n": 67
+      },
+      {
+        "profile_bucket": "condo_or_coop",
+        "n_buildings": 16,
+        "mean_class_c_per_unit": 0.1192102658499102,
+        "hpd_registered_n": 14,
+        "filed_cy2025_n": 13
+      },
+      {
+        "profile_bucket": "other_1980_plus_nonfiler",
+        "n_buildings": 12,
+        "mean_class_c_per_unit": 0.03560771319917661,
+        "hpd_registered_n": 6,
+        "filed_cy2025_n": 5
+      },
+      {
+        "profile_bucket": "public_or_institutional",
+        "n_buildings": 2,
+        "mean_class_c_per_unit": 0.03260869565217391,
+        "hpd_registered_n": 2,
+        "filed_cy2025_n": 2
+      }
+    ]
+  },
+  "nonfilers_159_other_profile": {
+    "total_other": 465,
+    "breakdown": [
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_E",
+        "n_bins": 78,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 27
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_W",
+        "n_bins": 71,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 32
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_O",
+        "n_bins": 57,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 16
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_other",
+        "n_bins": 54,
+        "total_open_class_c": "13",
+        "bbl_in_ll84_cy2024": 3
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_I",
+        "n_bins": 43,
+        "total_open_class_c": "1",
+        "bbl_in_ll84_cy2024": 34
+      },
+      {
+        "other_bucket": "no_pluto_match",
+        "n_bins": 31,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 8
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_M",
+        "n_bins": 28,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 3
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_K",
+        "n_bins": 25,
+        "total_open_class_c": "2",
+        "bbl_in_ll84_cy2024": 10
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_F",
+        "n_bins": 22,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 1
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_H",
+        "n_bins": 15,
+        "total_open_class_c": "21",
+        "bbl_in_ll84_cy2024": 3
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_G",
+        "n_bins": 12,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 2
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_Y",
+        "n_bins": 10,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 7
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_P",
+        "n_bins": 9,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 6
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_condo_comm_R",
+        "n_bins": 6,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 0
+      },
+      {
+        "other_bucket": "single_bldg_1_or_2_units",
+        "n_bins": 2,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 0
+      },
+      {
+        "other_bucket": "pluto_numbldgs_0_vacant_or_unbuilt",
+        "n_bins": 2,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "generated_utc": "2026-12-12T20:20:00Z",
+  "reconciliation": {
+    "total_cbl_ll84_nonfilers": 3397,
+    "single_bldg_mf_3plus": 281,
+    "campus_multibldg": 2714,
+    "other_non_mf_non_campus": 402
+  },
+  "pre1940_178_verification": {
+    "total_pre1940_nonfilers": 44,
+    "original_mean_class_c_per_unit": 0.5927904298887543,
+    "breakdown": [
+      {
+        "delinquency_class": "truly_delinquent",
+        "n_buildings": 35,
+        "total_units": 1747,
+        "total_open_class_c": "1029",
+        "mean_class_c_per_unit": 0.7452222547172911,
+        "median_class_c_per_unit": 0.2619047619047619,
+        "hpd_registered_n": 34
+      },
+      {
+        "delinquency_class": "filed_under_alias",
+        "n_buildings": 9,
+        "total_units": 2387,
+        "total_open_class_c": "0",
+        "mean_class_c_per_unit": 0.0,
+        "median_class_c_per_unit": 0.0,
+        "hpd_registered_n": 1
+      }
+    ],
+    "truly_delinquent_vs_iqr": {
+      "label": "truly_delinq_vs_iqr_pre1940",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 35,
+        "median": 0.2619047619047619,
+        "iqr": 0.5522727272727274,
+        "mean": 0.7452222547172913,
+        "total_events": 1029,
+        "total_units": 1747
+      },
+      "group_b": {
+        "n": 346,
+        "median": 0.07086680053547523,
+        "iqr": 0.1964591900192913,
+        "mean": 0.17723402870825997,
+        "total_events": 3514,
+        "total_units": 21412
+      },
+      "rate_ratio_mean": 4.204735739229745,
+      "mann_whitney_u": 8190.0,
+      "mann_whitney_p": 0.0005387246528330526,
+      "permutation_p": 9.999000099990002e-05
+    },
+    "truly_delinquent_vs_top_decile": {
+      "label": "truly_delinq_vs_top_pre1940",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 35,
+        "median": 0.2619047619047619,
+        "iqr": 0.5522727272727274,
+        "mean": 0.7452222547172913,
+        "total_events": 1029,
+        "total_units": 1747
+      },
+      "group_b": {
+        "n": 70,
+        "median": 0.1644914849594143,
+        "iqr": 0.2865570987224805,
+        "mean": 0.2715352845055123,
+        "total_events": 963,
+        "total_units": 3640
+      },
+      "rate_ratio_mean": 2.7444766748247886,
+      "mann_whitney_u": 1447.0,
+      "mann_whitney_p": 0.13169493850481456,
+      "permutation_p": 0.006399360063993601
+    }
+  },
+  "nonfilers_1980_plus_276_profile": {
+    "total_1980_plus": 208,
+    "breakdown": [
+      {
+        "profile_bucket": "first_year_construction_lag_2024_plus",
+        "n_buildings": 81,
+        "mean_class_c_per_unit": 0.006213977947803833,
+        "hpd_registered_n": 38,
+        "filed_cy2025_n": 35
+      },
+      {
+        "profile_bucket": "recent_build_2020_2023",
+        "n_buildings": 69,
+        "mean_class_c_per_unit": 0.005696401867285781,
+        "hpd_registered_n": 29,
+        "filed_cy2025_n": 51
+      },
+      {
+        "profile_bucket": "condo_or_coop",
+        "n_buildings": 29,
+        "mean_class_c_per_unit": 0.08162170074966953,
+        "hpd_registered_n": 22,
+        "filed_cy2025_n": 18
+      },
+      {
+        "profile_bucket": "filed_under_alias_bbl",
+        "n_buildings": 18,
+        "mean_class_c_per_unit": 0.0,
+        "hpd_registered_n": 3,
+        "filed_cy2025_n": 17
+      },
+      {
+        "profile_bucket": "other_1980_plus_nonfiler",
+        "n_buildings": 9,
+        "mean_class_c_per_unit": 0.05925925925925926,
+        "hpd_registered_n": 4,
+        "filed_cy2025_n": 3
+      },
+      {
+        "profile_bucket": "public_or_institutional",
+        "n_buildings": 2,
+        "mean_class_c_per_unit": 0.027777777777777776,
+        "hpd_registered_n": 1,
+        "filed_cy2025_n": 2
+      }
+    ]
+  },
+  "nonfilers_159_other_profile": {
+    "total_other": 402,
+    "breakdown": [
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_W",
+        "n_bins": 109,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 77
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_E",
+        "n_bins": 66,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 20
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_other",
+        "n_bins": 46,
+        "total_open_class_c": "1",
+        "bbl_in_ll84_cy2024": 4
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_O",
+        "n_bins": 32,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 4
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_F",
+        "n_bins": 24,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 2
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_H",
+        "n_bins": 24,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 7
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_K",
+        "n_bins": 20,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 5
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_M",
+        "n_bins": 15,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 6
+      },
+      {
+        "other_bucket": "no_pluto_match",
+        "n_bins": 14,
+        "total_open_class_c": "9",
+        "bbl_in_ll84_cy2024": 3
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_G",
+        "n_bins": 14,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 3
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_Y",
+        "n_bins": 13,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 2
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_I",
+        "n_bins": 11,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 4
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_condo_comm_R",
+        "n_bins": 6,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 0
+      },
+      {
+        "other_bucket": "single_bldg_0_res_units_nonres_P",
+        "n_bins": 5,
+        "total_open_class_c": "0",
+        "bbl_in_ll84_cy2024": 1
+      },
+      {
+        "other_bucket": "single_bldg_1_or_2_units",
+        "n_bins": 3,
+        "total_open_class_c": "1",
+        "bbl_in_ll84_cy2024": 0
+      }
+    ]
+  }
+}

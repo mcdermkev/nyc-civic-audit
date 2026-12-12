@@ -1,0 +1,403 @@
+bin_7,bbl_10,pluto_address,pluto_bldgclass,pluto_ownertype,pluto_numbldgs,pluto_unitsres,open_class_c,ll97_pathway_col_d,other_bucket
+4548474,4007520001,50-01 31 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4565232,4097610018,89-35 162 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4570560,4107560001,91-37 222 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4571266,4132220001,135-21 136 AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4591959,4116070001,126-12 109 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4595486,4007820001,43-02 DITMARS BOULEVARD,K6,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4607500,4013520009,,,,,,0,0,no_pluto_match
+4607792,4028030023,74-02 GRAND AVENUE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4620242,4097607502,89-17 161ST STREET,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4623141,4011920048,53-16 NORTHERN BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4623258,4008420008,23-35 29 STREET,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+4800517,4003620009,37-25 12 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4869133,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4005002,4004140023,41-02 CRESCENT STREET,H2,"",1,1,0,0,single_bldg_1_or_2_units
+4100713,4043180001,29-05 120 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4231215,4107890250,219-38 JAMAICA AVENUE,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4231693,4108350028,208-22 JAMAICA AVENUE,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4261852,4120590034,142-82 ROCKAWAY BOULEVARD,M1,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+4430189,4007770001,18-01 45 STREET,F2,C,1,0,0,0,single_bldg_0_res_units_nonres_F
+4438978,4153130485,196 CROSS BAY BOULEVARD,W3,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4443923,4051650001,56-45 MAIN STREET,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+4467569,4065170250,152-50 MELBOURNE AVENUE,W6,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4467650,4113760023,78-15 LINDEN BOULEVARD,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+4529512,4129730001,233-15 MERRICK BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4000537,4000700029,50-22 23 STREET,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4001548,4001520001,46-27 GREENPOINT AVENUE,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4003600,4003010024,52-16 34 STREET,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4004741,4003920001,39-47 21 STREET,F5,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4056450,4024500001,75-28 QUEENS BOULEVARD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4058957,4026020030,58-41 47 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4079979,4033450020,119-17 UNION TURNPIKE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4111862,4049430001,32-17 COLLEGE POINT BLVD,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4112123,4049580038,135-27 NORTHERN BOULEVARD,J9,"",1,0,0,0,single_bldg_0_res_units_other
+4129769,4057840100,19-01 UTOPIA PARKWAY,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4154960,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4197032,4093810044,94-06 104 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4283770,4131930170,227-15 NORTH CONDUIT AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4312876,4003800001,33-01 NORTHERN BOULEVARD,O2,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+4438607,4093810044,94-06 104 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438646,4095250040,102-05 ROCKAWAY BOULEVARD,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4443924,4051650001,56-45 MAIN STREET,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+4458193,4155290143,1400 BRUNSWICK AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4541855,4004400001,43-10 23 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4543052,4000680150,24-00 NEWTOWN CREEK,Z9,X,1,0,0,0,single_bldg_0_res_units_other
+4003102,4002140021,36-20 NORTHERN BOULEVARD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4003537,4002800005,47-57 48 AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4005017,4004160010,27-01 QUEENS PLAZA NORTH,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4006436,4005620001,24-02 34 AVENUE,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4052771,4022650090,75-24 GRAND CENTRAL PKWY,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4091324,4037500400,JACKIE ROBINSON PKWY,Z8,X,1,0,0,0,single_bldg_0_res_units_other
+4096962,4039980001,123-15 14 AVENUE,W2,O,1,0,0,4,single_bldg_0_res_units_nonres_W
+4111993,4049490075,PRINCE STREET,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4154958,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4208741,4097490036,84-35 152 STREET,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4436636,4000980009,47-07 PEARSON PLACE,E1,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4436656,4001150187,47-50 30 STREET,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4436809,4004360021,23-10 43 AVENUE,O2,O,1,0,0,0,single_bldg_0_res_units_nonres_O
+4437201,4017050001,111-10 ASTORIA BOULEVARD,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4437310,4019540037,107-01 OTIS AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4437467,4026100336,55-15 GRAND AVENUE,G9,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4441115,4016130017,96-18 43 AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4525516,4095400002,101-01 ROCKAWAY BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4529056,4155540049,10-45 BEACH 9 STREET,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4539717,4060440001,208-32 32 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4539780,4094770001,131-10 97 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4541744,4003130001,33-26 VERNON BOULEVARD,K8,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4545816,4008420008,23-35 29 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4557767,4025850064,56-24 58 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4591957,4116070001,126-12 109 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4596213,4004730553,38-75 11 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4538636,4050760043,131-01 FOWLER AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4539970,4006190014,31-21 NEWTOWN AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4540395,4040470001,112-20 14 AVENUE,F9,X,1,0,0,0,single_bldg_0_res_units_nonres_F
+4543051,4000680150,24-00 NEWTOWN CREEK,Z9,X,1,0,0,0,single_bldg_0_res_units_other
+4590235,4092260057,86-02 114 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4545815,4008420008,23-35 29 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4580377,4053280001,153-33 SANFORD AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4591029,4104470007,191-02 90 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4591030,4104470007,191-02 90 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4623736,4101180034,160-13 LIBERTY AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4625057,4024530042,,,,,,0,0,no_pluto_match
+4625775,4017870020,123-01 ROOSEVELT AVENUE,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4829093,4127000074,134-31 MONTAUK STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4869138,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4014851,4007740001,46-01 20 AVENUE,M9,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+4038418,4015367504,45-20 83 ST,RA,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4202057,4095250040,102-05 ROCKAWAY BOULEVARD,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4206389,4096250013,139-30 QUEENS BOULEVARD,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4215611,4100990052,94-40 BEAVER ROAD,W6,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4441258,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4458250,4026110130,50-00 GRAND AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4538647,4006440045,34-37 36 STREET,J6,C,1,0,0,0,single_bldg_0_res_units_other
+4539721,4068580050,160-20 GOETHALS AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4548634,4017140018,99-01 34 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4563687,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4003538,4002800017,31-28 31 PLACE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+4004859,4004020001,30-19 NORTHERN BOULEVARD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4013205,4007260001,47-07 BROADWAY,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4099377,4041910094,143-10 20 AVENUE,I6,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+4111995,4049490075,PRINCE STREET,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4112007,4049500018,33-37 FARRINGTON STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4154963,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4196379,4093410001,133-02 JAMAICA AVENUE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4441257,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4442229,4096980027,139-01 HILLSIDE AVENUE,G8,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4442413,4026020035,58-35 47 STREET,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4447289,4050760075,131-22 AVERY AVENUE,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4540004,4015000100,78-00 BROADWAY,G1,C,1,0,0,4,single_bldg_0_res_units_nonres_G
+4543053,4000680150,24-00 NEWTOWN CREEK,Z9,X,1,0,0,0,single_bldg_0_res_units_other
+4543054,4000680150,24-00 NEWTOWN CREEK,Z9,X,1,0,0,0,single_bldg_0_res_units_other
+4545554,4012920006,37-02 82 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4547164,4016410001,102-05 DITMAS BOULEVARD,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4549463,4022840006,46-02 47 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4551451,4088340001,74-01 JAMAICA AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4003187,4002250021,45-15 36 STREET,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4045026,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4095048,4038860837,96-10 METROPOLITAN AVENUE,I5,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+4115669,4051340008,41-01 MAIN STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+4154959,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4430537,4156360001,19-04 PLAINVIEW AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+4433111,4150000001,144-63 153 PLACE,Y6,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4435560,4035610001,17-15 WEIRFIELD STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4436637,4000980009,47-07 PEARSON PLACE,E1,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4437680,4033930049,10 WOODWARD AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4442260,4103430033,180-34 LIBERTY AVENUE,G2,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+4442286,4124940008,130-35 MERRICK BOULEVARD,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4464081,4102150001,92-07 175 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4519585,4010640002,86-01 23 AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4521054,4026570060,59-41 MAURICE AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4539800,4158400001,3-02 BEACH 49 STREET,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4005427,4004880011,5-41 44 DRIVE,Y8,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+4005786,4005220001,12-01 34 AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4028697,4012470041,33-55 74 STREET,W1,O,1,0,0,4,single_bldg_0_res_units_nonres_W
+4028772,4012520001,33-34 80 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4058931,4025750160,49-29 MASPETH AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4080427,4033760015,19-40 FLUSHING AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4195982,4093300008,120-20 JAMAICA AVENUE,F4,O,1,0,0,,single_bldg_0_res_units_nonres_F
+4235262,4109750029,199-01 113 AVENUE,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4303901,4161860036,140 BEACH 114 STREET,I6,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+4436700,4002830001,30-15 48TH AVENUE,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4436726,4003130001,33-26 VERNON BOULEVARD,K8,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4438183,4053280001,153-33 SANFORD AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438310,4071280002,61-00 FRANCIS LEWIS BLVD,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438988,4155050001,13-11 VIRGINIA STREET,I6,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+4445297,4015920072,94-43 43 AVENUE,Y2,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4529295,4161120001,245 BEACH CHANNEL DRIVE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4545817,4008420008,23-35 29 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4563196,4095400002,101-01 ROCKAWAY BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4003673,4003070033,33-49 GREENPOINT AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4004973,4004100046,21-05 41 AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4005252,4004510001,9-21 44 ROAD,O5,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+4092427,4038040091,70-30 80 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4097658,4040350001,114-01 14 AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4100712,4043170001,121-16 28 AVENUE,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4141874,4065170200,152-45 MELBOURNE AVENUE,W5,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4213968,4099940031,90-75 SUTPHIN BOULEVARD,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4217620,4102170001,168-02 93 AVENUE,Y4,X,1,0,0,0,single_bldg_0_res_units_nonres_Y
+4436635,4000980009,47-07 PEARSON PLACE,E1,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4437088,4011920048,53-16 NORTHERN BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4437832,4035610001,17-15 WEIRFIELD STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4440874,4014300006,82-06 NORTHERN BOULEVARD,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4445749,4072770001,189-10 GRAND CENTRAL PKWY,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4462248,4101520066,92-90 165 STREET,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4507300,4113760023,78-15 LINDEN BOULEVARD,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+4541684,4033600001,82-37 KEW GARDENS ROAD,W1,O,1,0,0,,single_bldg_0_res_units_nonres_W
+4561400,4019710001,113-10 HORACE HARDING EXPRE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4568191,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4594438,4141680016,98-01 99 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4000465,4000550001,46-02 21 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+4005293,4004600005,10-01 43 AVENUE,F5,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4026074,4011590001,32-01 57 STREET,F1,X,1,0,0,3,single_bldg_0_res_units_nonres_F
+4027219,4011910001,34-20 65 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4059024,4026110480,47-05 METROPOLITAN AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4059717,4026570028,58-80 BORDEN AVENUE,F1,P,1,0,0,0,single_bldg_0_res_units_nonres_F
+4129658,4057750100,201-10 CROSS ISLAND PARKWAY,Q1,C,1,0,0,,single_bldg_0_res_units_other
+4215630,4101040043,94-24 GUY R BREWER BLVD,W6,P,1,0,0,0,single_bldg_0_res_units_nonres_W
+4231691,4108350028,208-22 JAMAICA AVENUE,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4307280,4010270025,71-01 25 AVENUE,K8,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4314626,4026110130,50-00 GRAND AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4438645,4095250040,102-05 ROCKAWAY BOULEVARD,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4441255,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4527682,4123850062,120-65 BEDELL STREET,E9,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4000746,4001000012,25-11 49 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4005080,4004290003,42-61 24TH STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4042319,4017050001,111-10 ASTORIA BOULEVARD,W1,O,1,0,0,4,single_bldg_0_res_units_nonres_W
+4058955,4026020001,48-05 GRAND AVENUE,G1,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+4111994,4049490075,PRINCE STREET,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4195978,4093290061,87-71 LEFFERTS BOULEVARD,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4231692,4108350028,208-22 JAMAICA AVENUE,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4440276,4024230001,67-25 51 ROAD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4458182,4123410031,166-01 116 AVENUE,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+4526582,4108130005,222-22 JAMAICA AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4567028,4129270028,218-02 132 AVENUE,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+4596115,4155840016,621 BEACH 9 STREET,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4617247,4142600070,181-25 EASTERN ROAD,G9,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+4543121,4010710050,94-01 23 AVENUE,G9,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4552510,4012390001,54-25 SKILLMAN AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4584482,4101640041,104-01 165 STREET,T9,X,1,0,0,0,single_bldg_0_res_units_other
+4610342,4033930062,18-51 FLUSHING AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4624506,4024920141,52-35 74 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4812713,4119000120,132-11 NASSAU BOULEVARD,Y9,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4840858,4043810001,125-12 31 AVENUE,E1,"",1,0,0,4,single_bldg_0_res_units_nonres_E
+4869128,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869131,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4022512,4010160565,24-25 BKLYN QUEENS EXPWY,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4152168,4070210075,81-50C UTOPIA PARKWAY,W6,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4267048,4123270008,114-33 GUY R BREWER BLVD,G1,P,1,0,0,0,single_bldg_0_res_units_nonres_G
+4438311,4071280002,61-00 FRANCIS LEWIS BLVD,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438647,4095250040,102-05 ROCKAWAY BOULEVARD,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4451048,4100970020,153-20 JAMAICA AVENUE,O3,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+4539778,4094770001,131-10 97 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4541328,4099820022,139-05 ARCHER AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4564900,4117140100,116-30 122 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4609192,4033760001,19-06 FLUSHING AVENUE,E9,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4000816,4001190085,37-20 WOODSIDE AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4003674,4003070033,33-49 GREENPOINT AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4003826,4003230014,34-25 VERNON BOULEVARD,I9,X,1,0,0,2,single_bldg_0_res_units_nonres_I
+4003958,4003300019,10-06 35 AVENUE,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4007961,4006020037,36-08 34 STREET,F4,X,1,0,0,0,single_bldg_0_res_units_nonres_F
+4009512,4006350001,35-15 37 AVENUE,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4017508,4008420077,23-18 31 STREET,O7,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4085363,4035400025,15-40 COVERT STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4124572,4055200050,196-19 44 AVENUE,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4134304,4060300040,203-05 32 AVENUE,P5,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+4214025,4100010001,95-04 149 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4245798,4113760023,78-15 LINDEN BOULEVARD,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+4245800,4113760023,78-15 LINDEN BOULEVARD,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+4307212,4004290003,42-61 24TH STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4310962,4138950065,248-29 ROCKAWAY BOULEVARD,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4437389,4024230001,67-25 51 ROAD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4439254,4016130017,96-18 43 AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4445074,4004750019,38-37 9 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4467567,4065170050,65-32 KISSENA BOULEVARD,W6,O,1,0,0,,single_bldg_0_res_units_nonres_W
+4490525,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4524054,4072020036,185-23 UNION TURNPIKE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4524192,4075020011,50-35 CLOVERDALE BOULEVARD,M1,X,1,0,0,,single_bldg_0_res_units_nonres_M
+4532189,4004240029,42-24 CRESCENT STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4539779,4094770001,131-10 97 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4541801,4003600007,37-31 10 STREET,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4550167,4002920027,29-10 HUNTERS POINT AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4571265,4132220001,135-21 136 AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4004571,4003780001,36-01 NORTHERN BOULEVARD,G8,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4004582,4003810005,38-11 32ND STREET,V1,"",1,0,0,0,single_bldg_0_res_units_other
+4022505,4010160125,62-05 30TH AVENUE,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4045040,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4053651,4023250032,64-06 QUEENS BOULEVARD,H3,"",1,1,0,0,single_bldg_1_or_2_units
+4085359,4035390027,15-39 COVERT STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4135930,4061160015,34-01 BELL BOULEVARD,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4238357,4110670040,195-05 LINDEN BOULEVARD,W3,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4257662,4119000120,132-11 NASSAU BOULEVARD,Y9,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4298172,4155540049,10-45 BEACH 9 STREET,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4437165,4016000061,45-10 94 STREET,W1,P,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438312,4071280002,61-00 FRANCIS LEWIS BLVD,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4438790,4103430047,182-20 LIBERTY AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4440091,4093750272,131-11 ATLANTIC AVENUE,F2,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4451171,4107890235,218-63 97 AVENUE,P9,"",1,0,0,0,single_bldg_0_res_units_nonres_P
+4522916,4049630200,36-30 COLLEGE POINT BLVD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4533202,4033609001,,,,,,9,0,no_pluto_match
+4537954,4033760001,19-06 FLUSHING AVENUE,E9,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4541667,4003670023,24-14 37 AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4549462,4022840006,46-02 47 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4563205,4095400002,101-01 ROCKAWAY BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4581796,4067260070,159-01 59 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4009607,4006410009,35-01 37 STREET,J8,"",1,0,0,0,single_bldg_0_res_units_other
+4010273,4006540054,STEINWAY STREET,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4017507,4008420077,23-18 31 STREET,O7,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4048317,4019650015,108-25 HORACE HARDING EXPWY,N2,"",1,1,1,0,single_bldg_1_or_2_units
+4092620,4038100435,83-24 72 DRIVE,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4111934,4049460128,33-34 PRINCE STREET,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4113548,4050190011,136-12 ROOSEVELT AVENUE,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4311969,4017220005,107-12 NORTHERN BOULEVARD,P5,C,1,0,0,,single_bldg_0_res_units_nonres_P
+4437470,4026110001,46-25 METROPOLITAN AVENUE,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4440275,4024230001,67-25 51 ROAD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4444189,4035610001,17-15 WEIRFIELD STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4467570,4065170200,152-45 MELBOURNE AVENUE,W5,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4518921,4004750026,38-21 9 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4530494,4080820285,40-00 235 STREET,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4536567,4101190028,105-08 GUY R BREWER BLVD,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4544184,4026100118,51-09 GRAND AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4567284,4026710001,57-45 RUST STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4590789,4018370001,86-01 51 AVENUE,P8,C,1,0,0,4,single_bldg_0_res_units_nonres_P
+4616618,4006540054,STEINWAY STREET,M9,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4617223,4016340201,100-33 DITMARS BOULVARD,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4623452,4099920027,143-06 94 AVENUE,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4624256,4098160039,165-15 88TH AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4624489,4050100028,,,,,,0,0,no_pluto_match
+4817664,4158610035,1-80 BEACH 35 STREET,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4004872,4004030009,29-27 QUEENS PLAZA NORTH,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4025258,4011340019,57-06 31 AVENUE,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4058996,4026100412,58-3O 57 STREET,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4077468,4032347501,69-30 AUSTIN STREET,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4087482,4036090001,63-57 FRESH POND ROAD,W9,"",1,0,0,4,single_bldg_0_res_units_nonres_W
+4100711,4043170041,28-11 120 STREET,F4,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4102724,4045190017,151-60 6 AVENUE,Y4,X,1,0,0,0,single_bldg_0_res_units_nonres_Y
+4141868,4065070030,65-21 MAIN STREET,W1,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4206390,4096250013,139-30 QUEENS BOULEVARD,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4220271,4103430227,109-09 180 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4220603,4103530085,187-07 HENDERSON AVENUE,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+4254718,4117470052,125-14 ROCKAWAY BOULEVARD,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4266198,4122780060,152-65 ROCKAWAY BOULEVARD,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4279497,4129720067,133-21 232 STREET,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4304441,4162120014,2-59 BEACH 116 STREET,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4308806,4049777502,36-17 MAIN STREET,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4438980,4153500001,CROSS BAY BOULEVARD,Q3,C,1,0,0,0,single_bldg_0_res_units_other
+4441245,4158610035,1-80 BEACH 35 STREET,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4539718,4060440001,208-32 32 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4549683,4070210075,81-50C UTOPIA PARKWAY,W6,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4552511,4012390001,54-25 SKILLMAN AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+4591958,4116070001,126-12 109 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4618382,4043870101,31-50 WHITESTONE EXPRESSWAY,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4621056,4049490075,PRINCE STREET,F9,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+4624964,4122610001,156-10 BAISLEY BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4620970,4001250010,38-04 48 STREET,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4621041,4022920007,48-02 48TH AVENUE,J6,X,1,0,0,0,single_bldg_0_res_units_other
+4623127,4100310010,97-11 SUTPHIN BOULEVARD,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4623506,4001090015,25-41 BORDEN AVENUE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4624494,4018330130,,,,,,0,2,no_pluto_match
+4624700,4160790001,3-70 BEACH 75 STREET,E9,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4625626,4142600080,ROCKAWAY BLVD,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4625746,4017870020,123-01 ROOSEVELT AVENUE,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4625758,4026000092,55-90 48 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4831478,4161780065,106-02 ROCKAWAY BEACH BLVD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4607295,4157050084,1021 BEACH 21 STREET,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4618205,4002440050,32-45 QUEENS BOULEVARD,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4619744,4035510050,976 CYPRESS AVENUE,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4619938,4066610005,72-33 VLEIGH PLACE,P8,C,1,0,0,,single_bldg_0_res_units_nonres_P
+4624493,4018330135,,,,,,0,2,no_pluto_match
+4624519,4050030041,,,,,,0,0,no_pluto_match
+4821123,4161090070,BEACH CHANNEL DRIVE,Z9,C,1,0,0,0,single_bldg_0_res_units_other
+4869143,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4610564,4051810015,42-23 UNION STREET,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4610778,4043500015,122-02 30 AVENUE,G1,C,1,0,0,0,single_bldg_0_res_units_nonres_G
+4617506,4002190009,38-01 QUEENS BOULEVARD,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4623202,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4623288,4142600080,ROCKAWAY BLVD,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4623716,4079140055,220-05 BRADDOCK AVENUE,K6,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4623854,4050440044,,,,,,0,0,no_pluto_match
+4624213,4042820010,WHITESTONE EXPRESSWAY,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4624490,4050100028,,,,,,0,0,no_pluto_match
+4839964,4040940001,,,,,,0,0,no_pluto_match
+4869130,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4621082,4005727501,30-14 CRESCENT STREET,RB,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4624488,4050100028,,,,,,0,0,no_pluto_match
+4625757,4003890033,23-07 39 AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4625786,4077740165,218-12 HARTLAND AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4800516,4003620009,37-25 12 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4831477,4161780065,106-02 ROCKAWAY BEACH BLVD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4442847,4021260014,63-35 102 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4448726,4093810044,94-06 104 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4618165,4000780048,21-16 44TH AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4619736,4019967501,108-68 ROOSEVELT AVENUE,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+4620819,4006410004,35-50 38 STREET,J8,"",1,0,0,0,single_bldg_0_res_units_other
+4623026,4018420066,86-55 QUEENS BOULEVARD,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4624314,4150000012,153-44 SOUTH CONDUIT AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4624503,4069030001,64-20 65 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4859539,4043810001,125-12 31 AVENUE,E1,"",1,0,0,4,single_bldg_0_res_units_nonres_E
+4599108,4050760075,131-22 AVERY AVENUE,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4624248,4033930062,18-51 FLUSHING AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4625547,4155840016,621 BEACH 9 STREET,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+4859761,4161090070,BEACH CHANNEL DRIVE,Z9,C,1,0,0,4,single_bldg_0_res_units_other
+4869145,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4619363,4003010024,52-16 34 STREET,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4620816,4008330024,22-11 31 STREET,K2,"",1,0,0,2,single_bldg_0_res_units_nonres_K
+4624682,4102700047,110-31 MERRICK BLVD,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+4869139,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4620990,4162580006,445 BEACH 135 STREET,W9,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4623341,4006390001,35-01 36 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4624957,4060440001,208-32 32 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4625308,4000560051,,,,,,0,0,no_pluto_match
+4824388,4034900001,66-50 FOREST AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4869134,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869135,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869140,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869142,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4039745,4015920072,94-43 43 AVENUE,Y2,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4058948,4025850064,56-24 58 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+4079686,4033370001,82-45 GRENFELL STREET,N9,"",1,0,1,0,single_bldg_0_res_units_other
+4098465,4040940001,,,,,,0,0,no_pluto_match
+4143569,4066340001,139-01 GRAND CENTRAL PKWY,H4,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4210048,4098130052,88-40 164 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+4296646,4150120006,144-01 157 STREET,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+4304847,4162280035,143 BEACH 118 STREET,I7,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+4312888,4040110001,131-21 14 AVENUE,E7,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4527492,4120930034,135-30 140 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4518948,4005180030,12-36 31 AVENUE,I5,C,1,0,0,,single_bldg_0_res_units_nonres_I
+4618524,4004740010,38-47 10 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4625212,4099930001,144-02 94 AVENUE,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+4620029,4115580001,ALBERT ROAD,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+4620789,4122610001,156-10 BAISLEY BOULEVARD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4623281,4131000022,134-11 221 STREET,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+4624475,4155280005,,,,,,0,3,no_pluto_match
+4624999,4018230012,37-11 126TH STREET,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4826918,4093410001,133-02 JAMAICA AVENUE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+4548632,4017140018,99-01 34 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+4621018,4040110001,131-21 14 AVENUE,E7,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+4624772,4093800001,102-20 ATLANTIC AVENUE,K6,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4625171,4000370007,10-04 BORDEN AVENUE,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+4625745,4017870020,123-01 ROOSEVELT AVENUE,Q6,C,1,0,0,0,single_bldg_0_res_units_other
+4847514,4119000120,132-11 NASSAU BOULEVARD,Y9,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+4869129,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869132,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other
+4869136,4008140010,3515 19TH AVENUE,J6,"",1,0,0,0,single_bldg_0_res_units_other

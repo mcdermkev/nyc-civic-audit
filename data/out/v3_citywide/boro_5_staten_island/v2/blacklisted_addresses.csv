@@ -1,0 +1,40 @@
+norm_addr,reg_degree,entity_degree,reasons
+29 PORT RICHMOND AVE 10302,244,113,high_degree_ge_15_entities
+285 ST MARKS PL 10301,66,67,high_degree_ge_15_entities
+1610 RICHMOND RD 10304,92,43,high_degree_ge_15_entities
+516 INDUSTRIAL LOOP 10309,27,25,high_degree_ge_15_entities
+1122 49TH ST 11219,38,23,high_degree_ge_15_entities
+27720 JEFFERSON AVE 92590,33,23,high_degree_ge_15_entities
+1000 SOUTH AVE 10314,36,22,high_degree_ge_15_entities
+103 WHEELING AVE 10309,15,21,high_degree_ge_15_entities
+5813 11TH AVE 11219,19,20,high_degree_ge_15_entities
+39 KANSAS AVE 10305,32,20,high_degree_ge_15_entities
+2503 OCEAN AVE 11229,25,19,high_degree_ge_15_entities
+398 MANOR RD 10314,19,18,high_degree_ge_15_entities
+1274 49TH ST 11219,20,15,high_degree_ge_15_entities
+1043 80TH ST 11228,15,15,high_degree_ge_15_entities
+109 WINANT PL 10309,24,15,high_degree_ge_15_entities
+PO BOX 120138 10312,5,6,po_box
+465 PO BOX 33475,4,5,po_box
+465 PO BOX 33455,2,3,po_box
+30295 PO BOX 30295 10303,2,2,po_box
+634 P O BOX 10970,1,2,po_box
+PO BOX 819 10952,3,2,po_box
+PO BOX 662 07728,1,2,po_box
+296 PO BOX 296 07933,1,2,po_box
+PO BOX 61241 10306,1,2,po_box
+PO BOX 130 10021,1,2,po_box
+PO BOX 120138 10314,2,2,po_box
+PO BOX 533 11545,1,2,po_box
+30295 PO BOX 10303,1,2,po_box
+PO BOX 30295 10303,1,1,po_box
+70201 POBOX 70201 10307,1,1,po_box
+0 PO BOX 433 GREAT KILLS STATION 10308,1,1,po_box
+80 BROOK ST P O BOX 140326 10302,1,1,po_box
+231 POBOX 10303,1,1,po_box
+0 PO BOX 443 GREAT KILLS STATION 10308,1,1,po_box
+1274 P O BOX 10956,1,1,po_box
+090466 PO BOX 090466 10309,1,1,po_box
+PO BOX 2769 11703,1,1,po_box
+60318 PO BOX 10306,1,1,po_box
+14579 PO BOX 34280,2,1,po_box

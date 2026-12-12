@@ -1,0 +1,1461 @@
+{
+  "entries": [
+    {
+      "path": "CITYWIDE_REPLICATION_REPORT.md",
+      "row_count": null,
+      "sha256": "6781cecd26cc2548c7fe261fed4440851990e450980b0f2841ee2a505d4f18fd",
+      "size_bytes": 7157,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/audit_summary.json",
+      "row_count": null,
+      "sha256": "590d3afdcd9c364bd0bf06488eecab6e51ba51a72868d74875ff23738a617b76",
+      "size_bytes": 22632,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/exclusion_ledger.parquet",
+      "row_count": 8013,
+      "sha256": "5693e698ec6a1108839901e2309961f68798eda51b62841ace87593ee9250634",
+      "size_bytes": 1165908,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "29c23962a46acf9996fdba2524ab86748fd3c265cad26cda9b76efb8392e1eae",
+      "size_bytes": 250,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "d2094213eb92dab0cd3e89233f55893a99c906b3e67811a1dc99fae55ad6cd0f",
+      "size_bytes": 1797,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/manhattan_bin_audit.parquet",
+      "row_count": 5463,
+      "sha256": "72896df444d296c2bb7e41e0171c41c144b6e117f7d28b245948e1e657e0ae25",
+      "size_bytes": 657024,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/manhattan_briefing.md",
+      "row_count": null,
+      "sha256": "e6a5931b83b5df3a197e8db02640c578dd87b5748a70f25bc31514984baf4f49",
+      "size_bytes": 4691,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v1/manhattan_campus_ledger.parquet",
+      "row_count": 1868,
+      "sha256": "86e6f23a6cbf7ef254517f847ee832106acb39f087ed76c4f19c759234d5759e",
+      "size_bytes": 126368,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/bin_clusters.parquet",
+      "row_count": 5463,
+      "sha256": "dfc97bfa0462d10bb3f09f87da64e9e4a4e3f59ad89006ed460dece8dd952eee",
+      "size_bytes": 181840,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/bin_statute_counts.parquet",
+      "row_count": 13322,
+      "sha256": "911a3750d7492c7ec87cb002eb2d9e144d8f4a7be08108726e1f4bfb7e52afb1",
+      "size_bytes": 91361,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "758ad39358f91444660810112007abc055b4b4a48d32253cacbbc90f3b4e03da",
+      "size_bytes": 26934,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/cbl_nonfilers_manhattan.parquet",
+      "row_count": 1689,
+      "sha256": "a50a934f4e7114f4d5beee6d59ce12a9bf919a4cdd5fb39ad0cd04d58d07ca16",
+      "size_bytes": 32235,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt1_nonfiler_only.json",
+      "row_count": null,
+      "sha256": "7d1a09096fc02d7ea1b65f2c954ce22d40a87650b8bc57f530830a3df6a2e3b9",
+      "size_bytes": 6318,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "99fa3abe553c46d2059a90ab2a93e8a41ae9602259db2db4908487fbc390805d",
+      "size_bytes": 5649,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "dd992fbe0794b0d13f9df40f14d4dd63c8f235c715c9830e077d2ee719326102",
+      "size_bytes": 926,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt3_building_physics.parquet",
+      "row_count": 5463,
+      "sha256": "614c410f972424d836f6439e5026067735267c7390cf7b2f4071ddea45b9c16b",
+      "size_bytes": 571092,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt3_physics.json",
+      "row_count": null,
+      "sha256": "038dabe5fd0be9d155af14821e59fb46f5ff0c3df5c7276a94c55fbb7bd430db",
+      "size_bytes": 22475,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/rt3_physics.md",
+      "row_count": null,
+      "sha256": "3d1e6d34dd466085cc0e9aa05459763fcad4962896bb1c6e183642379f02dddf",
+      "size_bytes": 2340,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2/statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "b7359a51077b25b0f708652a7c6aed37af6a89cc87c859bdaae902376f7edc09",
+      "size_bytes": 327,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/campus_entities.parquet",
+      "row_count": 697,
+      "sha256": "e69941a9857e4ac111abdcbdd02cb93891537747b4c9aac2900c6ca148c5f9b0",
+      "size_bytes": 38119,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/campus_entity_bins.parquet",
+      "row_count": 2651,
+      "sha256": "5923eaaf91ed574a8457445f2b32eac5c5a80b5798abdb3617556e943157fab7",
+      "size_bytes": 11936,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/campus_profile.json",
+      "row_count": null,
+      "sha256": "11f96980221dd824e87cca4c3e2cb8aa0f85247c94451825a331e357707a7fe9",
+      "size_bytes": 3393,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/campus_profile.md",
+      "row_count": null,
+      "sha256": "239d46a1f0a2010df39c7adb10f916062eadf86d62c3599ec446c9c2dd9d3b1a",
+      "size_bytes": 1497,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "2b03b361be0aecbb3deaf519f7d9e225117df75fe54a414f42a7c18ca3de79c9",
+      "size_bytes": 831,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "604d8c7cbb9b31e111b7e13c7b7e76618c3c089e8fd9651ab7d7736fe7a3a941",
+      "size_bytes": 386,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "99169db9aae974c2f4daa85e03294d6a8d432265a3312266308e79cd427fbaa0",
+      "size_bytes": 35726,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "f436298d48555e363f4334942c34d74fec3e2b651d26793b59e9920194ccb12c",
+      "size_bytes": 31602,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "0a86522968b91b2296ab0c82f45ea4f7ec20868bd4a0d815a904c23527ee2c74",
+      "size_bytes": 7266,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt1b_nonfiler_verify.md",
+      "row_count": null,
+      "sha256": "2c1410ea558170cac17f37f062ebafbe9fdf29d149dd8a89da936d39a6965161",
+      "size_bytes": 2437,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "263bac1a5b73f83b497d3b5a71293f56b8702a62d3ab5d9e72f538b7e9c62191",
+      "size_bytes": 3555,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "52384fa01dce82989bf8680309b368b4777db47322dd0fe39bee823b6d9d6dc5",
+      "size_bytes": 23829,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt2b_within_owner_fe.md",
+      "row_count": null,
+      "sha256": "ac6acf7dec693ef78a88239b87c56606632464e784d46d8d1bd8116996848014",
+      "size_bytes": 2424,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "5ebc207f14af75bfc7d49934d3caf32c87886a60f325f77d795a037147ef53c3",
+      "size_bytes": 7942,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "32fcd81c257a7d23128508cfa80e13ba61f98f3b4989926a0d5e89a6e543491a",
+      "size_bytes": 2596,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1/rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "b1c41fcdf5765179537c1e6cc9aa2b1b9500dcff10081f94df7db6cf2d4bb38a",
+      "size_bytes": 820,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/campus_jurisdiction_entities.parquet",
+      "row_count": 697,
+      "sha256": "4cc7e1579bd3ea64f94a6f70b7f4ef2703ad099be5a2c6290c82d2ce3b2b5476",
+      "size_bytes": 47906,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "a5823d081bd319e12d44a3c427ebb62f7f4d60f4c17ede78311326cb8bda96ab",
+      "size_bytes": 1121,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "5ca8823babcda6920888749399e9aa76a7ac053bfff4aa6719836f60fb1062b8",
+      "size_bytes": 2754,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "2775604a58b3690fb78f3b2cf91a7a7002791b8a5f673f0eb5e3ad968cea81f2",
+      "size_bytes": 5753,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "5aec93d63d45d67f08af884ad8655f69037124fd125722096c0601ecb9ff196d",
+      "size_bytes": 1988,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/ops_cross_owner_dist.csv",
+      "row_count": null,
+      "sha256": "8c8bd5c94f61d3e8046d33f6c5b107b3ded008c12c9c59674a60e916081e005f",
+      "size_bytes": 4273,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "98c232ace8cca32512ef50c6941c761e3d3301c296dccebc15eeb06d9ab88dc2",
+      "size_bytes": 2722,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_1_manhattan/v2_1b/rt2c_variance_check.md",
+      "row_count": null,
+      "sha256": "e1d2adf21e7d77a43b8be2f5be03d1f97f2bfc8ab610e5969cb806cfe6cd0f40",
+      "size_bytes": 1093,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/audit_summary.json",
+      "row_count": null,
+      "sha256": "fcfd4bfdab10b69603e465aa692a0b0e77fbc1a4eac80736eb008ffde1401041",
+      "size_bytes": 22963,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/brooklyn_bin_audit.parquet",
+      "row_count": 3845,
+      "sha256": "0000882918003eae649d89004fcef3b63cc21c8edc05212e439c819605bb648d",
+      "size_bytes": 498381,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/brooklyn_briefing.md",
+      "row_count": null,
+      "sha256": "03e00ce422232f70b7341e165acb72a961d54a2bedde85f893064f72969c9c79",
+      "size_bytes": 4725,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/brooklyn_campus_ledger.parquet",
+      "row_count": 2002,
+      "sha256": "2ae5e305fd90bb17f9409203ff13236ed74d9e6e25d2d2a710a09adcd1d5a066",
+      "size_bytes": 123721,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/exclusion_ledger.parquet",
+      "row_count": 6437,
+      "sha256": "eaa06e55c3c2b7146abffced870f29c2a4361dd53a88a71d4ca5edd0be7dae7b",
+      "size_bytes": 908223,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "5d21cadb5b249f9b057b6983d78879fbde4343868ab5b4b0f81a2578c5919290",
+      "size_bytes": 251,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v1/hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "d45cd429c75ba498eb9601382558775ee60cdecaadd83e6d594018e6f8d1cfc6",
+      "size_bytes": 1854,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/bin_clusters.parquet",
+      "row_count": 3845,
+      "sha256": "12a953142d1962a70f37da966909b9f6e88918210cc01579917310698810384b",
+      "size_bytes": 144450,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/bin_statute_counts.parquet",
+      "row_count": 35866,
+      "sha256": "47b233cdfd9edc5ff687efccb97221f4991c61bff766c4910b67ba13cbc905ae",
+      "size_bytes": 232639,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "a4f1506f2eabacb6775ee6d9be43a5c98dcc56716b7c3a1732273c7fd4b57535",
+      "size_bytes": 39431,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/cbl_nonfilers_brooklyn.parquet",
+      "row_count": 2778,
+      "sha256": "512e3fed0319af478a611b8b67c0d419c707658b7db06cf6557ee9b53cf9b13c",
+      "size_bytes": 44305,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt1_nonfiler_only.json",
+      "row_count": null,
+      "sha256": "bba4ad564340d55fcef507ee3fcc5117d70a7648d71b237fbd7fb5a137438415",
+      "size_bytes": 6450,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "b0b9aec6ae27e4b187f5e526006d09840b1d028d49592f29ce7b222dd9091a54",
+      "size_bytes": 5632,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "73b64c110d2374a20eccef8514b0abda2dac18c97637c418894ec1aeea577d67",
+      "size_bytes": 932,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt3_building_physics.parquet",
+      "row_count": 3845,
+      "sha256": "281db84c52b309788bf2c72cdfd09821a54b795157e25ef33df4d28f8fff27c7",
+      "size_bytes": 419940,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt3_physics.json",
+      "row_count": null,
+      "sha256": "a5ac78172845c5cb5db405e04acc370f3ef43b5d9d60215ff688494028f67ef4",
+      "size_bytes": 23226,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/rt3_physics.md",
+      "row_count": null,
+      "sha256": "0b0210ae0c27f0c9d8b5d612a5c860e587957d0f6d6063dbf7560d9c6aeaf000",
+      "size_bytes": 2342,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2/statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "16ed6ba31c0b57b57e820a5e97e20c25c8403626d7ea43423a65bc57e606f2a5",
+      "size_bytes": 334,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/campus_entities.parquet",
+      "row_count": 671,
+      "sha256": "143df56a28434946700e66e83e797124e9ccef70343a461e261c108d507d6179",
+      "size_bytes": 39848,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/campus_entity_bins.parquet",
+      "row_count": 3451,
+      "sha256": "e5953f79ebef3ab22dc78ac3df30a3e828ce7e9879b79e75866fa9c95bb53987",
+      "size_bytes": 13761,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/campus_profile.json",
+      "row_count": null,
+      "sha256": "9a91f4919de6eaf859c0e5bf3cedd6f401c4dc9a9649c2e7c4f25704be9452d9",
+      "size_bytes": 3407,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/campus_profile.md",
+      "row_count": null,
+      "sha256": "cefba31e64d54670944a8f8dd5f7e64b46efe5767ae7bfb785adb16e9cbac3c4",
+      "size_bytes": 1496,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "8fe923b9f9f6cd7f4591dad8a0f9a0698b5b8e72718afe9b40da616b594820e0",
+      "size_bytes": 843,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "8c81f214b34b851dd1a55639fbddc592424eda5ee8c551810a623ca6da8f0aaf",
+      "size_bytes": 551,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "dfacdda3025cedcee6552135bc5009bef7a36ff29f64c427b6390687ee759b40",
+      "size_bytes": 37299,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "9a47f86a370c48b93a680ea171009b522bac4795876513c8e6bf2a8b6527e50c",
+      "size_bytes": 19923,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "23576693d789ad6ca7fd27383a0ebf326b0f13ca2b0db7c351b62658e3033d90",
+      "size_bytes": 7272,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt1b_nonfiler_verify.md",
+      "row_count": null,
+      "sha256": "6c6e98961e6ff28eaef08f6e403fec78fb8bc55e0e499ba5271bdd005aabd0a0",
+      "size_bytes": 2435,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "e31cb3694bfdd453f6a0d8435642951b447a2e4d2d8f29cabd67bcb4ceb56038",
+      "size_bytes": 3569,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "7b297b51c49abadd39d8451cdf301672299c584c5a8581d6e47057a303455e45",
+      "size_bytes": 23813,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt2b_within_owner_fe.md",
+      "row_count": null,
+      "sha256": "37a3fb8b061f4f54ff5bff6f150c71613659d544756dc809ab75f6f959bb7664",
+      "size_bytes": 2431,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "98b66924d088183e908ba28041c6f6b3ed357eff60378c95ccdf19e95c4e9a8b",
+      "size_bytes": 8458,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "768f1015c0294307ec1c2322a0192fa1f2a87a07fb262428a208c24db905b594",
+      "size_bytes": 2791,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1/rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "7eec7183de72fea11cdaeac5f9f0394b14b9fe3799a07d0e80a0dd87c7f4caf4",
+      "size_bytes": 882,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/campus_jurisdiction_entities.parquet",
+      "row_count": 671,
+      "sha256": "3aa7f1dfab1806e78bb22b7536a2a8f0038b6ba3f0294c1a121c0c00f295bcbf",
+      "size_bytes": 49049,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "b3a2a0fe4f74b7965b5969b2bfec8c0ae827e7950db8779cf5b0ce61d6d7031b",
+      "size_bytes": 881,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "4d9f2c9cb4a02131c7de5e6703aa913bedb4588d03a9d662cdeb610b21d24282",
+      "size_bytes": 1812,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "831afcb75e0d46a91ccfd4a1ecdb94e06ce28d74612e46ded609716eaeda04b5",
+      "size_bytes": 5892,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "f8567763e854f851593140cee0f39f2e0ffbe974ed1e0d2824f6ab2f34c3d16e",
+      "size_bytes": 1982,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/ops_cross_owner_dist.csv",
+      "row_count": null,
+      "sha256": "882695f73afe915ccba0089f67b645668285634b61382641022fe53b5fd55c3b",
+      "size_bytes": 4352,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "a47c4f49157b697854d30fa9ccd1621b43d496ea666e3564ca0cf1262db02927",
+      "size_bytes": 2668,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_3_brooklyn/v2_1b/rt2c_variance_check.md",
+      "row_count": null,
+      "sha256": "8fc615aee444c1a29ef7de363b17c63ff35d0718bf92c1ebcd14e942559731ba",
+      "size_bytes": 1085,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/audit_summary.json",
+      "row_count": null,
+      "sha256": "51497face7e409be72752dbbe2b11b35c6d80395b2b25027e23b930c4d9da426",
+      "size_bytes": 22831,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/exclusion_ledger.parquet",
+      "row_count": 6904,
+      "sha256": "5e21462bb4248fa82a56fa4d560fcfbfbac6715703e9bc19c7ba54ab299abe5a",
+      "size_bytes": 756117,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "6787c1b9759589433030ed6e6fb01a832843668a6975ecb22d3fd4015819b66a",
+      "size_bytes": 249,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "44d91c904903b28172e029721974576fb57c21173bc7206d0e4cc8955055ef36",
+      "size_bytes": 1629,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/queens_bin_audit.parquet",
+      "row_count": 2086,
+      "sha256": "6eea15a5dec4b71497680687aed9840f99e2c64d9cf3af30bb521b04fbfe31f4",
+      "size_bytes": 290740,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/queens_briefing.md",
+      "row_count": null,
+      "sha256": "cda42ae8575d7c99750fc6652abd78d647ed4f9380bd7543b108361f0594ab85",
+      "size_bytes": 4713,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v1/queens_campus_ledger.parquet",
+      "row_count": 4490,
+      "sha256": "7727225d537aea0d7cae4d03cf417973988a6615d34baa00fba949016e8a1794",
+      "size_bytes": 181379,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/bin_clusters.parquet",
+      "row_count": 2086,
+      "sha256": "86ead1c6d878817964d64a69155853d999bae211feb579314e78103fd6528fb4",
+      "size_bytes": 82510,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/bin_statute_counts.parquet",
+      "row_count": 18637,
+      "sha256": "3deb19b201b62aab27c13a2067d52da0f536d60b6544b6937b69d45cdbf59c81",
+      "size_bytes": 124797,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "3ecee90243fa04d2e94b7d6716b8c5013d782e922e99e38991c95e3884d8b7c4",
+      "size_bytes": 15793,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/cbl_nonfilers_queens.parquet",
+      "row_count": 3397,
+      "sha256": "da8456543e98c7fd4caae7a2fc26c1ad9956c11fad70d3cae0250b623359dee9",
+      "size_bytes": 37564,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt1_nonfiler_only.json",
+      "row_count": null,
+      "sha256": "70537a0ade3f5361e82a495a93a0ff1087eda02a7d6be9943048ae974e35fdd7",
+      "size_bytes": 6387,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "430b970b5a04a687049c3354b0209ca6ac13e4aa043a5a52c23e98588c045d93",
+      "size_bytes": 5661,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "4abec60a824a4c6d9804885bd9a9d27eef5f4edf28bab8f98cba04bb479b086f",
+      "size_bytes": 921,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt3_building_physics.parquet",
+      "row_count": 2086,
+      "sha256": "574a468e7bec34d1ef3709e3ce1b8c65848103d71cc5a9e10f334239c6b3bdc7",
+      "size_bytes": 242325,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt3_physics.json",
+      "row_count": null,
+      "sha256": "353aeeb20b2c577e5a6372a15d0df12e79d521c9d0af53272b999e27e626b13e",
+      "size_bytes": 22925,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/rt3_physics.md",
+      "row_count": null,
+      "sha256": "b3eb106e8757f6dcf777b0129625c16d860805017dc8101fa9dbd11d7f8bfc83",
+      "size_bytes": 2302,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2/statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "327043ef7ed3ded9ebc689b4d6395787d95812926a5221d55b0ed63d74337d7c",
+      "size_bytes": 324,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/campus_entities.parquet",
+      "row_count": 546,
+      "sha256": "04b3c2068ccddcf0d585b93597a448d1acc7f955a04cf2e6c9c2d651adf391e6",
+      "size_bytes": 53041,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/campus_entity_bins.parquet",
+      "row_count": 12414,
+      "sha256": "78827feff93ba9907ac57e5693b9d5dde885fb7b58d346d763d2b7727804f8a9",
+      "size_bytes": 25464,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/campus_profile.json",
+      "row_count": null,
+      "sha256": "e2192a25952e573ffca4e319610a329c703a690fe1129e788418495502780e3c",
+      "size_bytes": 3407,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/campus_profile.md",
+      "row_count": null,
+      "sha256": "356d26c117525d8959e7fd00ca51398a1cbca76c8ca7fb7b51065cc2a96e49c6",
+      "size_bytes": 1497,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "9f895dd7f033e67f321463de623216d34ae30b8de55e0be316397c1c5a874dc1",
+      "size_bytes": 852,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "f3f151e541accf4dc262bf2428698c468558e412d00ccd36a847e88e90a84b86",
+      "size_bytes": 329,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "e66df354f277c0961a4771d2150ce1361c03c039081dc1fec67f62c02b3483a9",
+      "size_bytes": 33679,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "a8992aafb7efe9aab85062affd3da3eede2a423c2cd532f78c7b56dfe50e3f80",
+      "size_bytes": 5992,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "f20161d0dc2cd70386e76eef8fd0a878865ea59d12650fd46436a553422232f7",
+      "size_bytes": 6479,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt1b_nonfiler_verify.md",
+      "row_count": null,
+      "sha256": "985f612a23228ccb45c0f899e4823b77dac3e06a9be53ef1c65566b0643fd6b2",
+      "size_bytes": 2254,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "e277e3fbc7980a28cb8ade4045bc572fd795375a692bf2a351fd1a0c6f438ce3",
+      "size_bytes": 3509,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "8d139a980d882a37a3f003254f6ce867872c9e152ffd2d1936e68987f24ec462",
+      "size_bytes": 23701,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt2b_within_owner_fe.md",
+      "row_count": null,
+      "sha256": "f19f6e8dc9978c2280f24db0318b4ffb959e5d96f80eadbb6eee05fafff2ac6a",
+      "size_bytes": 2382,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "2b591b665f9962107ef1fcffb985f18e9cf747fb46b27a29f2fc784f5be0d243",
+      "size_bytes": 7686,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "ccac6594aff381cc1b7d88cb5fbf6035043df0280c89614f557ce926ff729c87",
+      "size_bytes": 2447,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1/rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "20c67984654a628305ddd10621a0fc2bb3dd3c871b2761358a57ce5422685f5a",
+      "size_bytes": 807,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/campus_jurisdiction_entities.parquet",
+      "row_count": 546,
+      "sha256": "e2bc404ed3aa88744ec8b3ec8824278530b64c3cddc098e15742adbadbe8a6f3",
+      "size_bytes": 60913,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "4f153f36477236467e9fc863a17a0d3dcef0cd9c66482737f7ba7190ef65d120",
+      "size_bytes": 545,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "dad709443d4a499595880836671e2bb9512828a21cb4b55659a9229a73dbd6bf",
+      "size_bytes": 1295,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "5bcd921d30a61158bca5ee197c1d8a258f452d1eed1f03bb72c0388539acba40",
+      "size_bytes": 5856,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "e05a509e6995379e24da4dff9e4ebe1a1b264460b13e973d52887986b5566cbf",
+      "size_bytes": 1976,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/ops_cross_owner_dist.csv",
+      "row_count": null,
+      "sha256": "324d220a430f738e97869f1370c65bed01abf88cb096f7b981a1280d27fa9632",
+      "size_bytes": 1609,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "90f34fb3dded5d2c301233dd7e4d010dde3809e5c463ef735c4a7e3b3e4ca8b3",
+      "size_bytes": 2571,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_4_queens/v2_1b/rt2c_variance_check.md",
+      "row_count": null,
+      "sha256": "eafea99690b2222289d9c2912b51794e3bad72df4b9cab3c9ab5d5de2328e1c4",
+      "size_bytes": 1083,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/audit_summary.json",
+      "row_count": null,
+      "sha256": "3c186560038a81e6205f727df26ac0fe84ee505baff09cf5004c65174fff8620",
+      "size_bytes": 22480,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/exclusion_ledger.parquet",
+      "row_count": 369,
+      "sha256": "84c552f0a7aca1c3c55338acc86b2e7defa1a6ff02f57e1f380cdd5283474e11",
+      "size_bytes": 80259,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "0c827900cd0a4691f80c19f749bc9afa0ba63a35d93b87a6b5d9e6993d69b67e",
+      "size_bytes": 180,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "ec825da63af40c86a1c1beeed71876c94768feaee412c21b7dec29a9bd1ee331",
+      "size_bytes": 1261,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/staten_island_bin_audit.parquet",
+      "row_count": 71,
+      "sha256": "d68cee1ddcca7a8f5499278b8265599e0e3e94e3510e173513cb60cfc04c4aef",
+      "size_bytes": 31199,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/staten_island_briefing.md",
+      "row_count": null,
+      "sha256": "93360b80b085f463ad30d6d99084015677a5efdfd362ee7eb9784f8875df528c",
+      "size_bytes": 4369,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v1/staten_island_campus_ledger.parquet",
+      "row_count": 286,
+      "sha256": "c52fd5695796c7807663b226cb64a1f156e09264cf41bdd3ad8f192e01c685f2",
+      "size_bytes": 24484,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/bin_clusters.parquet",
+      "row_count": 71,
+      "sha256": "9590d6206fd5660ee18d87673af48d5b8d331fd14a7daac98728d8fb51f0c2b6",
+      "size_bytes": 10943,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/bin_statute_counts.parquet",
+      "row_count": 2109,
+      "sha256": "d1f456e8d1ab81a00dc438cb353adb00b327c59364ada26a7f6f53a81e26a0a4",
+      "size_bytes": 16934,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "409f10dca46ff0742453f499d3061087790b2b077d5b5792bf7e07e4d80fc2bf",
+      "size_bytes": 1645,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/cbl_nonfilers_staten_island.parquet",
+      "row_count": 3248,
+      "sha256": "bb4080e32f3f10c37b4b2aa28e082f198d932452b9d207b109737b16259bc04c",
+      "size_bytes": 23873,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt1_nonfiler_only.json",
+      "row_count": null,
+      "sha256": "65d92d40e7439d6f3b74d423e7c6d86feac8753faa5532dc23c862ff120a6034",
+      "size_bytes": 3302,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "3f2a994b95a866f5ebcedf1a9a29b1f947ed033ba8b2ef6d71dcc17b811d6bc0",
+      "size_bytes": 5571,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "faa179cca01778a45a66cdcde7774e032bac7cdeae00fa42d3bf55b5e1f6ead6",
+      "size_bytes": 904,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt3_building_physics.parquet",
+      "row_count": 71,
+      "sha256": "fc422c7cea33516f68d61af6ad7c041cab6115ad9056682386da3dbd65d99944",
+      "size_bytes": 26167,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt3_physics.json",
+      "row_count": null,
+      "sha256": "96f98d1e8102dbf5ac8c03f484a3acd05cbd4f087f85753543bc4a15220d4364",
+      "size_bytes": 22344,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/rt3_physics.md",
+      "row_count": null,
+      "sha256": "5d3b04c7639b238c14918331c2cdba774551589b79c775dd9d7a4a3b2fc1bfb6",
+      "size_bytes": 2229,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2/statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "f9ef300ebc47af513eefc7ff4e41fceafeddc38d9621e2e57f29a6f3debda0b8",
+      "size_bytes": 303,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/campus_entities.parquet",
+      "row_count": 61,
+      "sha256": "52a163cf35a1615e7252b707e5c1fb60b8d10b47a3294cf732ffdde97930db23",
+      "size_bytes": 12118,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/campus_entity_bins.parquet",
+      "row_count": 693,
+      "sha256": "9740238d6b89417fc1d3a197f3a9bd4b7ed373846a07aa8ea41c2a773eefb446",
+      "size_bytes": 3271,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/campus_profile.json",
+      "row_count": null,
+      "sha256": "bdea43d0352a1d6fd078a475a16cecfe5f73e5fc04b96e67d857e6394c128916",
+      "size_bytes": 3359,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/campus_profile.md",
+      "row_count": null,
+      "sha256": "3ef64285065ce37422f5dcb9874935c7c91831b3f28e95061cae50cb92f2abf2",
+      "size_bytes": 1444,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "2e40d77a34ce88af8c5f3650e9522eecc0a58699c194c0488a808ddcc62d0d79",
+      "size_bytes": 801,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "81306694b97d7fc083098b031662cb6c69e019a22920277a16320f7b365d0492",
+      "size_bytes": 242,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "3b3a9951b2f3e9847b208c44c90897e5a992c0bd801de899bd6d59cd74e60068",
+      "size_bytes": 6516,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "956a9b2452fd90903d8c7f86dbe18e7cc96dd9855f0836398ba93363ce794001",
+      "size_bytes": 286,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "52331554af96bc57186c6fe8f265e6d80b2c90a6e3c036c3defe16a65f64f9cd",
+      "size_bytes": 889,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "ce76f68558c44b4f686d5466511b8f9707f8e17626482fbda652d4a664a75dcd",
+      "size_bytes": 1978,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "7fd6ad12a8765f0ead5d102f7fa0753cc7aa0ec41786ce2a4e8cc3ac14c855cf",
+      "size_bytes": 3782,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "762247094fc3ce63ca86eba2643cb247298fca259f859e3d4eccf413bacbd4dc",
+      "size_bytes": 6494,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "0d0c1f5042fbc322d4a38cb5f403fd1da883d168f2e372378e2a1c31d2b9317f",
+      "size_bytes": 2247,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1/rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "dc49d1e1998c51a086c69c7306b8faea01b7216d28ec631c3142308089a4f90f",
+      "size_bytes": 779,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/campus_jurisdiction_entities.parquet",
+      "row_count": 61,
+      "sha256": "fc506567b5501930f473b5a03424dc7da845767445eedf0cc8c37d9d91f98c0a",
+      "size_bytes": 15510,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "0812d42510f160052c1952b735ecea53274f2491cb541b3aa718ae8953223a21",
+      "size_bytes": 278,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size_bytes": 1,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "1f1b66fd4def2416b6efa733bacbb0e830ab4128a2af71f50406849ae4ab4e5d",
+      "size_bytes": 4753,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "0d858bd630f4a09b1bb9bb808612105847123cc704184e81bf76dd576366737d",
+      "size_bytes": 1901,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "boro_5_staten_island/v2_1b/rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "4b56bb50a4b7d340bf71d0ee497896fe23bdb697cb0fbc6a60d17ed343f25e75",
+      "size_bytes": 1693,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "citywide_replication_summary.json",
+      "row_count": null,
+      "sha256": "c68048b5df22a6323b9de73379eb3526e3b45779e251fda2db47d0cec31ad1bf",
+      "size_bytes": 53224,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "h1_nonfiler_by_boro.csv",
+      "row_count": null,
+      "sha256": "5a2f8e27f01185f3449ce428d4fef1d682f1ba5436fc982ee021c9150d895cc1",
+      "size_bytes": 456,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "h2_pooled_and_fe_by_boro.csv",
+      "row_count": null,
+      "sha256": "43163f59a2ef93a631b80f966da4acbb34543c3270eb8c70a2119b81cf34ce7d",
+      "size_bytes": 1285,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "h2_variance_icc_by_boro.csv",
+      "row_count": null,
+      "sha256": "187d01021c0c952c114af3edde24fa7fed0bbeeeb7e0d4b351d4a31fbf7b6d97",
+      "size_bytes": 541,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "h3_campus_jurisdiction_by_boro.csv",
+      "row_count": null,
+      "sha256": "eb292c6aaf07b50f72539d1a23d1df00dc092f577a694da439305d9f959fdd21",
+      "size_bytes": 2956,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "h4_electric_and_nonthermal_by_boro.csv",
+      "row_count": null,
+      "sha256": "bda37d66223d297d7cc9d967478fa7f266de27197fb9e898eb53a5e84a22d94f",
+      "size_bytes": 842,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "pooled_holdout_building_physics.parquet",
+      "row_count": 11465,
+      "sha256": "1206eccdf246874d84e5503cbe1db4d18ac9ded1842cf3997c17bd54e191e1fb",
+      "size_bytes": 1201605,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "pooled_holdout_campus_entities.parquet",
+      "row_count": 1975,
+      "sha256": "ad2f34af297accc451d6c29955978aba99dfb7d5309da118b889c31123d97b00",
+      "size_bytes": 141865,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "pooled_holdout_nonfilers.parquet",
+      "row_count": 421,
+      "sha256": "76208df73800635da6b51cf98214274ca4d2216bb317f8621454368dcf2eef07",
+      "size_bytes": 23249,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "scorecard.csv",
+      "row_count": null,
+      "sha256": "e09416b70e5e5439b1103b1d847748dc4d4722b7dd0014b9307e65b2dc3fb022",
+      "size_bytes": 56,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    },
+    {
+      "path": "statute_classification_by_boro.csv",
+      "row_count": null,
+      "sha256": "32679b687376142235fb52bf0cb59075e2131916e5947c453bce9fc583271275",
+      "size_bytes": 974,
+      "source": "v3_citywide_replication",
+      "utc_timestamp": "2026-12-12T21:07:53Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T21:07:53Z",
+  "run_metadata": {
+    "bronx_excluded": true,
+    "holdout_boros": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "raw_manifest_sha256": "a782a117a412dc0c3137cd77bb7c475490aa75beaa11892e2fba395442985d94",
+    "replication_predictions_sha256": "4be10991937d645f0f301f962e68eafefdec5ee02c193e827de9c60fcf0c916f",
+    "scope": "v3_citywide_holdout",
+    "statute_classifier_sha256": "4be5d01e983675668844419a8739e7103ce4e21dfee1f474b42384b13406ba80"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

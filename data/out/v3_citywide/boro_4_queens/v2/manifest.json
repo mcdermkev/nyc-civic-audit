@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "path": "ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "bin_clusters.parquet",
+      "row_count": 2086,
+      "sha256": "86ead1c6d878817964d64a69155853d999bae211feb579314e78103fd6528fb4",
+      "size_bytes": 82510,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "bin_statute_counts.parquet",
+      "row_count": 18637,
+      "sha256": "3deb19b201b62aab27c13a2067d52da0f536d60b6544b6937b69d45cdbf59c81",
+      "size_bytes": 124797,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "3ecee90243fa04d2e94b7d6716b8c5013d782e922e99e38991c95e3884d8b7c4",
+      "size_bytes": 15793,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "cbl_nonfilers_queens.parquet",
+      "row_count": 3397,
+      "sha256": "da8456543e98c7fd4caae7a2fc26c1ad9956c11fad70d3cae0250b623359dee9",
+      "size_bytes": 37564,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt1_nonfiler_only.json",
+      "row_count": null,
+      "sha256": "70537a0ade3f5361e82a495a93a0ff1087eda02a7d6be9943048ae974e35fdd7",
+      "size_bytes": 6387,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "430b970b5a04a687049c3354b0209ca6ac13e4aa043a5a52c23e98588c045d93",
+      "size_bytes": 5661,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "4abec60a824a4c6d9804885bd9a9d27eef5f4edf28bab8f98cba04bb479b086f",
+      "size_bytes": 921,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt3_building_physics.parquet",
+      "row_count": 2086,
+      "sha256": "574a468e7bec34d1ef3709e3ce1b8c65848103d71cc5a9e10f334239c6b3bdc7",
+      "size_bytes": 242325,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt3_physics.json",
+      "row_count": null,
+      "sha256": "353aeeb20b2c577e5a6372a15d0df12e79d521c9d0af53272b999e27e626b13e",
+      "size_bytes": 22925,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "rt3_physics.md",
+      "row_count": null,
+      "sha256": "b3eb106e8757f6dcf777b0129625c16d860805017dc8101fa9dbd11d7f8bfc83",
+      "size_bytes": 2302,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    },
+    {
+      "path": "statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "327043ef7ed3ded9ebc689b4d6395787d95812926a5221d55b0ed63d74337d7c",
+      "size_bytes": 324,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:19:59Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:19:59Z",
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

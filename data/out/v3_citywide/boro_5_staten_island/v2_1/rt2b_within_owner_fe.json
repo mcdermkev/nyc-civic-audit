@@ -1,0 +1,132 @@
+{
+  "generated_utc": "2026-12-12T20:44:31Z",
+  "iqr_to_p90_log_thermal_jump_pre1940": 0.4516991318436965,
+  "specs": [
+    {
+      "spec_name": "pre1940_owner_binary_stock_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 1
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 9,
+        "total_events": 194,
+        "beta": -1.356162422314185,
+        "se_qml": 1.136671766488595,
+        "irr": 0.2576476249658633,
+        "ci95_low": 0.02776333302991249,
+        "ci95_high": 2.391006100709494,
+        "p_qml": 0.2328304396887837
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_binary_prosp_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 1
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 9,
+        "total_events": 328,
+        "beta": -1.016819967267723,
+        "se_qml": 1.2043745487887232,
+        "irr": 0.3617434690978244,
+        "ci95_low": 0.034136295284600514,
+        "ci95_high": 3.833407707073624,
+        "p_qml": 0.3985173090204801
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_stock_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 1
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 8,
+        "total_events": 194,
+        "beta": -1.356162422314185,
+        "se_qml": 1.145657453880878,
+        "irr": 0.2576476249658633,
+        "ci95_low": 0.02727864732980769,
+        "ci95_high": 2.433489382665007,
+        "p_qml": 0.23651535413502767
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_prosp_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 1
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 8,
+        "total_events": 328,
+        "beta": -1.016819967267723,
+        "se_qml": 1.213895444369748,
+        "irr": 0.3617434690978244,
+        "ci95_low": 0.033505186265687596,
+        "ci95_high": 3.9056143845091715,
+        "p_qml": 0.40222709508994847
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_cont_stock_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 2
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 9,
+        "total_events": 194,
+        "beta": -0.4272201275816203,
+        "se_qml": 1.4810736347208442,
+        "irr": 0.6523199428108298,
+        "ci95_low": 0.03578865083440074,
+        "ci95_high": 11.889839316873742,
+        "p_qml": 0.7730000056089121
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_cont_prosp_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 2
+      },
+      "pooled_full_sample": {
+        "n_buildings": 11,
+        "n_portfolios": 9,
+        "total_events": 328,
+        "beta": -0.20403589989902704,
+        "se_qml": 1.2313657117217847,
+        "irr": 0.8154330966959855,
+        "ci95_low": 0.07298417115244209,
+        "ci95_high": 9.11062117562947,
+        "p_qml": 0.8683939399035504
+      }
+    },
+    {
+      "spec_name": "alleras_owner_binary_stock_fullctrl",
+      "fe_qml": {
+        "insufficient_groups": true,
+        "n_groups": 2
+      },
+      "pooled_full_sample": {
+        "n_buildings": 66,
+        "n_portfolios": 44,
+        "total_events": 660,
+        "beta": 0.43182385529656453,
+        "se_qml": 0.6342288019375603,
+        "irr": 1.540063817183628,
+        "ci95_low": 0.44429585582850306,
+        "ci95_high": 5.33832699514018,
+        "p_qml": 0.49595725347421715
+      }
+    }
+  ]
+}

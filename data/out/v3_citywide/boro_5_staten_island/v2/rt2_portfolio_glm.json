@@ -1,0 +1,183 @@
+{
+  "generated_utc": "2026-12-12T20:44:15Z",
+  "entity_resolution": {
+    "audit_buildings": 71,
+    "registered_hpd_buildings": 66,
+    "blacklisted_addresses_count": 39,
+    "ambiguous_links_quarantined": 0,
+    "top_10_owner_clusters": [
+      {
+        "owner_cluster_id": "owner_A:100 COLFAX AVE 10306",
+        "n_buildings": 5,
+        "total_open_class_c": 52.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:102116 BARD AVE 10310",
+        "n_buildings": 4,
+        "total_open_class_c": 17.0,
+        "n_top_decile_eui": 1
+      },
+      {
+        "owner_cluster_id": "owner_A:150 BRIELLE AVE 10314",
+        "n_buildings": 4,
+        "total_open_class_c": 3.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:161 RICHMOND RD 10304",
+        "n_buildings": 4,
+        "total_open_class_c": 25.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:1044 NORTHERN BLVD 11576",
+        "n_buildings": 4,
+        "total_open_class_c": 106.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:11835 QUEENS BLVD 11375",
+        "n_buildings": 4,
+        "total_open_class_c": 48.0,
+        "n_top_decile_eui": 1
+      },
+      {
+        "owner_cluster_id": "owner_A:1150 1150 SOUTH AVE 10314",
+        "n_buildings": 3,
+        "total_open_class_c": 7.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:13142 234 ST 11422",
+        "n_buildings": 2,
+        "total_open_class_c": 1.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:150 150 MYRTLE AVE 11201",
+        "n_buildings": 2,
+        "total_open_class_c": 37.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:115 STUYVESANT PL 10301",
+        "n_buildings": 2,
+        "total_open_class_c": 24.0,
+        "n_top_decile_eui": 0
+      }
+    ]
+  },
+  "pooled_nb_glm": {
+    "n_buildings": 71,
+    "poisson_pearson_dispersion": 18.64138218458285,
+    "nb2_alpha_hat": 1.179611642076526,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 47,
+      "effective_clusters_g_star": 30.926380368098158,
+      "max_cluster_size": 5,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 45,
+      "effective_clusters_g_star": 27.85082872928177,
+      "max_cluster_size": 5,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 1.2576239808558447,
+      "se": 0.4825130478580738,
+      "irr": 3.517054961868639,
+      "ci95_low": 1.3660159083994399,
+      "ci95_high": 9.055293960154795,
+      "p_value": 0.009149844513830328
+    },
+    "owner_clustered_se": {
+      "beta": 1.2576239808558447,
+      "se": 0.5636646239979914,
+      "irr": 3.517054961868639,
+      "ci95_low": 1.1651400773051015,
+      "ci95_high": 10.616470796726109,
+      "p_value": 0.025670765308714222
+    },
+    "ops_clustered_se": {
+      "beta": 1.2576239808558447,
+      "se": 0.5515386745350559,
+      "irr": 3.517054961868639,
+      "ci95_low": 1.1931634947341156,
+      "ci95_high": 10.36712542698205,
+      "p_value": 0.022595238704558384
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 559,
+      "irr_median": 3.9802149561851783,
+      "irr_ci95_low": 0.6711465112473096,
+      "irr_ci95_high": 12.508087948377685
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 566,
+      "irr_median": 4.248561078401442,
+      "irr_ci95_low": 0.8294662879514051,
+      "irr_ci95_high": 13.93702586901901
+    }
+  },
+  "pre1940_nb_glm": {
+    "n_buildings": 11,
+    "poisson_pearson_dispersion": 15.683924439887004,
+    "nb2_alpha_hat": 0.48435421745443286,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 9,
+      "effective_clusters_g_star": 8.066666666666666,
+      "max_cluster_size": 2,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 8,
+      "effective_clusters_g_star": 7.117647058823529,
+      "max_cluster_size": 2,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 0.42895408171581856,
+      "se": 0.9962441764568575,
+      "irr": 1.535650518341469,
+      "ci95_low": 0.2179075248470805,
+      "ci95_high": 10.822125193415584,
+      "p_value": 0.6667801630690627
+    },
+    "owner_clustered_se": {
+      "beta": 0.42895408171581856,
+      "se": 0.3348405207786142,
+      "irr": 1.535650518341469,
+      "ci95_low": 0.7966551817752769,
+      "ci95_high": 2.960154616991668,
+      "p_value": 0.2001691474407714
+    },
+    "ops_clustered_se": {
+      "beta": 0.42895408171581856,
+      "se": 0.36502200218815684,
+      "irr": 1.535650518341469,
+      "ci95_low": 0.7508953063665397,
+      "ci95_high": 3.1405476828633776,
+      "p_value": 0.23993638010127827
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 875,
+      "irr_median": 1.4930952758844784,
+      "irr_ci95_low": 0.04065989322357751,
+      "irr_ci95_high": 4315657194.841207
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 907,
+      "irr_median": 1.2244897959184113,
+      "irr_ci95_low": 0.06639233364771224,
+      "irr_ci95_high": 1905920465.8464878
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "entries": [
+    {
+      "path": "audit_summary.json",
+      "row_count": null,
+      "sha256": "fcfd4bfdab10b69603e465aa692a0b0e77fbc1a4eac80736eb008ffde1401041",
+      "size_bytes": 22963,
+      "source": "src/build_audit.py",
+      "utc_timestamp": "2026-12-12T20:17:41Z"
+    },
+    {
+      "path": "brooklyn_bin_audit.parquet",
+      "row_count": 3845,
+      "sha256": "0000882918003eae649d89004fcef3b63cc21c8edc05212e439c819605bb648d",
+      "size_bytes": 498381,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-12T20:17:40Z"
+    },
+    {
+      "path": "brooklyn_briefing.md",
+      "row_count": null,
+      "sha256": "03e00ce422232f70b7341e165acb72a961d54a2bedde85f893064f72969c9c79",
+      "size_bytes": 4725,
+      "source": "src/build_audit.py",
+      "utc_timestamp": "2026-12-12T20:17:41Z"
+    },
+    {
+      "path": "brooklyn_campus_ledger.parquet",
+      "row_count": 2002,
+      "sha256": "2ae5e305fd90bb17f9409203ff13236ed74d9e6e25d2d2a710a09adcd1d5a066",
+      "size_bytes": 123721,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-12T20:17:40Z"
+    },
+    {
+      "path": "exclusion_ledger.parquet",
+      "row_count": 6437,
+      "sha256": "eaa06e55c3c2b7146abffced870f29c2a4361dd53a88a71d4ca5edd0be7dae7b",
+      "size_bytes": 908223,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-12T20:17:40Z"
+    },
+    {
+      "path": "exclusion_ledger_summary.csv",
+      "row_count": null,
+      "sha256": "5d21cadb5b249f9b057b6983d78879fbde4343868ab5b4b0f81a2578c5919290",
+      "size_bytes": 251,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-12T20:17:40Z"
+    },
+    {
+      "path": "hpd_status_matrix.csv",
+      "row_count": null,
+      "sha256": "d45cd429c75ba498eb9601382558775ee60cdecaadd83e6d594018e6f8d1cfc6",
+      "size_bytes": 1854,
+      "source": "sql/build_audit.sql",
+      "utc_timestamp": "2026-12-12T20:17:41Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:17:41Z",
+  "run_metadata": {
+    "raw_dir": "C:\\Users\\mcder\\.gemini\\antigravity\\scratch\\nyc-civic-audit\\data\\raw\\v3_citywide",
+    "raw_manifest_sha256": "a782a117a412dc0c3137cd77bb7c475490aa75beaa11892e2fba395442985d94",
+    "report_year": 2024
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

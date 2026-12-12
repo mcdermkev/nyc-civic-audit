@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {
+      "path": "campus_jurisdiction_entities.parquet",
+      "row_count": 61,
+      "sha256": "fc506567b5501930f473b5a03424dc7da845767445eedf0cc8c37d9d91f98c0a",
+      "size_bytes": 15510,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    },
+    {
+      "path": "campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "0812d42510f160052c1952b735ecea53274f2491cb541b3aa718ae8953223a21",
+      "size_bytes": 278,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    },
+    {
+      "path": "campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size_bytes": 1,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    },
+    {
+      "path": "campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "1f1b66fd4def2416b6efa733bacbb0e830ab4128a2af71f50406849ae4ab4e5d",
+      "size_bytes": 4753,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    },
+    {
+      "path": "campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "0d858bd630f4a09b1bb9bb808612105847123cc704184e81bf76dd576366737d",
+      "size_bytes": 1901,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    },
+    {
+      "path": "rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "4b56bb50a4b7d340bf71d0ee497896fe23bdb697cb0fbc6a60d17ed343f25e75",
+      "size_bytes": 1693,
+      "source": "v3_boro_5",
+      "utc_timestamp": "2026-12-12T20:44:39Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:44:39Z",
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

@@ -1,0 +1,183 @@
+{
+  "generated_utc": "2026-12-12T20:19:52Z",
+  "entity_resolution": {
+    "audit_buildings": 2086,
+    "registered_hpd_buildings": 2023,
+    "blacklisted_addresses_count": 371,
+    "ambiguous_links_quarantined": 0,
+    "top_10_owner_clusters": [
+      {
+        "owner_cluster_id": "owner_A:1720 WEST 57TH ST 10019",
+        "n_buildings": 54,
+        "total_open_class_c": 1741.0,
+        "n_top_decile_eui": 10
+      },
+      {
+        "owner_cluster_id": "owner_A:15310 88 AVE 11423",
+        "n_buildings": 33,
+        "total_open_class_c": 168.0,
+        "n_top_decile_eui": 2
+      },
+      {
+        "owner_cluster_id": "owner_A:1101 162 ST 11357",
+        "n_buildings": 31,
+        "total_open_class_c": 31.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:10818 108 18 QUEENS BLVD 11375",
+        "n_buildings": 25,
+        "total_open_class_c": 188.0,
+        "n_top_decile_eui": 2
+      },
+      {
+        "owner_cluster_id": "owner_A:4568 MANHATTAN COLLEGE PARWAY 10470",
+        "n_buildings": 24,
+        "total_open_class_c": 222.0,
+        "n_top_decile_eui": 2
+      },
+      {
+        "owner_cluster_id": "owner_N:118 80 METROPOLITAN REALTY LLC",
+        "n_buildings": 23,
+        "total_open_class_c": 103.0,
+        "n_top_decile_eui": 10
+      },
+      {
+        "owner_cluster_id": "owner_A:10525 88 ST 11417",
+        "n_buildings": 23,
+        "total_open_class_c": 129.0,
+        "n_top_decile_eui": 3
+      },
+      {
+        "owner_cluster_id": "owner_N:23 45 55 BELL OWNERS CORP",
+        "n_buildings": 19,
+        "total_open_class_c": 39.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_N:ARGENTINE LEASING LIMITED PARTNERSHIP",
+        "n_buildings": 18,
+        "total_open_class_c": 183.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:7001 BRUSH HOLLOW RD 11590",
+        "n_buildings": 18,
+        "total_open_class_c": 147.0,
+        "n_top_decile_eui": 2
+      }
+    ]
+  },
+  "pooled_nb_glm": {
+    "n_buildings": 2086,
+    "poisson_pearson_dispersion": 20.726321850697463,
+    "nb2_alpha_hat": 1.9395472153177578,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 1033,
+      "effective_clusters_g_star": 285.5621472634204,
+      "max_cluster_size": 54,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 665,
+      "effective_clusters_g_star": 140.2680678228354,
+      "max_cluster_size": 77,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 0.47993157407839904,
+      "se": 0.10763679886676575,
+      "irr": 1.6159638245957777,
+      "ci95_low": 1.3086073083499319,
+      "ci95_high": 1.995510085982128,
+      "p_value": 8.241758233635409e-06
+    },
+    "owner_clustered_se": {
+      "beta": 0.47993157407839904,
+      "se": 0.11672184483335357,
+      "irr": 1.6159638245957777,
+      "ci95_low": 1.285511583025791,
+      "ci95_high": 2.0313617682508447,
+      "p_value": 3.926636648017944e-05
+    },
+    "ops_clustered_se": {
+      "beta": 0.47993157407839904,
+      "se": 0.12247920573851115,
+      "irr": 1.6159638245957777,
+      "ci95_low": 1.2710868613585549,
+      "ci95_high": 2.054414345539831,
+      "p_value": 8.91113669108676e-05
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 1000,
+      "irr_median": 1.6070583197628656,
+      "irr_ci95_low": 1.2305696962235735,
+      "irr_ci95_high": 2.052653676564705
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 1000,
+      "irr_median": 1.61218701768273,
+      "irr_ci95_low": 1.2203174814308946,
+      "irr_ci95_high": 2.0635441158146537
+    }
+  },
+  "pre1940_nb_glm": {
+    "n_buildings": 694,
+    "poisson_pearson_dispersion": 23.37656683716413,
+    "nb2_alpha_hat": 1.7751850277116275,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 376,
+      "effective_clusters_g_star": 119.1578426521524,
+      "max_cluster_size": 41,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 285,
+      "effective_clusters_g_star": 90.32933233308327,
+      "max_cluster_size": 41,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 0.21001809765355794,
+      "se": 0.1806600505836986,
+      "irr": 1.2337003868369059,
+      "ci95_low": 0.8658222881293189,
+      "ci95_high": 1.7578857293798418,
+      "p_value": 0.24503065206004748
+    },
+    "owner_clustered_se": {
+      "beta": 0.21001809765355794,
+      "se": 0.1799467910656733,
+      "irr": 1.2337003868369059,
+      "ci95_low": 0.8670335443295981,
+      "ci95_high": 1.7554299420541735,
+      "p_value": 0.24316505613319106
+    },
+    "ops_clustered_se": {
+      "beta": 0.21001809765355794,
+      "se": 0.1772881328623522,
+      "irr": 1.2337003868369059,
+      "ci95_low": 0.8715634224654425,
+      "ci95_high": 1.7463062414621686,
+      "p_value": 0.23616989065730165
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 972,
+      "irr_median": 1.2809034830280295,
+      "irr_ci95_low": 0.8687761915943,
+      "irr_ci95_high": 1.877388203970673
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 975,
+      "irr_median": 1.2926902722002656,
+      "irr_ci95_low": 0.8891134759067092,
+      "irr_ci95_high": 1.8773285034609077
+    }
+  }
+}

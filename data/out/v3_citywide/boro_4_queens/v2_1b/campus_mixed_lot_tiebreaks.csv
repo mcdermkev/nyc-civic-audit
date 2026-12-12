@@ -1,0 +1,17 @@
+campus_entity_id,assigned_primary,assigned_detailed,candidate_flags,ownertypes,pathways,bldgclasses
+CAMPUS_0167,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2|CP3,RM
+CAMPUS_0178,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0347,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0348,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0349,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0350,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0352,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2|NOT_IN_CBL,D4
+CAMPUS_0354,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0452,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP3|NOT_IN_CBL,R0|RM
+CAMPUS_0499,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0503,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4|Z9
+CAMPUS_0528,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0534,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0535,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2|NOT_IN_CBL,D4
+CAMPUS_0536,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4
+CAMPUS_0538,coop_condo,coop_condo,coop_condo|tax_exempt_x_hdfc,X,CP2,D4

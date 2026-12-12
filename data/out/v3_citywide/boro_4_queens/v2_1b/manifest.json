@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "path": "campus_jurisdiction_entities.parquet",
+      "row_count": 546,
+      "sha256": "e2bc404ed3aa88744ec8b3ec8824278530b64c3cddc098e15742adbadbe8a6f3",
+      "size_bytes": 60913,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:38Z"
+    },
+    {
+      "path": "campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "4f153f36477236467e9fc863a17a0d3dcef0cd9c66482737f7ba7190ef65d120",
+      "size_bytes": 545,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:38Z"
+    },
+    {
+      "path": "campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "dad709443d4a499595880836671e2bb9512828a21cb4b55659a9229a73dbd6bf",
+      "size_bytes": 1295,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:38Z"
+    },
+    {
+      "path": "campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "5bcd921d30a61158bca5ee197c1d8a258f452d1eed1f03bb72c0388539acba40",
+      "size_bytes": 5856,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:38Z"
+    },
+    {
+      "path": "campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "e05a509e6995379e24da4dff9e4ebe1a1b264460b13e973d52887986b5566cbf",
+      "size_bytes": 1976,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:38Z"
+    },
+    {
+      "path": "ops_cross_owner_dist.csv",
+      "row_count": null,
+      "sha256": "324d220a430f738e97869f1370c65bed01abf88cb096f7b981a1280d27fa9632",
+      "size_bytes": 1609,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:39Z"
+    },
+    {
+      "path": "rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "90f34fb3dded5d2c301233dd7e4d010dde3809e5c463ef735c4a7e3b3e4ca8b3",
+      "size_bytes": 2571,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:39Z"
+    },
+    {
+      "path": "rt2c_variance_check.md",
+      "row_count": null,
+      "sha256": "eafea99690b2222289d9c2912b51794e3bad72df4b9cab3c9ab5d5de2328e1c4",
+      "size_bytes": 1083,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:39Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:21:39Z",
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

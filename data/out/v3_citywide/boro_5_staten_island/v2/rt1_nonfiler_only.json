@@ -1,0 +1,122 @@
+{
+  "boro": 5,
+  "cbl_ll84_covered_bins": 4341,
+  "nonfiler_total_bins": 3248,
+  "nonfiler_single_bldg_mf_3plus": 7,
+  "comparisons_single_bldg_mf": [
+    {
+      "era": "all_eras",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_all_eras",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 7,
+          "median": 0.0,
+          "iqr": 0.0,
+          "mean": 0.007763975155279503,
+          "total_events": 5,
+          "total_units": 289
+        },
+        "group_b": {
+          "n": 35,
+          "median": 0.015151515151515152,
+          "iqr": 0.06844344344344344,
+          "mean": 0.06321581132518728,
+          "total_events": 239,
+          "total_units": 3074
+        },
+        "rate_ratio_mean": 0.12281698189936982,
+        "mann_whitney_u": 63.0,
+        "mann_whitney_p": 0.036598244593725154,
+        "permutation_p": 0.12418758124187582
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_all_eras",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 7,
+          "median": 0.0,
+          "iqr": 0.0,
+          "mean": 0.007763975155279503,
+          "total_events": 5,
+          "total_units": 289
+        },
+        "group_b": {
+          "n": 8,
+          "median": 0.37454212454212454,
+          "iqr": 0.3292811131870277,
+          "mean": 0.3310045857259404,
+          "total_events": 156,
+          "total_units": 554
+        },
+        "rate_ratio_mean": 0.023455793333654263,
+        "mann_whitney_u": 5.0,
+        "mann_whitney_p": 0.00605627386921924,
+        "permutation_p": 0.004999500049995001
+      }
+    },
+    {
+      "era": "pre-1940",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_pre-1940",
+        "insufficient_n": true,
+        "n_a": 0,
+        "n_b": 5
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_pre-1940",
+        "insufficient_n": true,
+        "n_a": 0,
+        "n_b": 3
+      }
+    },
+    {
+      "era": "1940-1979",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_1940-1979",
+        "insufficient_n": true,
+        "n_a": 0,
+        "n_b": 16
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_1940-1979",
+        "insufficient_n": true,
+        "n_a": 0,
+        "n_b": 5
+      }
+    },
+    {
+      "era": "1980+",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_1980+",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 7,
+          "median": 0.0,
+          "iqr": 0.0,
+          "mean": 0.007763975155279503,
+          "total_events": 5,
+          "total_units": 289
+        },
+        "group_b": {
+          "n": 14,
+          "median": 0.0,
+          "iqr": 0.04128787878787879,
+          "mean": 0.04250395300285102,
+          "total_events": 49,
+          "total_units": 877
+        },
+        "rate_ratio_mean": 0.18266477837387787,
+        "mann_whitney_u": 36.0,
+        "mann_whitney_p": 0.2663394162967956,
+        "permutation_p": 0.31656834316568344
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_1980+",
+        "insufficient_n": true,
+        "n_a": 7,
+        "n_b": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+violationstatus,currentstatus,row_count,class_a,class_b,class_c,is_no_access,is_certification_status
+Close,VIOLATION CLOSED,20672,0,0,20672,false,false
+Close,VIOLATION DISMISSED,5755,0,0,5755,false,false
+Open,NOV SENT OUT,5470,0,0,5470,false,false
+Open,NOTICE OF ISSUANCE SENT TO TENANT,942,0,0,942,false,false
+Open,NOT COMPLIED WITH,673,0,0,673,false,false
+Open,FIRST NO ACCESS TO RE- INSPECT VIOLATION,600,0,0,600,true,false
+Open,DEFECT LETTER ISSUED,400,0,0,400,false,false
+Close,VIOLATION WILL BE REINSPECTED,294,0,0,294,false,false
+Open,NOV CERTIFIED LATE,256,0,0,256,false,true
+Open,VIOLATION WILL BE REINSPECTED,158,0,0,158,false,false
+Open,INVALID CERTIFICATION,123,0,0,123,false,true
+Open,CIV14 MAILED,119,0,0,119,false,false
+Open,FALSE CERTIFICATION,78,0,0,78,false,true
+Open,CERTIFICATION POSTPONMENT DENIED,73,0,0,73,false,true
+Open,NOV CERTIFIED ON TIME,53,0,0,53,false,true
+Open,VIOLATION OPEN,26,0,0,26,false,false
+Open,"LEAD DOCS SUBMITTED, NOT ACCEPTABLE",13,0,0,13,false,false
+Open,CERTIFICATION POSTPONMENT GRANTED,8,0,0,8,false,true
+Open,SECOND NO ACCESS TO RE-INSPECT VIOLATION,8,0,0,8,true,false
+Close,NOV CERTIFIED LATE,3,0,0,3,false,true
+Close,"LEAD DOCS SUBMITTED, ACCEPTABLE",1,0,0,1,false,false
+Close,NOV SENT OUT,1,0,0,1,false,false

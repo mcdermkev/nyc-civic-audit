@@ -1,0 +1,212 @@
+{
+  "boro": 4,
+  "cbl_ll84_covered_bins": 17415,
+  "nonfiler_total_bins": 3397,
+  "nonfiler_single_bldg_mf_3plus": 281,
+  "comparisons_single_bldg_mf": [
+    {
+      "era": "all_eras",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_all_eras",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 281,
+          "median": 0.0,
+          "iqr": 0.007366482504604052,
+          "mean": 0.1225284712801949,
+          "total_events": 1508,
+          "total_units": 28499
+        },
+        "group_b": {
+          "n": 1046,
+          "median": 0.033520599250936325,
+          "iqr": 0.11540408689248896,
+          "mean": 0.11063397205591755,
+          "total_events": 7648,
+          "total_units": 92863
+        },
+        "rate_ratio_mean": 1.1075121773469865,
+        "mann_whitney_u": 88677.5,
+        "mann_whitney_p": 5.109346456206642e-26,
+        "permutation_p": 0.6341365863413658
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_all_eras",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 281,
+          "median": 0.0,
+          "iqr": 0.007366482504604052,
+          "mean": 0.1225284712801949,
+          "total_events": 1508,
+          "total_units": 28499
+        },
+        "group_b": {
+          "n": 210,
+          "median": 0.10172413793103449,
+          "iqr": 0.26851377071204663,
+          "mean": 0.22569292966510993,
+          "total_events": 2802,
+          "total_units": 14480
+        },
+        "rate_ratio_mean": 0.5428990241830189,
+        "mann_whitney_u": 13545.5,
+        "mann_whitney_p": 2.649998646106852e-28,
+        "permutation_p": 0.014098590140985901
+      }
+    },
+    {
+      "era": "pre-1940",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_pre-1940",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 44,
+          "median": 0.09610983981693363,
+          "iqr": 0.50625,
+          "mean": 0.5927904298887543,
+          "total_events": 1029,
+          "total_units": 4134
+        },
+        "group_b": {
+          "n": 345,
+          "median": 0.05714285714285714,
+          "iqr": 0.17307692307692307,
+          "mean": 0.14883791335665136,
+          "total_events": 3038,
+          "total_units": 21693
+        },
+        "rate_ratio_mean": 3.9827918607558424,
+        "mann_whitney_u": 8824.5,
+        "mann_whitney_p": 0.0761606064191461,
+        "permutation_p": 9.999000099990002e-05
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_pre-1940",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 44,
+          "median": 0.09610983981693363,
+          "iqr": 0.50625,
+          "mean": 0.5927904298887543,
+          "total_events": 1029,
+          "total_units": 4134
+        },
+        "group_b": {
+          "n": 107,
+          "median": 0.16666666666666666,
+          "iqr": 0.42706031521024934,
+          "mean": 0.30729913404284676,
+          "total_events": 1730,
+          "total_units": 5685
+        },
+        "rate_ratio_mean": 1.9290338442870505,
+        "mann_whitney_u": 2209.0,
+        "mann_whitney_p": 0.5527675090725309,
+        "permutation_p": 0.0341965803419658
+      }
+    },
+    {
+      "era": "1940-1979",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_1940-1979",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 28,
+          "median": 0.0,
+          "iqr": 0.08958333333333333,
+          "mean": 0.1605506914780515,
+          "total_events": 299,
+          "total_units": 2893
+        },
+        "group_b": {
+          "n": 515,
+          "median": 0.033707865168539325,
+          "iqr": 0.0949874686716792,
+          "mean": 0.0881571564124978,
+          "total_events": 3978,
+          "total_units": 49080
+        },
+        "rate_ratio_mean": 1.8211872752203548,
+        "mann_whitney_u": 5686.0,
+        "mann_whitney_p": 0.056737354423412385,
+        "permutation_p": 0.037696230376962306
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_1940-1979",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 28,
+          "median": 0.0,
+          "iqr": 0.08958333333333333,
+          "mean": 0.1605506914780515,
+          "total_events": 299,
+          "total_units": 2893
+        },
+        "group_b": {
+          "n": 81,
+          "median": 0.07936507936507936,
+          "iqr": 0.20315315315315316,
+          "mean": 0.16809689879233639,
+          "total_events": 1034,
+          "total_units": 7860
+        },
+        "rate_ratio_mean": 0.9551079920658898,
+        "mann_whitney_u": 735.5,
+        "mann_whitney_p": 0.005175913158828099,
+        "permutation_p": 0.9004099590040996
+      }
+    },
+    {
+      "era": "1980+",
+      "nonfiler_vs_iqr": {
+        "label": "nonfiler_vs_iqr_1980+",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 208,
+          "median": 0.0,
+          "iqr": 0.0,
+          "mean": 0.01852068342905834,
+          "total_events": 180,
+          "total_units": 21340
+        },
+        "group_b": {
+          "n": 186,
+          "median": 0.002209137924619563,
+          "iqr": 0.06536989795918367,
+          "mean": 0.10200601672047674,
+          "total_events": 632,
+          "total_units": 22090
+        },
+        "rate_ratio_mean": 0.18156461770103105,
+        "mann_whitney_u": 12223.0,
+        "mann_whitney_p": 2.4945978830244247e-14,
+        "permutation_p": 9.999000099990002e-05
+      },
+      "nonfiler_vs_top_decile": {
+        "label": "nonfiler_vs_top_1980+",
+        "insufficient_n": false,
+        "group_a": {
+          "n": 208,
+          "median": 0.0,
+          "iqr": 0.0,
+          "mean": 0.01852068342905834,
+          "total_events": 180,
+          "total_units": 21340
+        },
+        "group_b": {
+          "n": 22,
+          "median": 0.0,
+          "iqr": 0.04450757575757576,
+          "mean": 0.04084814022314762,
+          "total_events": 38,
+          "total_units": 935
+        },
+        "rate_ratio_mean": 0.4534033453636435,
+        "mann_whitney_u": 1679.0,
+        "mann_whitney_p": 0.001710505045645362,
+        "permutation_p": 0.1366863313668633
+      }
+    }
+  ]
+}

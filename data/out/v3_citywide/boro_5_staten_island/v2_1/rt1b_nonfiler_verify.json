@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-12-12T20:44:28Z",
+  "reconciliation": {
+    "total_cbl_ll84_nonfilers": 3248,
+    "single_bldg_mf_3plus": 7,
+    "campus_multibldg": 3165,
+    "other_non_mf_non_campus": 75
+  },
+  "pre1940_178_verification": {
+    "original_n": 0,
+    "original_mean_class_c_per_unit": null,
+    "truly_delinquent_n": 0,
+    "truly_delinquent_vs_iqr": {
+      "insufficient_n": true,
+      "group_a": {
+        "n": 0,
+        "mean": null
+      },
+      "group_b": {
+        "n": 5,
+        "mean": 0.11385226213865487
+      }
+    },
+    "truly_delinquent_vs_top_decile": {
+      "insufficient_n": true,
+      "group_a": {
+        "n": 0,
+        "mean": null
+      },
+      "group_b": {
+        "n": 3,
+        "mean": 0.3531239446133063
+      }
+    }
+  },
+  "nonfilers_159_other_profile": {
+    "total_n": 76,
+    "breakdown": []
+  }
+}

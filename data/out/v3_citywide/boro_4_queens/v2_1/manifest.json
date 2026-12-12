@@ -1,0 +1,136 @@
+{
+  "entries": [
+    {
+      "path": "campus_entities.parquet",
+      "row_count": 546,
+      "sha256": "04b3c2068ccddcf0d585b93597a448d1acc7f955a04cf2e6c9c2d651adf391e6",
+      "size_bytes": 53041,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "campus_entity_bins.parquet",
+      "row_count": 12414,
+      "sha256": "78827feff93ba9907ac57e5693b9d5dde885fb7b58d346d763d2b7727804f8a9",
+      "size_bytes": 25464,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "campus_profile.json",
+      "row_count": null,
+      "sha256": "e2192a25952e573ffca4e319610a329c703a690fe1129e788418495502780e3c",
+      "size_bytes": 3407,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "campus_profile.md",
+      "row_count": null,
+      "sha256": "356d26c117525d8959e7fd00ca51398a1cbca76c8ca7fb7b51065cc2a96e49c6",
+      "size_bytes": 1497,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "campus_profile_summary.csv",
+      "row_count": null,
+      "sha256": "9f895dd7f033e67f321463de623216d34ae30b8de55e0be316397c1c5a874dc1",
+      "size_bytes": 852,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "ll84_electric_meter_enum.csv",
+      "row_count": null,
+      "sha256": "f3f151e541accf4dc262bf2428698c468558e412d00ccd36a847e88e90a84b86",
+      "size_bytes": 329,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "nonfilers_159_other.csv",
+      "row_count": null,
+      "sha256": "e66df354f277c0961a4771d2150ce1361c03c039081dc1fec67f62c02b3483a9",
+      "size_bytes": 33679,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "pre1940_nonfilers_classified.csv",
+      "row_count": null,
+      "sha256": "a8992aafb7efe9aab85062affd3da3eede2a423c2cd532f78c7b56dfe50e3f80",
+      "size_bytes": 5992,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt1b_nonfiler_verify.json",
+      "row_count": null,
+      "sha256": "f20161d0dc2cd70386e76eef8fd0a878865ea59d12650fd46436a553422232f7",
+      "size_bytes": 6479,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt1b_nonfiler_verify.md",
+      "row_count": null,
+      "sha256": "985f612a23228ccb45c0f899e4823b77dac3e06a9be53ef1c65566b0643fd6b2",
+      "size_bytes": 2254,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt2b_identifying_portfolios.csv",
+      "row_count": null,
+      "sha256": "e277e3fbc7980a28cb8ade4045bc572fd795375a692bf2a351fd1a0c6f438ce3",
+      "size_bytes": 3509,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt2b_within_owner_fe.json",
+      "row_count": null,
+      "sha256": "8d139a980d882a37a3f003254f6ce867872c9e152ffd2d1936e68987f24ec462",
+      "size_bytes": 23701,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt2b_within_owner_fe.md",
+      "row_count": null,
+      "sha256": "f19f6e8dc9978c2280f24db0318b4ffb959e5d96f80eadbb6eee05fafff2ac6a",
+      "size_bytes": 2382,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt3b_electric_subset.json",
+      "row_count": null,
+      "sha256": "2b591b665f9962107ef1fcffb985f18e9cf747fb46b27a29f2fc784f5be0d243",
+      "size_bytes": 7686,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt3b_electric_subset.md",
+      "row_count": null,
+      "sha256": "ccac6594aff381cc1b7d88cb5fbf6035043df0280c89614f557ce926ff729c87",
+      "size_bytes": 2447,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    },
+    {
+      "path": "rt3b_nonthermal_decomp.csv",
+      "row_count": null,
+      "sha256": "20c67984654a628305ddd10621a0fc2bb3dd3c871b2761358a57ce5422685f5a",
+      "size_bytes": 807,
+      "source": "v3_boro_4",
+      "utc_timestamp": "2026-12-12T20:21:34Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:21:34Z",
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

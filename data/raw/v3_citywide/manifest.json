@@ -1,0 +1,409 @@
+{
+  "entries": [
+    {
+      "metadata": {
+        "row_count": 61148,
+        "source": "https://www.nyc.gov/assets/buildings/excel/cbl26.xlsx",
+        "xlsx_sha256": "5593fd422fa4688fb48c50263ade31215a8e671b33cdd119a46fe668a6dd780a"
+      },
+      "path": "dob_cbl_2026.parquet",
+      "row_count": 61148,
+      "sha256": "01ff87037255a7db18b59276ef62b491a60f3b3a0ca30cd540a39f531ecddff4",
+      "size_bytes": 1511119,
+      "source": "https://www.nyc.gov/assets/buildings/excel/cbl26.xlsx",
+      "utc_timestamp": "2026-12-12T19:48:45Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 170784,
+        "dataset_id": "ic3t-wcy2",
+        "expected_count": 170784,
+        "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+        "where_clause": "borough='BROOKLYN' AND job_type IN ('A1', 'DM', 'NB')"
+      },
+      "path": "dob_major_jobs_brooklyn.parquet",
+      "row_count": 170784,
+      "sha256": "85efab5d97a45537bd3ee8ecea328f11f81c2cd37ea577489a1153e775409f31",
+      "size_bytes": 17158331,
+      "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+      "utc_timestamp": "2026-12-12T20:06:13Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 82759,
+        "dataset_id": "ic3t-wcy2",
+        "expected_count": 82759,
+        "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+        "where_clause": "borough='MANHATTAN' AND job_type IN ('A1', 'DM', 'NB')"
+      },
+      "path": "dob_major_jobs_manhattan.parquet",
+      "row_count": 82759,
+      "sha256": "dca16b56d41c9c5b72afdb46bc98e1174bc2aadd0a2e214636c907342597610c",
+      "size_bytes": 10032713,
+      "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+      "utc_timestamp": "2026-12-12T19:52:03Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 183216,
+        "dataset_id": "ic3t-wcy2",
+        "expected_count": 183216,
+        "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+        "where_clause": "borough='QUEENS' AND job_type IN ('A1', 'DM', 'NB')"
+      },
+      "path": "dob_major_jobs_queens.parquet",
+      "row_count": 183216,
+      "sha256": "3fe261c766c418258e2ede37f02c37ccc31cba15c60108a2060f62de9640eaa1",
+      "size_bytes": 19782266,
+      "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+      "utc_timestamp": "2026-12-12T20:14:48Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 76729,
+        "dataset_id": "ic3t-wcy2",
+        "expected_count": 76729,
+        "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+        "where_clause": "borough='STATEN ISLAND' AND job_type IN ('A1', 'DM', 'NB')"
+      },
+      "path": "dob_major_jobs_staten_island.parquet",
+      "row_count": 76729,
+      "sha256": "0f83f60bbb65839d407f3a742c2702898a328252d90656b3c6bf63a4eaa466b1",
+      "size_bytes": 6211333,
+      "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+      "utc_timestamp": "2026-12-12T20:17:24Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 922269,
+        "dataset_id": "wvxf-dwi5",
+        "expected_count": 922269,
+        "source_url": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+        "where_clause": "boroid=3 AND class='C'"
+      },
+      "path": "hpd_brooklyn.parquet",
+      "row_count": 922269,
+      "sha256": "8bc6231ebd5a070ab85cc05e02348bfd235de909d4d83112bf90546ef4b03632",
+      "size_bytes": 64946910,
+      "source": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+      "utc_timestamp": "2026-12-12T20:05:21Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 744753,
+        "dataset_id": "feu5-w2e2",
+        "source_url": "https://data.cityofnewyork.us/resource/feu5-w2e2.csv"
+      },
+      "path": "hpd_contacts.parquet",
+      "row_count": 744753,
+      "sha256": "e7910dfaf6462b39431d2de372034df0ecc9910242f024dbb395c73b606e9092",
+      "size_bytes": 12364106,
+      "source": "https://data.cityofnewyork.us/resource/feu5-w2e2.csv",
+      "utc_timestamp": "2026-12-12T19:48:45Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 533074,
+        "dataset_id": "wvxf-dwi5",
+        "expected_count": 533074,
+        "source_url": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+        "where_clause": "boroid=1 AND class='C'"
+      },
+      "path": "hpd_manhattan.parquet",
+      "row_count": 533074,
+      "sha256": "275ffb562cc20dee680c5f6271d828db2c4b2836bdde0969617aa2265027e71e",
+      "size_bytes": 35237277,
+      "source": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+      "utc_timestamp": "2026-12-12T19:51:45Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 275831,
+        "dataset_id": "wvxf-dwi5",
+        "expected_count": 275831,
+        "source_url": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+        "where_clause": "boroid=4 AND class='C'"
+      },
+      "path": "hpd_queens.parquet",
+      "row_count": 275831,
+      "sha256": "ebe8c8569411aef2c69410ba89065188ded83cfbae60e1d4f62d6c6b9edd4bbc",
+      "size_bytes": 20293890,
+      "source": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+      "utc_timestamp": "2026-12-12T20:14:21Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 80850,
+        "dataset_id": "tesw-yqqr",
+        "expected_count": 80850,
+        "source_url": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+        "where_clause": "boroid=3"
+      },
+      "path": "hpd_registrations_brooklyn.parquet",
+      "row_count": 80850,
+      "sha256": "d05fa2aef5a8ffa8b093a07069f3532662cabb22fcd3ea13ddb804e628502916",
+      "size_bytes": 2392208,
+      "source": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+      "utc_timestamp": "2026-12-12T20:05:37Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 29117,
+        "dataset_id": "tesw-yqqr",
+        "expected_count": 29117,
+        "source_url": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+        "where_clause": "boroid=1"
+      },
+      "path": "hpd_registrations_manhattan.parquet",
+      "row_count": 29117,
+      "sha256": "23063f2a0185cc67a0b2dbbae9dad656a6e0a8467041aeef7f594d27b92ea989",
+      "size_bytes": 740142,
+      "source": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+      "utc_timestamp": "2026-12-12T19:51:53Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 45317,
+        "dataset_id": "tesw-yqqr",
+        "expected_count": 45317,
+        "source_url": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+        "where_clause": "boroid=4"
+      },
+      "path": "hpd_registrations_queens.parquet",
+      "row_count": 45317,
+      "sha256": "6c834c556923ad0775d99de1efd5a9cebb5d1acc1b7c8b3f8e99c2d7b8face46",
+      "size_bytes": 1433688,
+      "source": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+      "utc_timestamp": "2026-12-12T20:14:31Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 6032,
+        "dataset_id": "tesw-yqqr",
+        "expected_count": 6032,
+        "source_url": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+        "where_clause": "boroid=5"
+      },
+      "path": "hpd_registrations_staten_island.parquet",
+      "row_count": 6032,
+      "sha256": "f04f4eebf8b8e1c7e118514616e421daf47946fa5e85253f142e21daea2ec492",
+      "size_bytes": 181151,
+      "source": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+      "utc_timestamp": "2026-12-12T20:16:46Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 35726,
+        "dataset_id": "wvxf-dwi5",
+        "expected_count": 35726,
+        "source_url": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+        "where_clause": "boroid=5 AND class='C'"
+      },
+      "path": "hpd_staten_island.parquet",
+      "row_count": 35726,
+      "sha256": "8d74169ae2375c7e612b76abefa76a0524fe8d4bedd6d38e88755ed26eab80d0",
+      "size_bytes": 2281785,
+      "source": "https://data.cityofnewyork.us/resource/wvxf-dwi5.csv",
+      "utc_timestamp": "2026-12-12T20:16:45Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 2838,
+        "dataset_id": "tb8q-a3ar",
+        "expected_count": 2838,
+        "source_url": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+        "where_clause": "boro_short_name='BK'"
+      },
+      "path": "hpd_vacate_orders_brooklyn.parquet",
+      "row_count": 2838,
+      "sha256": "0beaba7ef4cb6cf253a1ba49dbd8144dfbc589ea5a14c12d4afcd89adcedcbf2",
+      "size_bytes": 134972,
+      "source": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+      "utc_timestamp": "2026-12-12T20:05:38Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 1194,
+        "dataset_id": "tb8q-a3ar",
+        "expected_count": 1194,
+        "source_url": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+        "where_clause": "boro_short_name='MN'"
+      },
+      "path": "hpd_vacate_orders_manhattan.parquet",
+      "row_count": 1194,
+      "sha256": "67a34a214062ce579a5d73c18c54b7ea89c96c67610e49bb9ceea7bb01f530b4",
+      "size_bytes": 90437,
+      "source": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+      "utc_timestamp": "2026-12-12T19:51:54Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 2114,
+        "dataset_id": "tb8q-a3ar",
+        "expected_count": 2114,
+        "source_url": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+        "where_clause": "boro_short_name='QN'"
+      },
+      "path": "hpd_vacate_orders_queens.parquet",
+      "row_count": 2114,
+      "sha256": "e8d5b8d437580e4f401ce4a0ea9774c24b51e59f3dd4a3d1c86c8f4904802003",
+      "size_bytes": 108171,
+      "source": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+      "utc_timestamp": "2026-12-12T20:14:31Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 272,
+        "dataset_id": "tb8q-a3ar",
+        "expected_count": 272,
+        "source_url": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+        "where_clause": "boro_short_name='SI'"
+      },
+      "path": "hpd_vacate_orders_staten_island.parquet",
+      "row_count": 272,
+      "sha256": "4c577563970403a3912adcdd96b89a55fce8c38f89bdda4adc2d3b27e0cf98f4",
+      "size_bytes": 25414,
+      "source": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+      "utc_timestamp": "2026-12-12T20:16:46Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 35398,
+        "dataset_id": "5zyy-y8am",
+        "expected_count": 35398,
+        "source_url": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+        "where_clause": "upper(borough)='BROOKLYN' OR nyc_borough_block_and_lot like '3%' OR nyc_building_identification like '3%'"
+      },
+      "path": "ll84_brooklyn.parquet",
+      "row_count": 35398,
+      "sha256": "1fcc5d469e3bbab60eba959616e2b1dce13126b3f346a592936c48c869c5f5a9",
+      "size_bytes": 5947918,
+      "source": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "utc_timestamp": "2026-12-12T19:52:28Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 48200,
+        "dataset_id": "5zyy-y8am",
+        "expected_count": 48200,
+        "source_url": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+        "where_clause": "upper(borough)='MANHATTAN' OR nyc_borough_block_and_lot like '1%' OR nyc_building_identification like '1%'"
+      },
+      "path": "ll84_manhattan.parquet",
+      "row_count": 48200,
+      "sha256": "4c0dbcdb45c97c80f1795595abe1e92b1f0ec9b35a5268769e39d9f2a15cd262",
+      "size_bytes": 9171403,
+      "source": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "utc_timestamp": "2026-12-12T19:49:09Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 32608,
+        "dataset_id": "5zyy-y8am",
+        "expected_count": 32608,
+        "source_url": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+        "where_clause": "upper(borough)='QUEENS' OR nyc_borough_block_and_lot like '4%' OR nyc_building_identification like '4%'"
+      },
+      "path": "ll84_queens.parquet",
+      "row_count": 32608,
+      "sha256": "72ad6d0f14ab8e20065ffe5d6e59d9a5183abddc54924c859473a7c6569aa376",
+      "size_bytes": 4616117,
+      "source": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "utc_timestamp": "2026-12-12T20:07:39Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 3718,
+        "dataset_id": "5zyy-y8am",
+        "expected_count": 3718,
+        "source_url": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+        "where_clause": "upper(borough) IN ('STATEN ISLAND','STATEN IS') OR nyc_borough_block_and_lot like '5%' OR nyc_building_identification like '5%'"
+      },
+      "path": "ll84_staten_island.parquet",
+      "row_count": 3718,
+      "sha256": "3ee87d6cfb2628327974b46d8671f997aa791d831c5c1a28855e2bcc50a450b6",
+      "size_bytes": 671204,
+      "source": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "utc_timestamp": "2026-12-12T20:14:51Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 276050,
+        "dataset_id": "64uk-42ks",
+        "expected_count": 276050,
+        "source_url": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+        "where_clause": "borough='BK'"
+      },
+      "path": "pluto_brooklyn.parquet",
+      "row_count": 276050,
+      "sha256": "2e41f86483648514f211f99045b2ef3b37f64b7b473bc1917889686b56d9d28b",
+      "size_bytes": 16905655,
+      "source": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+      "utc_timestamp": "2026-12-12T19:56:41Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 42550,
+        "dataset_id": "64uk-42ks",
+        "expected_count": 42550,
+        "source_url": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+        "where_clause": "borough='MN'"
+      },
+      "path": "pluto_manhattan.parquet",
+      "row_count": 42550,
+      "sha256": "6cfe7108e14e0fb6568866d352f364956733f5479c0b93b3a8c5a5f5456f8a6f",
+      "size_bytes": 3383865,
+      "source": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+      "utc_timestamp": "2026-12-12T19:49:42Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 324444,
+        "dataset_id": "64uk-42ks",
+        "expected_count": 324444,
+        "source_url": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+        "where_clause": "borough='QN'"
+      },
+      "path": "pluto_queens.parquet",
+      "row_count": 324444,
+      "sha256": "f220d1426d301744df8000d3439cf565201d4c98e90211eb0a1426a080aec938",
+      "size_bytes": 19621066,
+      "source": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+      "utc_timestamp": "2026-12-12T20:09:04Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 125884,
+        "dataset_id": "64uk-42ks",
+        "expected_count": 125884,
+        "source_url": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+        "where_clause": "borough='SI'"
+      },
+      "path": "pluto_staten_island.parquet",
+      "row_count": 125884,
+      "sha256": "529ba546b85df2b6b0b1a2e1c6bd9be9ca377236965180dbb25481a94ff564eb",
+      "size_bytes": 7301937,
+      "source": "https://data.cityofnewyork.us/resource/64uk-42ks.csv",
+      "utc_timestamp": "2026-12-12T20:16:25Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T20:17:24Z",
+  "run_metadata": {
+    "bronx_excluded": true,
+    "cbl_source_sha256": "01ff87037255a7db18b59276ef62b491a60f3b3a0ca30cd540a39f531ecddff4",
+    "contacts_source_sha256": "e7910dfaf6462b39431d2de372034df0ecc9910242f024dbb395c73b606e9092",
+    "holdout_boros": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "replication_predictions_sha256": "4be10991937d645f0f301f962e68eafefdec5ee02c193e827de9c60fcf0c916f",
+    "scope": "v3_citywide_holdout",
+    "statute_classifier_sha256": "4be5d01e983675668844419a8739e7103ce4e21dfee1f474b42384b13406ba80",
+    "v2_raw_manifest_sha256": "5063b0b8d410cd65c3dfc8e65e3498c54c8e13aa142e5e437bf2edf300f07c29"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

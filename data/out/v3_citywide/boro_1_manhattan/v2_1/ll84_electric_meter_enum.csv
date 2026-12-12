@@ -1,0 +1,6 @@
+metered_areas_energy,estimated_data_flag_elec,agg_elec_meters_bucket,alert_lt_12m,alert_gaps,alert_no_meters,n_buildings,median_electric_eui
+Whole Property,No,agg_null_or_0,Ok,Ok,Ok,3782,16.68
+Whole Property,Yes,agg_null_or_0,Ok,Ok,Ok,1566,21.48
+<NULL>,No,agg_null_or_0,Ok,Ok,Ok,97,19.76
+<NULL>,Yes,agg_null_or_0,Ok,Ok,Ok,17,22.18
+Whole Property,Not Available,agg_null_or_0,Ok,Ok,Ok,1,

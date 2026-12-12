@@ -1,0 +1,73 @@
+{
+  "generated_utc": "2026-12-12T20:21:38Z",
+  "variance_decompositions": [
+    {
+      "cohort": "owner_312_identifying_cont",
+      "n_portfolios": 102,
+      "n_buildings": 399,
+      "mean_log_thermal_eui": 3.9969145980924483,
+      "between_var": 0.1641656394689812,
+      "within_var": 0.6312478939777894,
+      "between_sd": 0.4051735917714544,
+      "within_sd": 0.7945111037473229,
+      "icc": 0.20639030210813886,
+      "within_variance_share": 0.7936096978918612,
+      "median_within_portfolio_log_range": 0.3442187997237558,
+      "p75_within_portfolio_log_range": 0.7299184497235924
+    },
+    {
+      "cohort": "owner_105_identifying_bin",
+      "n_portfolios": 24,
+      "n_buildings": 127,
+      "mean_log_thermal_eui": 4.251930034934356,
+      "between_var": 0.0,
+      "within_var": 0.5001556649550525,
+      "between_sd": 0.0,
+      "within_sd": 0.7072168443660349,
+      "icc": 0.0,
+      "within_variance_share": 1.0,
+      "median_within_portfolio_log_range": 0.4552906130946308,
+      "p75_within_portfolio_log_range": 0.7287613089311553
+    },
+    {
+      "cohort": "ops_254_identifying_cont",
+      "n_portfolios": 108,
+      "n_buildings": 496,
+      "mean_log_thermal_eui": 4.013176425377813,
+      "between_var": 0.14063261822617024,
+      "within_var": 0.5558397419718042,
+      "between_sd": 0.3750101574973273,
+      "within_sd": 0.7455466061701336,
+      "icc": 0.20192131987290204,
+      "within_variance_share": 0.7980786801270979,
+      "median_within_portfolio_log_range": 0.3720987227417403,
+      "p75_within_portfolio_log_range": 0.852020163033318
+    },
+    {
+      "cohort": "ops_74_identifying_bin",
+      "n_portfolios": 28,
+      "n_buildings": 187,
+      "mean_log_thermal_eui": 4.194058253851879,
+      "between_var": 0.0,
+      "within_var": 0.4652270852244251,
+      "between_sd": 0.0,
+      "within_sd": 0.682075571490744,
+      "icc": 0.0,
+      "within_variance_share": 1.0,
+      "median_within_portfolio_log_range": 0.6345883191023862,
+      "p75_within_portfolio_log_range": 1.310578942645435
+    }
+  ],
+  "ops_cross_owner_74_summary": {
+    "n_identifying_ops_portfolios": 28,
+    "n_spanning_ge_2_owners": 13,
+    "share_spanning_ge_2_owners": 0.4642857142857143,
+    "n_with_cross_owner_contrast": 13,
+    "share_with_cross_owner_contrast": 0.4642857142857143,
+    "median_owners_per_ops": 1.0,
+    "mean_owners_per_ops": 2.3214285714285716,
+    "p75_owners_per_ops": 3.0,
+    "p90_owners_per_ops": 5.0,
+    "max_owners_per_ops": 11
+  }
+}

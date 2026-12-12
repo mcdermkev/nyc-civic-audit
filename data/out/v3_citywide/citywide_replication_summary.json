@@ -1,0 +1,1497 @@
+{
+  "generated_utc": "2026-12-12T21:07:53Z",
+  "holdout_boros": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "bronx_excluded_from_holdout": true,
+  "underpowered_cutoffs": {
+    "min_pre1940_filers_n": 50,
+    "min_identifying_owner_portfolios_cont": 15
+  },
+  "rt4_measurement_bound": {
+    "thermal_binary_f1": 0.8113,
+    "thermal_binary_kappa": 0.7103,
+    "macro_f1": 0.5992,
+    "macro_f1_ci95": [
+      0.5333,
+      0.6558
+    ],
+    "cohens_kappa": 0.5422
+  },
+  "verdicts": {
+    "H1": {
+      "status": "PASS",
+      "brooklyn_pass": true,
+      "manhattan_pass": true
+    },
+    "H2": {
+      "status": "MIXED",
+      "brooklyn": {
+        "pooled_stock": true,
+        "pooled_prosp": true,
+        "fe_attenuation": false,
+        "within_sd_gt_050": false
+      },
+      "queens": {
+        "pooled_stock": true,
+        "pooled_prosp": true,
+        "fe_attenuation": true,
+        "within_sd_gt_050": true
+      }
+    },
+    "H3": {
+      "status": "RETRACTED",
+      "note": "Formally retracted prior to citywide ingestion (H3_RETRACTED_JURISDICTION_ARTIFACT)."
+    },
+    "H4": {
+      "status": "PASS",
+      "by_powered_boro": {
+        "1": {
+          "electric_null": true,
+          "nonthermal_hits": {
+            "plaster_ceiling": true,
+            "pest": true,
+            "doors": true
+          },
+          "n_nonthermal_sig": 3
+        },
+        "3": {
+          "electric_null": true,
+          "nonthermal_hits": {
+            "plaster_ceiling": true,
+            "pest": true,
+            "doors": true
+          },
+          "n_nonthermal_sig": 3
+        },
+        "4": {
+          "electric_null": true,
+          "nonthermal_hits": {
+            "plaster_ceiling": true,
+            "pest": true,
+            "doors": true
+          },
+          "n_nonthermal_sig": 3
+        }
+      }
+    },
+    "powered_boros": [
+      1,
+      3,
+      4
+    ],
+    "underpowered_boros": [
+      5
+    ]
+  },
+  "by_borough": {
+    "1": {
+      "boro": 1,
+      "slug": "manhattan",
+      "name": "Manhattan",
+      "included_bins": 5463,
+      "pre1940_filers_n": 3372,
+      "id_owner_portfolios_cont": 340,
+      "id_owner_portfolios_bin": 118,
+      "is_underpowered": false,
+      "h1": {
+        "truly_delinquent_n": 106,
+        "iqr_n": 1690,
+        "delinq_mean": 0.3686661582781931,
+        "iqr_mean": 0.10863987944086345,
+        "rate_ratio": 3.3934698765831306,
+        "mann_whitney_p": 2.2450919348555717e-14,
+        "perm_p_vs_top": 0.11158884111588842
+      },
+      "h2": {
+        "pre1940_thermal_rr": 3.256714184889448,
+        "pre1940_thermal_mw_p": 1.4308321034016091e-56,
+        "pre1940_thermal_perm_p": 9.999000099990002e-05,
+        "pooled_stock_irr": 1.4902153374223759,
+        "pooled_stock_owner_p": 2.4325822372021228e-05,
+        "pre1940_stock_irr": 1.3101825840601986,
+        "pre1940_stock_owner_p": 0.0017351370201435482,
+        "prosp_irr": 1.516888720751534,
+        "prosp_owner_p": 0.00010094338241661531,
+        "fe_owner_bin_irr": 1.0803186021647107,
+        "fe_owner_bin_p": 0.3858091843504461,
+        "fe_owner_cont_beta": 0.02663629018001646,
+        "fe_owner_cont_irr": 1.026994206949241,
+        "fe_owner_cont_p": 0.38327933356006305,
+        "fe_ops_bin_irr": 1.272371421399197,
+        "fe_ops_bin_p": 0.07629216529976879,
+        "within_sd": 0.9486662273270415,
+        "between_sd": 0.3615507405219048,
+        "icc": 0.1268270534030879,
+        "within_var_share": 0.8731729465969121,
+        "ops_span_ge2_share": 0.3974358974358974
+      },
+      "h3_campus": {
+        "total_entities": 697,
+        "h3_verdict": "H3_RETRACTED_JURISDICTION_ARTIFACT",
+        "strata": {
+          "all_408_campuses": {
+            "n_entities": 697,
+            "dedup_unitsres": 191084,
+            "open_class_c": 6810,
+            "pooled_per_unit": 0.035638776663666244,
+            "rate_ratio_mean": 1.0840357129749847,
+            "mann_whitney_p": 0.8805212740973661
+          },
+          "public_nycha_city": {
+            "n_entities": 74,
+            "dedup_unitsres": 62188,
+            "open_class_c": 1021,
+            "pooled_per_unit": 0.016417958448575288,
+            "rate_ratio_mean": 0.2103469822922677,
+            "mann_whitney_p": 0.1550794404469792
+          },
+          "public_nycha_trad_excl_rad": {
+            "n_entities": 68,
+            "dedup_unitsres": 60447,
+            "open_class_c": 996,
+            "pooled_per_unit": 0.01647724452826443,
+            "rate_ratio_mean": 0.22018845148493058,
+            "mann_whitney_p": 0.17296396698786454
+          },
+          "coop_condo": {
+            "n_entities": 278,
+            "dedup_unitsres": 56311,
+            "open_class_c": 1961,
+            "pooled_per_unit": 0.03482445703326171,
+            "rate_ratio_mean": 1.537559150371004,
+            "mann_whitney_p": 0.29858392313363935
+          },
+          "private_rental": {
+            "n_entities": 345,
+            "dedup_unitsres": 72585,
+            "open_class_c": 3828,
+            "pooled_per_unit": 0.052738169043190744,
+            "rate_ratio_mean": 1.9590418105007363,
+            "mann_whitney_p": 0.05684150501097038
+          },
+          "private_rental_market": {
+            "n_entities": 265,
+            "dedup_unitsres": 55483,
+            "open_class_c": 2667,
+            "pooled_per_unit": 0.048068777823837935,
+            "rate_ratio_mean": 2.239323575420884,
+            "mann_whitney_p": 0.019790126647280946
+          },
+          "private_rental_tax_exempt_x_hdfc": {
+            "n_entities": 80,
+            "dedup_unitsres": 17102,
+            "open_class_c": 1161,
+            "pooled_per_unit": 0.06788679686586364,
+            "rate_ratio_mean": 0.8528497900129832,
+            "mann_whitney_p": 0.7252617044346144
+          }
+        }
+      },
+      "h4": {
+        "elec_strict_pre1940_n": 2387,
+        "elec_strict_pre1940_rr": 0.6970059952378574,
+        "elec_strict_pre1940_mw_p": 3.848523252356646e-06,
+        "elec_strict_pre1940_perm_p": 0.0453954604539546,
+        "pre1940_thermal_c_rr": 2.929850853856384,
+        "pre1940_thermal_c_mw_p": 3.1896426256976127e-25,
+        "pre1940_nonthermal_c_rr": 3.332245772738425,
+        "pre1940_nonthermal_c_mw_p": 1.3811154134886043e-55,
+        "nonthermal_buckets": {
+          "lead": {
+            "total_open_class_c": 5065,
+            "rate_ratio_mean": 3.7515998452301593,
+            "mann_whitney_p": 1.3578290173597117e-32,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "pest": {
+            "total_open_class_c": 6761,
+            "rate_ratio_mean": 3.800961830854989,
+            "mann_whitney_p": 1.1897982268514273e-57,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "plaster_ceiling": {
+            "total_open_class_c": 1127,
+            "rate_ratio_mean": 2.60986506330366,
+            "mann_whitney_p": 6.238988966344582e-15,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "doors": {
+            "total_open_class_c": 3463,
+            "rate_ratio_mean": 2.4464823140031204,
+            "mann_whitney_p": 7.310730508691183e-29,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "other_non_thermal": {
+            "total_open_class_c": 1722,
+            "rate_ratio_mean": 3.034064327955515,
+            "mann_whitney_p": 1.9279404115185255e-27,
+            "permutation_p": 9.999000099990002e-05
+          }
+        }
+      },
+      "statute_summary": {
+        "by_category": {
+          "lead_asbestos_structural": {
+            "total_class_c": 167896,
+            "open_class_c": 28605,
+            "open_active_class_c": 22106
+          },
+          "electrical_fire": {
+            "total_class_c": 144124,
+            "open_class_c": 23171,
+            "open_active_class_c": 19854
+          },
+          "heating_hot_water": {
+            "total_class_c": 91534,
+            "open_class_c": 19744,
+            "open_active_class_c": 17933
+          },
+          "pest_sanitation": {
+            "total_class_c": 85527,
+            "open_class_c": 27864,
+            "open_active_class_c": 23500
+          },
+          "envelope_moisture_mold": {
+            "total_class_c": 25972,
+            "open_class_c": 4195,
+            "open_active_class_c": 3263
+          },
+          "other_ambiguous": {
+            "total_class_c": 18021,
+            "open_class_c": 2453,
+            "open_active_class_c": 2006
+          }
+        },
+        "thermal_open_c": 23939,
+        "nonthermal_open_c": 82093,
+        "total_open_c": 106032,
+        "thermal_share": 0.2257714652180474
+      }
+    },
+    "3": {
+      "boro": 3,
+      "slug": "brooklyn",
+      "name": "Brooklyn",
+      "included_bins": 3845,
+      "pre1940_filers_n": 2106,
+      "id_owner_portfolios_cont": 324,
+      "id_owner_portfolios_bin": 82,
+      "is_underpowered": false,
+      "h1": {
+        "truly_delinquent_n": 82,
+        "iqr_n": 1056,
+        "delinq_mean": 0.5251994242786547,
+        "iqr_mean": 0.2727371110851845,
+        "rate_ratio": 1.9256617560732987,
+        "mann_whitney_p": 1.6578521403776281e-06,
+        "perm_p_vs_top": 0.2094790520947905
+      },
+      "h2": {
+        "pre1940_thermal_rr": 1.757009395600596,
+        "pre1940_thermal_mw_p": 3.6647689805144903e-11,
+        "pre1940_thermal_perm_p": 9.999000099990002e-05,
+        "pooled_stock_irr": 1.5163060866993432,
+        "pooled_stock_owner_p": 4.292002477009909e-08,
+        "pre1940_stock_irr": 1.421008495709315,
+        "pre1940_stock_owner_p": 0.00011690580596737226,
+        "prosp_irr": 1.7370532374921501,
+        "prosp_owner_p": 5.982976911047324e-11,
+        "fe_owner_bin_irr": 1.1535315619244837,
+        "fe_owner_bin_p": 0.16599892566026542,
+        "fe_owner_cont_beta": 0.17370372874225534,
+        "fe_owner_cont_irr": 1.1897030387854837,
+        "fe_owner_cont_p": 0.017316002738604785,
+        "fe_ops_bin_irr": 1.1867840416646958,
+        "fe_ops_bin_p": 0.12190980136881202,
+        "within_sd": 0.4074359765978305,
+        "between_sd": 0.22383793869808852,
+        "icc": 0.23184490730051474,
+        "within_var_share": 0.7681550926994852,
+        "ops_span_ge2_share": 0.5375
+      },
+      "h3_campus": {
+        "total_entities": 671,
+        "h3_verdict": "H3_RETRACTED_JURISDICTION_ARTIFACT",
+        "strata": {
+          "all_408_campuses": {
+            "n_entities": 671,
+            "dedup_unitsres": 145831,
+            "open_class_c": 8902,
+            "pooled_per_unit": 0.061043262406484215,
+            "rate_ratio_mean": 1.1798552398265554,
+            "mann_whitney_p": 0.30702682024954076
+          },
+          "public_nycha_city": {
+            "n_entities": 92,
+            "dedup_unitsres": 70069,
+            "open_class_c": 746,
+            "pooled_per_unit": 0.010646648303814812,
+            "rate_ratio_mean": 0.7944794409784547,
+            "mann_whitney_p": 0.21866202500570797
+          },
+          "public_nycha_trad_excl_rad": {
+            "n_entities": 81,
+            "dedup_unitsres": 66500,
+            "open_class_c": 406,
+            "pooled_per_unit": 0.006105263157894737,
+            "rate_ratio_mean": 1.6690280948934824,
+            "mann_whitney_p": 0.11418518538293627
+          },
+          "coop_condo": {
+            "n_entities": 223,
+            "dedup_unitsres": 36556,
+            "open_class_c": 1320,
+            "pooled_per_unit": 0.03610898347740453,
+            "rate_ratio_mean": 3.279071536968369,
+            "mann_whitney_p": 1.1030066557944207e-05
+          },
+          "private_rental": {
+            "n_entities": 356,
+            "dedup_unitsres": 39206,
+            "open_class_c": 6836,
+            "pooled_per_unit": 0.17436106718359434,
+            "rate_ratio_mean": 2.279047110203004,
+            "mann_whitney_p": 0.0010340431815543491
+          },
+          "private_rental_market": {
+            "n_entities": 281,
+            "dedup_unitsres": 26940,
+            "open_class_c": 4805,
+            "pooled_per_unit": 0.1783593170007424,
+            "rate_ratio_mean": 3.248780599907967,
+            "mann_whitney_p": 0.0041788052246772055
+          },
+          "private_rental_tax_exempt_x_hdfc": {
+            "n_entities": 75,
+            "dedup_unitsres": 12266,
+            "open_class_c": 2031,
+            "pooled_per_unit": 0.16557965106799283,
+            "rate_ratio_mean": 1.3033673991092256,
+            "mann_whitney_p": 0.19942055938718528
+          }
+        }
+      },
+      "h4": {
+        "elec_strict_pre1940_n": 1661,
+        "elec_strict_pre1940_rr": 0.4206728303149396,
+        "elec_strict_pre1940_mw_p": 1.5742137843849515e-19,
+        "elec_strict_pre1940_perm_p": 9.999000099990002e-05,
+        "pre1940_thermal_c_rr": 1.725201594021521,
+        "pre1940_thermal_c_mw_p": 5.870855130056743e-06,
+        "pre1940_nonthermal_c_rr": 1.771547659079554,
+        "pre1940_nonthermal_c_mw_p": 5.259285174057972e-11,
+        "nonthermal_buckets": {
+          "lead": {
+            "total_open_class_c": 7250,
+            "rate_ratio_mean": 1.7780402045087194,
+            "mann_whitney_p": 1.8537423723530782e-06,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "pest": {
+            "total_open_class_c": 9969,
+            "rate_ratio_mean": 1.8086183372756193,
+            "mann_whitney_p": 3.6069904266071876e-08,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "plaster_ceiling": {
+            "total_open_class_c": 1434,
+            "rate_ratio_mean": 2.1371945851860534,
+            "mann_whitney_p": 0.0001042874669288545,
+            "permutation_p": 0.00019998000199980003
+          },
+          "doors": {
+            "total_open_class_c": 3978,
+            "rate_ratio_mean": 1.4540218304319108,
+            "mann_whitney_p": 3.6853828544244225e-06,
+            "permutation_p": 0.0022997700229977
+          },
+          "other_non_thermal": {
+            "total_open_class_c": 2121,
+            "rate_ratio_mean": 1.941992430436846,
+            "mann_whitney_p": 5.443720498957522e-07,
+            "permutation_p": 9.999000099990002e-05
+          }
+        }
+      },
+      "statute_summary": {
+        "by_category": {
+          "lead_asbestos_structural": {
+            "total_class_c": 296126,
+            "open_class_c": 65330,
+            "open_active_class_c": 53296
+          },
+          "electrical_fire": {
+            "total_class_c": 216875,
+            "open_class_c": 40578,
+            "open_active_class_c": 35821
+          },
+          "heating_hot_water": {
+            "total_class_c": 157614,
+            "open_class_c": 42884,
+            "open_active_class_c": 39560
+          },
+          "pest_sanitation": {
+            "total_class_c": 143351,
+            "open_class_c": 51475,
+            "open_active_class_c": 44036
+          },
+          "envelope_moisture_mold": {
+            "total_class_c": 57627,
+            "open_class_c": 10521,
+            "open_active_class_c": 8620
+          },
+          "other_ambiguous": {
+            "total_class_c": 50676,
+            "open_class_c": 15612,
+            "open_active_class_c": 14150
+          }
+        },
+        "thermal_open_c": 53405,
+        "nonthermal_open_c": 172995,
+        "total_open_c": 226400,
+        "thermal_share": 0.23588780918727914
+      }
+    },
+    "4": {
+      "boro": 4,
+      "slug": "queens",
+      "name": "Queens",
+      "included_bins": 2086,
+      "pre1940_filers_n": 694,
+      "id_owner_portfolios_cont": 102,
+      "id_owner_portfolios_bin": 24,
+      "is_underpowered": false,
+      "h1": {
+        "truly_delinquent_n": 35,
+        "iqr_n": 346,
+        "delinq_mean": 0.7452222547172913,
+        "iqr_mean": 0.17723402870825997,
+        "rate_ratio": 4.204735739229745,
+        "mann_whitney_p": 0.0005387246528330526,
+        "perm_p_vs_top": 0.006399360063993601
+      },
+      "h2": {
+        "pre1940_thermal_rr": 1.5900044242693332,
+        "pre1940_thermal_mw_p": 0.001590060055116537,
+        "pre1940_thermal_perm_p": 0.0122987701229877,
+        "pooled_stock_irr": 1.6159638245957777,
+        "pooled_stock_owner_p": 3.926636648017944e-05,
+        "pre1940_stock_irr": 1.2337003868369059,
+        "pre1940_stock_owner_p": 0.24316505613319106,
+        "prosp_irr": 1.3790625903475366,
+        "prosp_owner_p": 0.00665561564715262,
+        "fe_owner_bin_irr": 1.1669070874348524,
+        "fe_owner_bin_p": 0.29147656831782376,
+        "fe_owner_cont_beta": -0.04145968405716536,
+        "fe_owner_cont_irr": 0.9593880131940962,
+        "fe_owner_cont_p": 0.48710988292317703,
+        "fe_ops_bin_irr": 1.2162079017470366,
+        "fe_ops_bin_p": 0.24584485405956036,
+        "within_sd": 0.7945111037473229,
+        "between_sd": 0.4051735917714544,
+        "icc": 0.20639030210813886,
+        "within_var_share": 0.7936096978918612,
+        "ops_span_ge2_share": 0.4642857142857143
+      },
+      "h3_campus": {
+        "total_entities": 546,
+        "h3_verdict": "H3_RETRACTED_JURISDICTION_ARTIFACT",
+        "strata": {
+          "all_408_campuses": {
+            "n_entities": 546,
+            "dedup_unitsres": 138553,
+            "open_class_c": 6538,
+            "pooled_per_unit": 0.04718771877909536,
+            "rate_ratio_mean": 0.6895577240820372,
+            "mann_whitney_p": 0.06864777090833483
+          },
+          "public_nycha_city": {
+            "n_entities": 14,
+            "dedup_unitsres": 16346,
+            "open_class_c": 70,
+            "pooled_per_unit": 0.0042823932460540805,
+            "rate_ratio_mean": 4.656653883882133,
+            "mann_whitney_p": 0.8816424047527875
+          },
+          "public_nycha_trad_excl_rad": {
+            "n_entities": 13,
+            "dedup_unitsres": 14951,
+            "open_class_c": 16,
+            "pooled_per_unit": 0.0010701625309343856,
+            "rate_ratio_mean": 4.847528232065326,
+            "mann_whitney_p": 0.8643947798456604
+          },
+          "coop_condo": {
+            "n_entities": 334,
+            "dedup_unitsres": 84585,
+            "open_class_c": 3290,
+            "pooled_per_unit": 0.03889578530472306,
+            "rate_ratio_mean": 1.1008188685030424,
+            "mann_whitney_p": 0.3331966954784962
+          },
+          "private_rental": {
+            "n_entities": 198,
+            "dedup_unitsres": 37622,
+            "open_class_c": 3178,
+            "pooled_per_unit": 0.08447185157620542,
+            "rate_ratio_mean": 0.7197161891629148,
+            "mann_whitney_p": 0.6910873049230477
+          },
+          "private_rental_market": {
+            "n_entities": 176,
+            "dedup_unitsres": 31906,
+            "open_class_c": 2597,
+            "pooled_per_unit": 0.08139534883720931,
+            "rate_ratio_mean": 0.834403339051293,
+            "mann_whitney_p": 0.766461436109379
+          },
+          "private_rental_tax_exempt_x_hdfc": {
+            "n_entities": 22,
+            "dedup_unitsres": 5716,
+            "open_class_c": 581,
+            "pooled_per_unit": 0.1016445066480056,
+            "rate_ratio_mean": 0.021302067175065387,
+            "mann_whitney_p": 0.23752371717083487
+          }
+        }
+      },
+      "h4": {
+        "elec_strict_pre1940_n": 549,
+        "elec_strict_pre1940_rr": 1.621295930334122,
+        "elec_strict_pre1940_mw_p": 0.08804771850628366,
+        "elec_strict_pre1940_perm_p": 0.0143985601439856,
+        "pre1940_thermal_c_rr": 1.3614505593127924,
+        "pre1940_thermal_c_mw_p": 0.29335043007347983,
+        "pre1940_nonthermal_c_rr": 1.6162854673018112,
+        "pre1940_nonthermal_c_mw_p": 0.0019078297608265517,
+        "nonthermal_buckets": {
+          "lead": {
+            "total_open_class_c": 2125,
+            "rate_ratio_mean": 1.4713084980075417,
+            "mann_whitney_p": 0.0178988744255248,
+            "permutation_p": 0.16478352164783522
+          },
+          "pest": {
+            "total_open_class_c": 1879,
+            "rate_ratio_mean": 2.1990072613552845,
+            "mann_whitney_p": 0.03326063938619255,
+            "permutation_p": 0.0004999500049995
+          },
+          "plaster_ceiling": {
+            "total_open_class_c": 427,
+            "rate_ratio_mean": 2.0482142473699456,
+            "mann_whitney_p": 0.041872154262285605,
+            "permutation_p": 0.033396660333966606
+          },
+          "doors": {
+            "total_open_class_c": 1361,
+            "rate_ratio_mean": 1.2623329273366222,
+            "mann_whitney_p": 0.03357101748073489,
+            "permutation_p": 0.35096490350964904
+          },
+          "other_non_thermal": {
+            "total_open_class_c": 740,
+            "rate_ratio_mean": 1.1758764960481158,
+            "mann_whitney_p": 0.2701580626034238,
+            "permutation_p": 0.6642335766423357
+          }
+        }
+      },
+      "statute_summary": {
+        "by_category": {
+          "electrical_fire": {
+            "total_class_c": 79653,
+            "open_class_c": 18154,
+            "open_active_class_c": 16882
+          },
+          "lead_asbestos_structural": {
+            "total_class_c": 74425,
+            "open_class_c": 21671,
+            "open_active_class_c": 18856
+          },
+          "heating_hot_water": {
+            "total_class_c": 47367,
+            "open_class_c": 16922,
+            "open_active_class_c": 16244
+          },
+          "pest_sanitation": {
+            "total_class_c": 35717,
+            "open_class_c": 14964,
+            "open_active_class_c": 13132
+          },
+          "other_ambiguous": {
+            "total_class_c": 24736,
+            "open_class_c": 9969,
+            "open_active_class_c": 9645
+          },
+          "envelope_moisture_mold": {
+            "total_class_c": 13933,
+            "open_class_c": 3642,
+            "open_active_class_c": 3226
+          }
+        },
+        "thermal_open_c": 20564,
+        "nonthermal_open_c": 64758,
+        "total_open_c": 85322,
+        "thermal_share": 0.24101638498863132
+      }
+    },
+    "5": {
+      "boro": 5,
+      "slug": "staten_island",
+      "name": "Staten Island",
+      "included_bins": 71,
+      "pre1940_filers_n": 11,
+      "id_owner_portfolios_cont": 2,
+      "id_owner_portfolios_bin": 1,
+      "is_underpowered": true,
+      "h1": {
+        "truly_delinquent_n": 0,
+        "iqr_n": 5,
+        "delinq_mean": null,
+        "iqr_mean": 0.11385226213865487,
+        "rate_ratio": null,
+        "mann_whitney_p": null,
+        "perm_p_vs_top": null
+      },
+      "h2": {
+        "pre1940_thermal_rr": 0.57221901378009,
+        "pre1940_thermal_mw_p": 1.0,
+        "pre1940_thermal_perm_p": 0.8528147185281472,
+        "pooled_stock_irr": 3.517054961868639,
+        "pooled_stock_owner_p": 0.025670765308714222,
+        "pre1940_stock_irr": 1.535650518341469,
+        "pre1940_stock_owner_p": 0.2001691474407714,
+        "prosp_irr": 1.8944551027301106,
+        "prosp_owner_p": 0.20836737142490824,
+        "fe_owner_bin_irr": null,
+        "fe_owner_bin_p": null,
+        "fe_owner_cont_beta": null,
+        "fe_owner_cont_irr": null,
+        "fe_owner_cont_p": null,
+        "fe_ops_bin_irr": null,
+        "fe_ops_bin_p": null,
+        "within_sd": 0.5839374476121573,
+        "between_sd": 0.0,
+        "icc": 0.0,
+        "within_var_share": 1.0,
+        "ops_span_ge2_share": 0.0
+      },
+      "h3_campus": {
+        "total_entities": 61,
+        "h3_verdict": "H3_RETRACTED_JURISDICTION_ARTIFACT",
+        "strata": {
+          "all_408_campuses": {
+            "n_entities": 61,
+            "dedup_unitsres": 13236,
+            "open_class_c": 1352,
+            "pooled_per_unit": 0.10214566334239952,
+            "rate_ratio_mean": 0.3854347506711322,
+            "mann_whitney_p": 0.25805827366114387
+          },
+          "public_nycha_city": {
+            "n_entities": 9,
+            "dedup_unitsres": 4333,
+            "open_class_c": 33,
+            "pooled_per_unit": 0.007615970459266097,
+            "rate_ratio_mean": null,
+            "mann_whitney_p": null
+          },
+          "public_nycha_trad_excl_rad": {
+            "n_entities": 9,
+            "dedup_unitsres": 4333,
+            "open_class_c": 33,
+            "pooled_per_unit": 0.007615970459266097,
+            "rate_ratio_mean": null,
+            "mann_whitney_p": null
+          },
+          "coop_condo": {
+            "n_entities": 18,
+            "dedup_unitsres": 2302,
+            "open_class_c": 71,
+            "pooled_per_unit": 0.030842745438748913,
+            "rate_ratio_mean": 0.4547227998755656,
+            "mann_whitney_p": 0.905324999707845
+          },
+          "private_rental": {
+            "n_entities": 34,
+            "dedup_unitsres": 6601,
+            "open_class_c": 1248,
+            "pooled_per_unit": 0.1890622632934404,
+            "rate_ratio_mean": 4.111010143357589,
+            "mann_whitney_p": 0.7538479684155601
+          },
+          "private_rental_market": {
+            "n_entities": 23,
+            "dedup_unitsres": 4032,
+            "open_class_c": 1002,
+            "pooled_per_unit": 0.24851190476190477,
+            "rate_ratio_mean": 4.352672598151681,
+            "mann_whitney_p": 0.6593406593406593
+          },
+          "private_rental_tax_exempt_x_hdfc": {
+            "n_entities": 11,
+            "dedup_unitsres": 2569,
+            "open_class_c": 246,
+            "pooled_per_unit": 0.09575710393149085,
+            "rate_ratio_mean": 1.753412314642623,
+            "mann_whitney_p": 0.4
+          }
+        }
+      },
+      "h4": {
+        "elec_strict_pre1940_n": 9,
+        "elec_strict_pre1940_rr": null,
+        "elec_strict_pre1940_mw_p": null,
+        "elec_strict_pre1940_perm_p": null,
+        "pre1940_thermal_c_rr": 0.0,
+        "pre1940_thermal_c_mw_p": 0.2853768809059243,
+        "pre1940_nonthermal_c_rr": 1.0723433860405394,
+        "pre1940_nonthermal_c_mw_p": 1.0,
+        "nonthermal_buckets": {
+          "lead": {
+            "total_open_class_c": 26,
+            "rate_ratio_mean": 12.261904761904761,
+            "mann_whitney_p": 0.46871658244620706,
+            "permutation_p": 0.28577142285771423
+          },
+          "pest": {
+            "total_open_class_c": 40,
+            "rate_ratio_mean": 3.044004384637233,
+            "mann_whitney_p": 0.8407304470798855,
+            "permutation_p": 0.5634436556344365
+          },
+          "plaster_ceiling": {
+            "total_open_class_c": 46,
+            "rate_ratio_mean": 0.0,
+            "mann_whitney_p": 0.7518296340458492,
+            "permutation_p": 1.0
+          },
+          "doors": {
+            "total_open_class_c": 19,
+            "rate_ratio_mean": 21.952887537993924,
+            "mann_whitney_p": 0.054483410485087085,
+            "permutation_p": 0.0443955604439556
+          },
+          "other_non_thermal": {
+            "total_open_class_c": 7,
+            "rate_ratio_mean": 3.0357142857142856,
+            "mann_whitney_p": 0.46871658244620706,
+            "permutation_p": 0.7657234276572342
+          }
+        }
+      },
+      "statute_summary": {
+        "by_category": {
+          "lead_asbestos_structural": {
+            "total_class_c": 8065,
+            "open_class_c": 1855,
+            "open_active_class_c": 1698
+          },
+          "electrical_fire": {
+            "total_class_c": 6760,
+            "open_class_c": 1325,
+            "open_active_class_c": 1239
+          },
+          "heating_hot_water": {
+            "total_class_c": 6573,
+            "open_class_c": 1655,
+            "open_active_class_c": 1588
+          },
+          "pest_sanitation": {
+            "total_class_c": 5605,
+            "open_class_c": 1892,
+            "open_active_class_c": 1709
+          },
+          "other_ambiguous": {
+            "total_class_c": 5254,
+            "open_class_c": 1544,
+            "open_active_class_c": 1483
+          },
+          "envelope_moisture_mold": {
+            "total_class_c": 3469,
+            "open_class_c": 729,
+            "open_active_class_c": 675
+          }
+        },
+        "thermal_open_c": 2384,
+        "nonthermal_open_c": 6616,
+        "total_open_c": 9000,
+        "thermal_share": 0.2648888888888889
+      }
+    }
+  },
+  "manhattan_stratified": {
+    "private_rental": {
+      "n_buildings": 2373,
+      "n_pre1940_thermal": 1648,
+      "pre1940_thermal_vs_iqr": {
+        "label": "mn_private_rental_pre1940_thermal",
+        "insufficient_n": false,
+        "n_top": 165,
+        "n_iqr": 824,
+        "top_median": 0.21428571428571427,
+        "iqr_median": 0.06666666666666667,
+        "top_mean": 0.3688495105162631,
+        "iqr_mean": 0.21468015324044387,
+        "rate_ratio_mean": 1.7181351184482714,
+        "mann_whitney_p": 4.388169995750967e-12,
+        "permutation_p": 9.999000099990002e-05
+      },
+      "glm_stock": {
+        "n_buildings": 2373,
+        "nb2_alpha_hat": 1.3736258025903374,
+        "irr": 1.4052896592719457,
+        "ci95_low": 1.1116775879336227,
+        "ci95_high": 1.7764494381212421,
+        "owner_clustered_p": 0.004436069760639011
+      },
+      "glm_prosp": {
+        "n_buildings": 2373,
+        "nb2_alpha_hat": 1.5212780667302868,
+        "irr": 1.4520554991359373,
+        "ci95_low": 1.15358908255821,
+        "ci95_high": 1.8277436952637969,
+        "owner_clustered_p": 0.0014879220108699345
+      },
+      "fe_owner_binary": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 80,
+        "n_identifying_buildings": 601,
+        "total_events": 7895,
+        "n_controls_kept": 29,
+        "beta": -0.022469804510544988,
+        "se_qml": 0.10231782174315074,
+        "irr": 0.9777807613162541,
+        "ci95_low_qml": 0.8001046597951199,
+        "ci95_high_qml": 1.194912697352628,
+        "p_qml": 0.826176518921738,
+        "boot_n_converged": 200,
+        "boot_irr_median": 0.9861657395042444,
+        "boot_ci95_low": 0.7889282144794647,
+        "boot_ci95_high": 1.1844926818576371
+      },
+      "fe_owner_cont": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 248,
+        "n_identifying_buildings": 1200,
+        "total_events": 13836,
+        "n_controls_kept": 34,
+        "beta": 0.01125315545719537,
+        "se_qml": 0.03061550328930827,
+        "irr": 1.0113167103851672,
+        "ci95_low_qml": 0.9524161274872586,
+        "ci95_high_qml": 1.073859901346493,
+        "p_qml": 0.7131983961857156,
+        "boot_n_converged": 199,
+        "boot_irr_median": 1.0121646058232823,
+        "boot_ci95_low": 0.9510722745027229,
+        "boot_ci95_high": 1.077401279102898
+      },
+      "variance_decomp": {
+        "cohort": "mn_private_rental",
+        "n_portfolios": 248,
+        "n_buildings": 1200,
+        "mean_log_thermal_eui": 3.9391061715118236,
+        "between_var": 0.12772331398990444,
+        "within_var": 0.8776155959280562,
+        "between_sd": 0.35738398675640803,
+        "within_sd": 0.9368113982697137,
+        "icc": 0.1270450320084867,
+        "within_variance_share": 0.8729549679915133,
+        "median_within_portfolio_log_range": 0.7413631245730623,
+        "p75_within_portfolio_log_range": 2.070269878076466
+      }
+    },
+    "coop_condo": {
+      "n_buildings": 3050,
+      "n_pre1940_thermal": 1700,
+      "pre1940_thermal_vs_iqr": {
+        "label": "mn_coop_condo_pre1940_thermal",
+        "insufficient_n": false,
+        "n_top": 170,
+        "n_iqr": 850,
+        "top_median": 0.02506265664160401,
+        "iqr_median": 0.0,
+        "top_mean": 0.15928282711922997,
+        "iqr_mean": 0.030121961713715506,
+        "rate_ratio_mean": 5.287930070195373,
+        "mann_whitney_p": 1.5041627700160398e-21,
+        "permutation_p": 9.999000099990002e-05
+      },
+      "glm_stock": {
+        "n_buildings": 3050,
+        "nb2_alpha_hat": 2.0887235183175776,
+        "irr": 1.310916536003352,
+        "ci95_low": 0.9732344004666857,
+        "ci95_high": 1.7657638936138824,
+        "owner_clustered_p": 0.07483517763925181
+      },
+      "glm_prosp": {
+        "n_buildings": 3050,
+        "nb2_alpha_hat": 3.8552939511024675,
+        "irr": 1.1249872513116648,
+        "ci95_low": 0.7757532069245675,
+        "ci95_high": 1.631441938385488,
+        "owner_clustered_p": 0.5345793227050468
+      },
+      "fe_owner_binary": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 22,
+        "n_identifying_buildings": 313,
+        "total_events": 762,
+        "n_controls_kept": 31,
+        "beta": 0.545544458753822,
+        "se_qml": 0.39998117539895295,
+        "irr": 1.7255476161709637,
+        "ci95_low_qml": 0.7878727830179949,
+        "ci95_high_qml": 3.779181918517028,
+        "p_qml": 0.1725910661184964,
+        "boot_n_converged": 196,
+        "boot_irr_median": 2.5493852008079516,
+        "boot_ci95_low": 0.7427491835467617,
+        "boot_ci95_high": 5.835422492964971
+      },
+      "fe_owner_cont": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 78,
+        "n_identifying_buildings": 498,
+        "total_events": 1103,
+        "n_controls_kept": 33,
+        "beta": 0.4103712527130937,
+        "se_qml": 0.22336994457720502,
+        "irr": 1.5073772991578418,
+        "ci95_low_qml": 0.972939051377168,
+        "ci95_high_qml": 2.335384029246409,
+        "p_qml": 0.06618302462034786,
+        "boot_n_converged": 200,
+        "boot_irr_median": 1.5531621532559141,
+        "boot_ci95_low": 1.070372900340094,
+        "boot_ci95_high": 3.5194329864079776
+      },
+      "variance_decomp": {
+        "cohort": "mn_coop_condo",
+        "n_portfolios": 78,
+        "n_buildings": 498,
+        "mean_log_thermal_eui": 3.5494043084092834,
+        "between_var": 0.01863920208688547,
+        "within_var": 0.8637783087361119,
+        "between_sd": 0.13652546314473896,
+        "within_sd": 0.9293967445263147,
+        "icc": 0.021122883281748786,
+        "within_variance_share": 0.9788771167182512,
+        "median_within_portfolio_log_range": 0.7479978987034182,
+        "p75_within_portfolio_log_range": 2.173240049190776
+      }
+    }
+  },
+  "pooled_holdout": {
+    "n_buildings": 11465,
+    "n_pre1940": 6183,
+    "n_campus_entities": 1975,
+    "h1": {
+      "label": "pooled_holdout_h1",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 223,
+        "median": 0.2222222222222222,
+        "iqr": 0.530399427530575,
+        "mean": 0.48532620844593427,
+        "total_events": 4064,
+        "total_units": 10031
+      },
+      "group_b": {
+        "n": 3098,
+        "median": 0.043478260869565216,
+        "iqr": 0.21096491228070174,
+        "mean": 0.1763275415597373,
+        "total_events": 26894,
+        "total_units": 178765
+      },
+      "rate_ratio_mean": 2.752412947817982,
+      "mann_whitney_u": 471473.0,
+      "mann_whitney_p": 1.2757956973602932e-20,
+      "permutation_p": 9.999000099990002e-05
+    },
+    "h2": {
+      "pre1940_thermal_vs_iqr": {
+        "label": "pooled_pre1940_thermal",
+        "insufficient_n": false,
+        "n_top": 611,
+        "n_iqr": 3052,
+        "top_median": 0.22641509433962265,
+        "iqr_median": 0.047619047619047616,
+        "top_mean": 0.38427077222597794,
+        "iqr_mean": 0.17521378434476292,
+        "rate_ratio_mean": 2.193153773049384,
+        "mann_whitney_p": 1.909571981215315e-50,
+        "permutation_p": 9.999000099990002e-05
+      },
+      "glm_stock": {
+        "n_buildings": 11465,
+        "poisson_pearson_dispersion": 18.581503896784408,
+        "nb2_alpha_hat": 1.5127418569976454,
+        "converged": true,
+        "owner_cluster_stats": {
+          "n_clusters": 5757,
+          "effective_clusters_g_star": 1095.011079547821,
+          "max_cluster_size": 197,
+          "median_cluster_size": 1.0
+        },
+        "ops_cluster_stats": {
+          "n_clusters": 3048,
+          "effective_clusters_g_star": 14.11479594165144,
+          "max_cluster_size": 3032,
+          "median_cluster_size": 1.0
+        },
+        "standard_se": {
+          "beta": 0.4050001795663685,
+          "se": 0.042554626527708375,
+          "irr": 1.4993027692810963,
+          "ci95_low": 1.3793234310201432,
+          "ci95_high": 1.629718413694617,
+          "p_value": 1.779365700833279e-21
+        },
+        "owner_clustered_se": {
+          "beta": 0.4050001795663685,
+          "se": 0.05636798115269407,
+          "irr": 1.4993027692810963,
+          "ci95_low": 1.3424803850183773,
+          "ci95_high": 1.6744444232182896,
+          "p_value": 6.724005081443286e-13
+        },
+        "ops_clustered_se": {
+          "beta": 0.4050001795663685,
+          "se": 0.05502570490283396,
+          "irr": 1.4993027692810963,
+          "ci95_low": 1.3460169149306205,
+          "ci95_high": 1.6700449816337049,
+          "p_value": 1.8363522905502804e-13
+        },
+        "owner_cluster_bootstrap_1000": {
+          "n_draws_requested": 200,
+          "n_draws_converged": 200,
+          "irr_median": 1.509472905824689,
+          "irr_ci95_low": 1.3276145172582727,
+          "irr_ci95_high": 1.673845320675827
+        },
+        "ops_cluster_bootstrap_1000": {
+          "n_draws_requested": 200,
+          "n_draws_converged": 200,
+          "irr_median": 1.4965759203175766,
+          "irr_ci95_low": 1.3555687961818164,
+          "irr_ci95_high": 1.6950806484587415
+        }
+      },
+      "glm_prosp": {
+        "n_buildings": 11465,
+        "nb2_alpha_hat": 1.5288260115119239,
+        "irr": 1.5582036879388326,
+        "ci95_low": 1.3787464959662357,
+        "ci95_high": 1.7610189691939124,
+        "owner_clustered_p": 1.2056601862938556e-12
+      },
+      "fe_owner_binary": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 217,
+        "n_identifying_buildings": 1603,
+        "total_events": 20983,
+        "n_controls_kept": 92,
+        "beta": 0.14287507457283294,
+        "se_qml": 0.054869285457526534,
+        "irr": 1.1535856804800897,
+        "ci95_low_qml": 1.0359628406298202,
+        "ci95_high_qml": 1.2845633742998614,
+        "p_qml": 0.009216502744004318,
+        "boot_n_converged": 200,
+        "boot_irr_median": 1.152108232243869,
+        "boot_ci95_low": 1.022061533172593,
+        "boot_ci95_high": 1.284026388287963
+      },
+      "fe_owner_cont": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 768,
+        "n_identifying_buildings": 3543,
+        "total_events": 41015,
+        "n_controls_kept": 104,
+        "beta": 0.033516650264597964,
+        "se_qml": 0.02973477642455292,
+        "irr": 1.0340846613661674,
+        "ci95_low_qml": 0.9755405888547473,
+        "ci95_high_qml": 1.0961420765979002,
+        "p_qml": 0.25966347075390184,
+        "boot_n_converged": 199,
+        "boot_irr_median": 1.0360376744360493,
+        "boot_ci95_low": 0.9721982160710249,
+        "boot_ci95_high": 1.1052995398859535
+      },
+      "variance_decomp": {
+        "cohort": "pooled_holdout_owner_cont",
+        "n_portfolios": 768,
+        "n_buildings": 3543,
+        "mean_log_thermal_eui": 3.9766353631989872,
+        "between_var": 0.12216828655604066,
+        "within_var": 0.5944109909749724,
+        "between_sd": 0.3495258024181343,
+        "within_sd": 0.7709805386486565,
+        "icc": 0.17048816563182476,
+        "within_variance_share": 0.8295118343681752,
+        "median_within_portfolio_log_range": 0.46077224794084515,
+        "p75_within_portfolio_log_range": 1.0859589282639543
+      }
+    },
+    "h3_campus": {
+      "all_holdout_campuses": {
+        "stratum": "all_holdout_campuses",
+        "n_entities": 1975,
+        "n_evaluable": 1838,
+        "dedup_unitsres": 488704,
+        "dedup_gfa_msqft": 565.327478,
+        "open_class_c": 23602,
+        "pooled_class_c_per_unit": 0.048295082503928756,
+        "mean_class_c_per_unit": 0.09311739919728489,
+        "median_class_c_per_unit": 0.016666666666666666,
+        "p90_eui": 120.9,
+        "n_top": 185,
+        "n_iqr": 918,
+        "top_mean_per_unit": 0.09016671157689557,
+        "iqr_mean_per_unit": 0.0899874375219844,
+        "top_median_per_unit": 0.0038141470180305132,
+        "iqr_median_per_unit": 0.02040816326530612,
+        "rate_ratio_mean": 1.0019922120225655,
+        "mann_whitney_p": 0.012121327513808407,
+        "permutation_p": 0.9913008699130087,
+        "insufficient_n": false
+      },
+      "public_nycha_city": {
+        "stratum": "public_nycha_city",
+        "n_entities": 189,
+        "n_evaluable": 182,
+        "dedup_unitsres": 152936,
+        "dedup_gfa_msqft": 157.117627,
+        "open_class_c": 1870,
+        "pooled_class_c_per_unit": 0.012227336925249778,
+        "mean_class_c_per_unit": 0.05118630665538261,
+        "median_class_c_per_unit": 0.0007328913247581378,
+        "p90_eui": 161.56,
+        "n_top": 19,
+        "n_iqr": 90,
+        "top_mean_per_unit": 0.01677734212346512,
+        "iqr_mean_per_unit": 0.03127471264824629,
+        "top_median_per_unit": 0.0030864197530864196,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 0.5364507201765097,
+        "mann_whitney_p": 0.1525543173059462,
+        "permutation_p": 0.6491350864913509,
+        "insufficient_n": false
+      },
+      "public_nycha_trad_excl_rad": {
+        "stratum": "public_nycha_trad_excl_rad",
+        "n_entities": 171,
+        "n_evaluable": 164,
+        "dedup_unitsres": 146231,
+        "dedup_gfa_msqft": 148.423825,
+        "open_class_c": 1451,
+        "pooled_class_c_per_unit": 0.009922656618637634,
+        "mean_class_c_per_unit": 0.04474992698104757,
+        "median_class_c_per_unit": 0.0003365653846848637,
+        "p90_eui": 163.7,
+        "n_top": 18,
+        "n_iqr": 82,
+        "top_mean_per_unit": 0.01677570986982009,
+        "iqr_mean_per_unit": 0.026858167692231937,
+        "top_median_per_unit": 0.0020643146185963623,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 0.6246036610558527,
+        "mann_whitney_p": 0.061238128120715586,
+        "permutation_p": 0.7608239176082392,
+        "insufficient_n": false
+      },
+      "coop_condo": {
+        "stratum": "coop_condo",
+        "n_entities": 853,
+        "n_evaluable": 816,
+        "dedup_unitsres": 179754,
+        "dedup_gfa_msqft": 232.401613,
+        "open_class_c": 6642,
+        "pooled_class_c_per_unit": 0.03695049901532094,
+        "mean_class_c_per_unit": 0.04461640681226681,
+        "median_class_c_per_unit": 0.008298898071625344,
+        "p90_eui": 104.65,
+        "n_top": 82,
+        "n_iqr": 409,
+        "top_mean_per_unit": 0.05654692285189012,
+        "iqr_mean_per_unit": 0.038385918260791733,
+        "top_median_per_unit": 0.010681818181818181,
+        "iqr_median_per_unit": 0.007936507936507936,
+        "rate_ratio_mean": 1.473116325307462,
+        "mann_whitney_p": 0.2466109025000981,
+        "permutation_p": 0.1658834116588341,
+        "insufficient_n": false
+      },
+      "private_rental": {
+        "stratum": "private_rental",
+        "n_entities": 933,
+        "n_evaluable": 840,
+        "dedup_unitsres": 156014,
+        "dedup_gfa_msqft": 175.808238,
+        "open_class_c": 15090,
+        "pooled_class_c_per_unit": 0.09672208904329099,
+        "mean_class_c_per_unit": 0.1493177189934765,
+        "median_class_c_per_unit": 0.043478260869565216,
+        "p90_eui": 115.03,
+        "n_top": 84,
+        "n_iqr": 420,
+        "top_mean_per_unit": 0.2145803921527179,
+        "iqr_mean_per_unit": 0.1340939718647584,
+        "top_median_per_unit": 0.08712121212121213,
+        "iqr_median_per_unit": 0.0411036036036036,
+        "rate_ratio_mean": 1.6002240008904707,
+        "mann_whitney_p": 0.023648353535089036,
+        "permutation_p": 0.006799320067993201,
+        "insufficient_n": false
+      },
+      "private_rental_market": {
+        "stratum": "private_rental_market",
+        "n_entities": 745,
+        "n_evaluable": 671,
+        "dedup_unitsres": 118361,
+        "dedup_gfa_msqft": 134.579616,
+        "open_class_c": 11071,
+        "pooled_class_c_per_unit": 0.09353587752722603,
+        "mean_class_c_per_unit": 0.14097309155975213,
+        "median_class_c_per_unit": 0.038461538461538464,
+        "p90_eui": 115.0,
+        "n_top": 68,
+        "n_iqr": 336,
+        "top_mean_per_unit": 0.23835914859229537,
+        "iqr_mean_per_unit": 0.12085176291816387,
+        "top_median_per_unit": 0.09545454545454546,
+        "iqr_median_per_unit": 0.03582121471343028,
+        "rate_ratio_mean": 1.972326615985759,
+        "mann_whitney_p": 0.011484425328193198,
+        "permutation_p": 0.0004999500049995,
+        "insufficient_n": false
+      },
+      "private_rental_tax_exempt_x_hdfc": {
+        "stratum": "private_rental_tax_exempt_x_hdfc",
+        "n_entities": 188,
+        "n_evaluable": 169,
+        "dedup_unitsres": 37653,
+        "dedup_gfa_msqft": 41.228622,
+        "open_class_c": 4019,
+        "pooled_class_c_per_unit": 0.10673784293416196,
+        "mean_class_c_per_unit": 0.18244934625992082,
+        "median_class_c_per_unit": 0.075,
+        "p90_eui": 114.98,
+        "n_top": 17,
+        "n_iqr": 85,
+        "top_mean_per_unit": 0.1484116178364051,
+        "iqr_mean_per_unit": 0.16522993604820818,
+        "top_median_per_unit": 0.08,
+        "iqr_median_per_unit": 0.06167400881057269,
+        "rate_ratio_mean": 0.8982126446693286,
+        "mann_whitney_p": 0.6270954507972548,
+        "permutation_p": 0.8311168883111689,
+        "insufficient_n": false
+      }
+    },
+    "h4": {
+      "elec_strict_pre1940": {
+        "label": "pooled_whole_bldg_elec_strict_pre1940",
+        "insufficient_n": false,
+        "n_top": 461,
+        "n_iqr": 2302,
+        "top_median": 0.0,
+        "iqr_median": 0.07142857142857142,
+        "top_mean": 0.1047356870289296,
+        "iqr_mean": 0.2193984448793651,
+        "rate_ratio_mean": 0.47737661534710457,
+        "mann_whitney_p": 2.578405686959395e-31,
+        "permutation_p": 9.999000099990002e-05,
+        "n_pre1940": 4606
+      },
+      "nonthermal_buckets": {
+        "lead": {
+          "label": "pooled_nonthermal_lead",
+          "insufficient_n": false,
+          "n_top": 611,
+          "n_iqr": 3052,
+          "top_median": 0.020833333333333332,
+          "iqr_median": 0.0,
+          "top_mean": 0.10043947426346647,
+          "iqr_mean": 0.043290274110796424,
+          "rate_ratio_mean": 2.3201394845965475,
+          "mann_whitney_p": 1.1726210598928444e-29,
+          "permutation_p": 9.999000099990002e-05,
+          "total_open_class_c": 14226
+        },
+        "pest": {
+          "label": "pooled_nonthermal_pest",
+          "insufficient_n": false,
+          "n_top": 611,
+          "n_iqr": 3052,
+          "top_median": 0.05714285714285714,
+          "iqr_median": 0.0,
+          "top_mean": 0.1308460901414545,
+          "iqr_mean": 0.05430958244526507,
+          "rate_ratio_mean": 2.409263416328516,
+          "mann_whitney_p": 2.8814428322056613e-44,
+          "permutation_p": 9.999000099990002e-05,
+          "total_open_class_c": 18468
+        },
+        "plaster_ceiling": {
+          "label": "pooled_nonthermal_plaster_ceiling",
+          "insufficient_n": false,
+          "n_top": 611,
+          "n_iqr": 3052,
+          "top_median": 0.0,
+          "iqr_median": 0.0,
+          "top_mean": 0.02180108938906569,
+          "iqr_mean": 0.009533040738665125,
+          "rate_ratio_mean": 2.2868977471839074,
+          "mann_whitney_p": 1.4285543030519547e-15,
+          "permutation_p": 9.999000099990002e-05,
+          "total_open_class_c": 3004
+        },
+        "doors": {
+          "label": "pooled_nonthermal_doors",
+          "insufficient_n": false,
+          "n_top": 611,
+          "n_iqr": 3052,
+          "top_median": 0.023809523809523808,
+          "iqr_median": 0.0,
+          "top_mean": 0.05031760491438281,
+          "iqr_mean": 0.02849697136378343,
+          "rate_ratio_mean": 1.7657176361671558,
+          "mann_whitney_p": 6.297007625489346e-25,
+          "permutation_p": 9.999000099990002e-05,
+          "total_open_class_c": 8687
+        },
+        "other_non_thermal": {
+          "label": "pooled_nonthermal_other_non_thermal",
+          "insufficient_n": false,
+          "n_top": 611,
+          "n_iqr": 3052,
+          "top_median": 0.0,
+          "iqr_median": 0.0,
+          "top_mean": 0.032397090045378045,
+          "iqr_mean": 0.01490118029537563,
+          "rate_ratio_mean": 2.174129122874382,
+          "mann_whitney_p": 1.7697705080440416e-22,
+          "permutation_p": 9.999000099990002e-05,
+          "total_open_class_c": 4536
+        }
+      }
+    },
+    "statute_summary": {
+      "thermal_open_c": 100292,
+      "nonthermal_open_c": 326462,
+      "total_open_c": 426754,
+      "thermal_share": 0.23501127113044049
+    }
+  },
+  "bronx_discovery_reference": {
+    "included_bins": 3324,
+    "pre1940_filers_n": 2280,
+    "h1_iqr": {
+      "label": "truly_delinq_vs_iqr_pre1940",
+      "insufficient_n": false,
+      "group_a": {
+        "n": 114,
+        "median": 0.5903010033444815,
+        "iqr": 1.1401346801346801,
+        "mean": 1.0512410948852264,
+        "total_events": 5409,
+        "total_units": 5380
+      },
+      "group_b": {
+        "n": 1143,
+        "median": 0.25,
+        "iqr": 0.4253098499673842,
+        "mean": 0.4046799792809351,
+        "total_events": 24161,
+        "total_units": 61904
+      },
+      "rate_ratio_mean": 2.5977096686452055,
+      "mann_whitney_u": 89595.5,
+      "mann_whitney_p": 3.726918490744159e-11,
+      "permutation_p": 9.999000099990002e-05
+    },
+    "h2_pooled_irr": 1.3449131031498307,
+    "h2_pooled_p": 4.34668061843331e-05,
+    "h2_prosp_irr": 1.3275542714000153,
+    "h2_prosp_p": 0.0002767431752484062,
+    "h2_fe_bin_irr": 1.0894700240357857,
+    "h2_fe_bin_p": 0.19402328696175575,
+    "h2_within_sd": 0.8658844459948456,
+    "h2_icc": 0.12302589393072312,
+    "h3_verdict": "H3_RETRACTED_JURISDICTION_ARTIFACT",
+    "h4_elec_strict_pre1940": {
+      "label": "whole_bldg_elec_strict_pre1940",
+      "insufficient_n": false,
+      "n_top": 161,
+      "n_iqr": 802,
+      "top_median": 0.26666666666666666,
+      "iqr_median": 0.2771867612293144,
+      "top_mean": 0.38730775388235306,
+      "iqr_mean": 0.4568287814914478,
+      "rate_ratio_mean": 0.8478181970450208,
+      "mann_whitney_p": 0.26361138620709,
+      "permutation_p": 0.13038696130386962
+    },
+    "statute_summary": {
+      "by_category": {
+        "lead_asbestos_structural": {
+          "total_class_c": 314013,
+          "open_class_c": 51781,
+          "open_active_class_c": 41732
+        },
+        "electrical_fire": {
+          "total_class_c": 192203,
+          "open_class_c": 27854,
+          "open_active_class_c": 24651
+        },
+        "pest_sanitation": {
+          "total_class_c": 188852,
+          "open_class_c": 56626,
+          "open_active_class_c": 47644
+        },
+        "heating_hot_water": {
+          "total_class_c": 128713,
+          "open_class_c": 25098,
+          "open_active_class_c": 23348
+        },
+        "envelope_moisture_mold": {
+          "total_class_c": 50010,
+          "open_class_c": 8667,
+          "open_active_class_c": 6901
+        },
+        "other_ambiguous": {
+          "total_class_c": 24536,
+          "open_class_c": 4900,
+          "open_active_class_c": 4380
+        }
+      },
+      "thermal_open_c": 33765,
+      "nonthermal_open_c": 141161,
+      "total_open_c": 174926,
+      "thermal_share": 0.1930244789225158
+    }
+  },
+  "provenance": {
+    "raw_manifest_sha256": "a782a117a412dc0c3137cd77bb7c475490aa75beaa11892e2fba395442985d94",
+    "replication_predictions_sha256": "4be10991937d645f0f301f962e68eafefdec5ee02c193e827de9c60fcf0c916f",
+    "statute_classifier_sha256": "4be5d01e983675668844419a8739e7103ce4e21dfee1f474b42384b13406ba80"
+  }
+}

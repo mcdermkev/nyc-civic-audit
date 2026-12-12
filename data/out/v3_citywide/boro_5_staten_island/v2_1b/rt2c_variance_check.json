@@ -1,0 +1,58 @@
+{
+  "generated_utc": "2026-12-12T20:44:39Z",
+  "variance_decompositions": [
+    {
+      "cohort": "owner_312_identifying_cont",
+      "n_portfolios": 2,
+      "n_buildings": 4,
+      "mean_log_thermal_eui": 4.307787069176745,
+      "between_var": 0.0,
+      "within_var": 0.340982942723801,
+      "between_sd": 0.0,
+      "within_sd": 0.5839374476121573,
+      "icc": 0.0,
+      "within_variance_share": 1.0,
+      "median_within_portfolio_log_range": 0.6558919705348316,
+      "p75_within_portfolio_log_range": 0.9067762109902344
+    },
+    {
+      "cohort": "owner_105_identifying_bin",
+      "n_portfolios": 1,
+      "n_buildings": 2,
+      "insufficient_n": true,
+      "between_sd": null,
+      "within_sd": null,
+      "icc": null,
+      "within_variance_share": null
+    },
+    {
+      "cohort": "ops_254_identifying_cont",
+      "n_portfolios": 2,
+      "n_buildings": 4,
+      "mean_log_thermal_eui": 4.307787069176745,
+      "between_var": 0.0,
+      "within_var": 0.340982942723801,
+      "between_sd": 0.0,
+      "within_sd": 0.5839374476121573,
+      "icc": 0.0,
+      "within_variance_share": 1.0,
+      "median_within_portfolio_log_range": 0.6558919705348316,
+      "p75_within_portfolio_log_range": 0.9067762109902344
+    },
+    {
+      "cohort": "ops_74_identifying_bin",
+      "n_portfolios": 1,
+      "n_buildings": 2,
+      "insufficient_n": true,
+      "between_sd": null,
+      "within_sd": null,
+      "icc": null,
+      "within_variance_share": null
+    }
+  ],
+  "ops_cross_owner_74_summary": {
+    "n_identifying_ops_portfolios": 0,
+    "n_spanning_ge_2_owners": 0,
+    "share_spanning_ge_2_owners": 0.0
+  }
+}

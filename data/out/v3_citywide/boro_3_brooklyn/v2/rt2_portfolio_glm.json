@@ -1,0 +1,183 @@
+{
+  "generated_utc": "2026-12-12T20:29:26Z",
+  "entity_resolution": {
+    "audit_buildings": 3845,
+    "registered_hpd_buildings": 3725,
+    "blacklisted_addresses_count": 863,
+    "ambiguous_links_quarantined": 0,
+    "top_10_owner_clusters": [
+      {
+        "owner_cluster_id": "owner_A:5 ST PAULS PL 11226",
+        "n_buildings": 45,
+        "total_open_class_c": 836.0,
+        "n_top_decile_eui": 7
+      },
+      {
+        "owner_cluster_id": "owner_N:FLGSP 1023 CARROLL ST LLC",
+        "n_buildings": 32,
+        "total_open_class_c": 1306.0,
+        "n_top_decile_eui": 14
+      },
+      {
+        "owner_cluster_id": "owner_A:2569 OCEAN AVE 11229",
+        "n_buildings": 27,
+        "total_open_class_c": 198.0,
+        "n_top_decile_eui": 1
+      },
+      {
+        "owner_cluster_id": "owner_A:101 7 PENN PLAZA 10001",
+        "n_buildings": 24,
+        "total_open_class_c": 327.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_N:1033 OCEAN LLC",
+        "n_buildings": 21,
+        "total_open_class_c": 315.0,
+        "n_top_decile_eui": 2
+      },
+      {
+        "owner_cluster_id": "owner_A:1049 BERGEN ST 11216",
+        "n_buildings": 20,
+        "total_open_class_c": 13.0,
+        "n_top_decile_eui": 1
+      },
+      {
+        "owner_cluster_id": "owner_N:1035 CLARKSON AVENUE CO LLC",
+        "n_buildings": 19,
+        "total_open_class_c": 167.0,
+        "n_top_decile_eui": 4
+      },
+      {
+        "owner_cluster_id": "owner_A:2082 EAST 23 11219",
+        "n_buildings": 19,
+        "total_open_class_c": 91.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_A:138 71 ST 11209",
+        "n_buildings": 19,
+        "total_open_class_c": 127.0,
+        "n_top_decile_eui": 0
+      },
+      {
+        "owner_cluster_id": "owner_N:12TH AND 14TH STREET INVESTOR LLC",
+        "n_buildings": 18,
+        "total_open_class_c": 384.0,
+        "n_top_decile_eui": 1
+      }
+    ]
+  },
+  "pooled_nb_glm": {
+    "n_buildings": 3845,
+    "poisson_pearson_dispersion": 19.95650010846349,
+    "nb2_alpha_hat": 1.2943415981055133,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 1820,
+      "effective_clusters_g_star": 626.9996607150431,
+      "max_cluster_size": 45,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 1391,
+      "effective_clusters_g_star": 260.89302415868144,
+      "max_cluster_size": 107,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 0.41627717099551875,
+      "se": 0.0666485442919541,
+      "irr": 1.5163060866993432,
+      "ci95_low": 1.330621364095683,
+      "ci95_high": 1.7279026254956067,
+      "p_value": 4.2148694584204794e-10
+    },
+    "owner_clustered_se": {
+      "beta": 0.41627717099551875,
+      "se": 0.07598523700838326,
+      "irr": 1.5163060866993432,
+      "ci95_low": 1.3064925535990688,
+      "ci95_high": 1.7598142004160562,
+      "p_value": 4.292002477009909e-08
+    },
+    "ops_clustered_se": {
+      "beta": 0.41627717099551875,
+      "se": 0.08037956360751837,
+      "irr": 1.5163060866993432,
+      "ci95_low": 1.295288209936058,
+      "ci95_high": 1.7750367299915248,
+      "p_value": 2.2320626687507438e-07
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 1000,
+      "irr_median": 1.5210811142785983,
+      "irr_ci95_low": 1.3028136315397418,
+      "irr_ci95_high": 1.7718752971328209
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 1000,
+      "irr_median": 1.5349725462221402,
+      "irr_ci95_low": 1.3095300184548464,
+      "irr_ci95_high": 1.7859147229166965
+    }
+  },
+  "pre1940_nb_glm": {
+    "n_buildings": 2106,
+    "poisson_pearson_dispersion": 21.8845902263113,
+    "nb2_alpha_hat": 1.2649847422685068,
+    "converged": true,
+    "owner_cluster_stats": {
+      "n_clusters": 1002,
+      "effective_clusters_g_star": 403.4233218118974,
+      "max_cluster_size": 40,
+      "median_cluster_size": 1.0
+    },
+    "ops_cluster_stats": {
+      "n_clusters": 870,
+      "effective_clusters_g_star": 248.61188340807175,
+      "max_cluster_size": 55,
+      "median_cluster_size": 1.0
+    },
+    "standard_se": {
+      "beta": 0.35136682778063455,
+      "se": 0.08713038491753355,
+      "irr": 1.421008495709315,
+      "ci95_low": 1.1979254551508665,
+      "ci95_high": 1.6856350586721145,
+      "p_value": 5.515009345133386e-05
+    },
+    "owner_clustered_se": {
+      "beta": 0.35136682778063455,
+      "se": 0.09120428388078032,
+      "irr": 1.421008495709315,
+      "ci95_low": 1.1883982967482993,
+      "ci95_high": 1.6991484676502584,
+      "p_value": 0.00011690580596737226
+    },
+    "ops_clustered_se": {
+      "beta": 0.35136682778063455,
+      "se": 0.08843734320321048,
+      "irr": 1.421008495709315,
+      "ci95_low": 1.1948607305301528,
+      "ci95_high": 1.689958581183025,
+      "p_value": 7.0955311556564e-05
+    },
+    "owner_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 982,
+      "irr_median": 1.4269752242335643,
+      "irr_ci95_low": 1.1718680733293587,
+      "irr_ci95_high": 1.735838597877437
+    },
+    "ops_cluster_bootstrap_1000": {
+      "n_draws_requested": 1000,
+      "n_draws_converged": 990,
+      "irr_median": 1.4323315097478693,
+      "irr_ci95_low": 1.2066347319881803,
+      "irr_ci95_high": 1.6866532691798806
+    }
+  }
+}

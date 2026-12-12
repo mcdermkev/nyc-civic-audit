@@ -1,0 +1,447 @@
+bin_7,bbl_10,pluto_address,pluto_bldgclass,pluto_ownertype,pluto_numbldgs,pluto_unitsres,open_class_c,ll97_pathway_col_d,other_bucket
+1012284,1006910001,112 11 AVENUE,Y3,X,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1012382,1006970023,511 WEST 25 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1012507,1007090023,521 WEST 37 STREET,K2,C,1,0,0,,single_bldg_0_res_units_nonres_K
+1021924,1009440015,325 EAST 38 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1022557,1009910059,24-50 FDR DRIVE,W8,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+1027137,1010990012,631 WEST 51 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1034487,1012630043,6 WEST 48 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1036509,1013100010,121 EAST 55 STREET,P5,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1041666,1013890050,945 MADISON AVENUE,P7,"",1,0,0,0,single_bldg_0_res_units_nonres_P
+1041903,1013940013,750 LEXINGTON AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1042465,1014010042,136 EAST 67 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1045966,1014710031,434 EAST 77 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1053468,1017220041,8 WEST 125 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1059307,1019520005,365 WEST 125 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1059905,1019970001,2285 12 AVENUE,W6,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+1081421,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1086747,1008320049,4 WEST 31 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1088302,1017670028,2180 3 AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1001681,1001600021,474 PEARL STREET,Z1,M,1,0,0,0,single_bldg_0_res_units_other
+1007320,1004887501,52 THOMPSON STREET,RM,"",1,2,2,0,single_bldg_1_or_2_units
+1009129,1005630020,34 EAST 12 STREET,Y2,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1010396,1006010072,39 CLARKSON STREET,F5,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+1012243,1006510007,PIER 54,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012831,1007270001,401 WEST 29 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1012833,1007287501,365 9 AVENUE,RC,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1014467,1007870072,256 WEST 38 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1015233,1008110062,152 WEST 36 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1022666,1009990017,129 WEST 46 STREET,H3,"",1,0,2,0,single_bldg_0_res_units_nonres_H
+1025391,1010440003,354 WEST 54 STREET,O2,C,1,0,0,0,single_bldg_0_res_units_nonres_O
+1026319,1010500006,455 WEST 40 STREET,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1034220,1012600012,47 WEST 44 STREET,HB,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1038902,1013390017,335 EAST 46 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1041069,1013790005,3 EAST 64 STREET,Z4,X,1,1,0,0,single_bldg_1_or_2_units
+1046857,1014980047,44 EAST 87 STREET,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+1054504,1017770003,1885 PARK AVENUE,I9,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+1064487,1021980001,3761 10 AVENUE,W1,O,1,0,0,4,single_bldg_0_res_units_nonres_W
+1080269,1006460001,40 10 AVENUE,O6,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+1001139,1000720013,163 FRONT STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1001674,1001560050,306 BROADWAY,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1004059,1003230002,326 DELANCEY STREET,Q9,C,1,0,0,,single_bldg_0_res_units_other
+1008053,1005170037,171 PRINCE STREET,M2,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+1008507,1005310003,686 BROADWAY,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1012266,1006700001,201 11 AVENUE,G9,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+1012308,1006930010,541 WEST 21 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1014397,1007840012,255 WEST 34 STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1014402,1007840019,225 WEST 34 STREET,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1027085,1010870025,899 10 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1027184,1011090100,755 12 AVENUE,T9,C,1,0,0,4,single_bldg_0_res_units_other
+1030942,1011820049,342 WEST 71 STREET,HR,"",1,0,30,3,single_bldg_0_res_units_nonres_H
+1034207,1012590025,15 WEST 43 STREET,H5,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1047929,1015140013,125 EAST 85 STREET,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1054418,1017717501,170 EAST 123RD STREET,R5,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1059585,1019680016,451 WEST 128 STREET,G9,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1059914,1019970001,2285 12 AVENUE,W6,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+1064259,1021760017,4201 BROADWAY,T1,X,1,0,0,0,single_bldg_0_res_units_other
+1078010,1005560016,112 EAST 11 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1080272,1006460001,40 10 AVENUE,O6,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+1080754,1008470027,33 EAST 18 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1080797,1008710003,32 UNION SQUARE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1083094,1001540001,290 BROADWAY,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1086514,1008800024,49 LEXINGTON AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1086582,1000030010,1 SOUTH STREET,O2,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1087584,1000730010,95 SOUTH STREET,K6,C,1,0,0,0,single_bldg_0_res_units_nonres_K
+1087761,1000360030,"",T2,C,1,0,0,4,single_bldg_0_res_units_other
+1087925,1005560048,120 EAST 12 STREET,H8,X,1,0,0,0,single_bldg_0_res_units_nonres_H
+1088440,1011340010,60 LINCOLN CENTER PLAZA,Q1,C,1,0,0,4,single_bldg_0_res_units_other
+1001565,1001447504,46 HUDSON STREET,RM,"",1,1,0,0,single_bldg_1_or_2_units
+1001652,1001510010,117 DUANE STREET,O6,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1012259,1006620066,MARGINAL STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1014395,1007840012,255 WEST 34 STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1027104,1010930042,616 WEST 46 STREET,V1,"",1,0,0,0,single_bldg_0_res_units_other
+1027163,1011030044,786 JOE DIMAGGIO HIGHWAY,Y6,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1036446,1013040033,800 3 AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1042468,1014020013,904 LEXINGTON AVENUE,W5,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+1053944,1017400017,2367 5 AVENUE,P9,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1054441,1017720045,166 EAST 124 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1059584,1019680001,1381 AMSTERDAM AVENUE,T9,C,1,0,0,0,single_bldg_0_res_units_other
+1080271,1006460001,40 10 AVENUE,O6,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+1081564,1017750028,155 EAST 126 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1085667,1021730001,100 HILLSIDE AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+1085731,1011340010,60 LINCOLN CENTER PLAZA,Q1,C,1,0,0,0,single_bldg_0_res_units_other
+1085935,1006620019,111C 11 AVENUE,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1086599,1002700032,227 MADISON STREET,I1,C,1,0,0,0,single_bldg_0_res_units_nonres_I
+1086602,1002827503,100 EAST BROADWAY,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1086710,1008000033,109 WEST 24 STREET,K4,"",1,2,0,0,single_bldg_1_or_2_units
+1086726,1008260055,18 WEST 25 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1088542,1008580045,420 PARK AVENUE SOUTH,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1089728,1007350035,,,,,,0,0,no_pluto_match
+1000029,1000110001,2 BROADWAY,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1001472,1001350031,265 BROADWAY,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1002414,1002010018,164 CANAL STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1002618,1002040016,59 ELIZABETH STREET,M9,X,1,1,0,0,single_bldg_1_or_2_units
+1004301,1003530054,107 SUFFOLK STREET,J9,C,1,0,0,4,single_bldg_0_res_units_other
+1005894,1004370001,150 1 AVENUE,J9,C,1,0,0,4,single_bldg_0_res_units_other
+1011113,1006180040,42 7 AVENUE,P5,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1015968,1008390033,11 WEST 37 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1016920,1008580058,89 MADISON AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1017031,1008620066,12 EAST 33 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1018045,1008790030,149 EAST 23 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1024779,1010200038,1604 BROADWAY,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1040752,1013740005,5 EAST 59 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1041370,1013860052,867 MADISON AVENUE,K3,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1050309,1015570008,309 EAST 94TH STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1060017,1020070006,143 WEST 138 STREET,N2,"",1,0,0,0,single_bldg_0_res_units_other
+1079223,1001560001,38 LAFAYETTE STREET,O9,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1080353,1007080065,450 11 AVENUE,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1085937,1001500025,104 DUANE STREET,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+1000868,1000350010,111 WALL STREET,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1002117,1001870021,56 NORTH MOORE STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1003218,1002620025,430 FDR DRIVE WEST LANE,Q1,C,1,0,0,,single_bldg_0_res_units_other
+1012536,1007120036,61 9 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1015113,1008040032,105 WEST 28 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1018107,1008810031,141 EAST 25 STREET,P8,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1027086,1010880001,525 11 AVENUE,G1,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+1035418,1012830014,19 EAST 47 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1038658,1013357501,800 2 AVENUE,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1038921,1013410028,871 1 AVENUE,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1048303,1015200050,1393 LEXINGTON AVENUE,P3,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1064488,1021980001,3761 10 AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+1071421,1012690014,35 WEST 53 STREET,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1079685,1003920010,350 EAST 10 STREET,W1,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1081214,1013850001,895 5 AVENUE,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1082135,1009040001,,,,,,0,0,no_pluto_match
+1086584,1001420001,292 GREENWICH STREET,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+1086717,1008060006,151 WEST 30 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1086890,1014340001,1130 2 AVENUE,Y8,C,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1089412,1007050001,380 11 AVENUE,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1089746,1000720012,161 FRONT STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1089885,1016680001,1860 2 AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+1090062,1007350025,,,,,,0,0,no_pluto_match
+1090152,1006650014,MARGINAL STREET,T2,C,1,0,0,0,single_bldg_0_res_units_other
+1090699,1012600028,15 WEST 44 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091638,1017510120,1981 MADISON AVENUE,M2,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+1091701,1016380046,,,,,,0,0,no_pluto_match
+1091781,1012630055,32 WEST 48TH STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1802251,1008870084,EAST 32 STREET,P9,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1015899,1008370045,384 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1016895,1008570075,4 EAST 28 STREET,N2,"",1,0,1,3,single_bldg_0_res_units_other
+1018103,1008810006,60 LEXINGTON AVENUE,Y4,X,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1028237,1011200009,35 WEST 67 STREET,P5,X,1,0,1,,single_bldg_0_res_units_nonres_P
+1034264,1012610057,38 WEST 46 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1035383,1012800030,109 EAST 42 STREET,H1,M,1,0,0,0,single_bldg_0_res_units_nonres_H
+1038917,1013410006,309 EAST 48 STREET,Z4,X,1,1,0,0,single_bldg_1_or_2_units
+1089501,1012770002,505 5 AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1090333,1017910001,225 EAST 126 STREET,I9,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+1091052,1002660060,545 GRAND STREET,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1091054,1019090009,144 WEST 125 STREET,P7,C,1,0,0,0,single_bldg_0_res_units_nonres_P
+1091762,1007900011,143 WEST 14 STREET,N4,X,1,0,0,0,single_bldg_0_res_units_other
+1091789,1010950011,620 JOE DIMAGGIO HIGHWAY,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1800203,1012950033,622 3 AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1805644,1007120036,61 9 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1000004,1000030010,1 SOUTH STREET,O2,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1001161,1000730029,MARGINAL STREET,Y7,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+1002354,1001960031,72 WALKER STREET,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+1003138,1002410018,MARGINAL STREET WHARF,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1014441,1007860023,229 WEST 36 STREET,O9,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1016079,1008430045,79 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1020203,1009170006,207 EAST 36 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1021905,1009400038,350 EAST 35 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1024743,1010180044,224 WEST 47 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1024841,1010250051,240 WEST 54 STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1024927,1010320054,338 WEST 42 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1034493,1012630055,32 WEST 48TH STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1035315,1012750012,15 EAST 40 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1036450,1013050001,321 PARK AVENUE,M1,X,1,0,0,3,single_bldg_0_res_units_nonres_M
+1038672,1013360047,304 EAST 44 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1044093,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1044095,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1054802,1018030001,2460 2 AVENUE,G1,C,1,0,0,0,single_bldg_0_res_units_nonres_G
+1055048,1018250036,119 LENOX AVENUE,M1,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+1081213,1013850001,895 5 AVENUE,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1081422,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1083268,1010320029,641 8 AVENUE,T9,X,1,0,0,0,single_bldg_0_res_units_other
+1085412,1020019005,,,,,,3,2,no_pluto_match
+1087087,1017740017,127 EAST 125 STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1087233,1017880009,221 EAST 123 STREET,Y2,O,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1088172,1013380019,335 EAST 45 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1088954,1006560009,PIER 34,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1089325,1019090033,100 WEST 125 STREET,K6,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1090641,1013390010,315 EAST 46 STREET,O3,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1091067,1010107509,123 WEST 57TH STREET,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1091621,1006970001,220 11 AVENUE,O6,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+1091847,1012800030,109 EAST 42 STREET,H1,M,1,0,0,0,single_bldg_0_res_units_nonres_H
+1000042,1000120001,1 BOWLING GREEN,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1001033,1000510013,86 TRINITY PLACE,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1005709,1004260012,235 BOWERY,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1006644,1004620007,6 TARAS SHEVCHENKO PL,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+1007583,1004980023,529 BROADWAY,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1009929,1005860077,17 LEROY STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1012851,1007310054,414 WEST 34TH STREET,M1,P,1,0,0,0,single_bldg_0_res_units_nonres_M
+1014493,1007890001,600 8 AVENUE,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1023725,1010100021,119 WEST 57 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1035370,1012790017,346 MADISON AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1040802,1013750021,653 MADISON AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1044091,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1045571,1014610021,1233 YORK AVENUE,V1,"",1,0,0,0,single_bldg_0_res_units_other
+1048273,1015190050,,,,,,0,0,no_pluto_match
+1056004,1018630026,103 WEST 108 STREET,G1,C,1,0,0,,single_bldg_0_res_units_nonres_G
+1079573,1002340001,2 HOWARD STREET,G1,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+1085769,1020019005,,,,,,1,2,no_pluto_match
+1086226,1011090015,801 12 AVENUE,T2,C,1,0,0,0,single_bldg_0_res_units_other
+1086533,1022150700,40 WEST 225 STREET,K6,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1086779,1010350037,302 WEST 45 STREET,J4,"",1,0,0,0,single_bldg_0_res_units_other
+1087602,1022267501,546 WEST 207 STREET,RK,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1087640,1013370030,799 1 AVENUE,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1088596,1019570028,115 CONVENT AVENUE,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1089241,1006440001,555 WEST STREET,K4,C,1,0,0,0,single_bldg_0_res_units_nonres_K
+1079606,1002740006,57 MONROE STREET,T9,C,1,0,0,,single_bldg_0_res_units_other
+1090634,1008390067,34 WEST 38 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1091057,1005310037,358 BOWERY,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091677,1008400081,58 WEST 39 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1002016,1001790063,143 FRANKLIN STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1011862,1006330024,738 GREENWICH STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1012249,1006560001,PIER 40,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1015145,1008050039,115 WEST 29 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1084767,1022440100,5141 BROADWAY,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1085949,1000900001,,,,,,0,0,no_pluto_match
+1086709,1008000023,127 WEST 24 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1087168,1006510013,503 WEST STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1087873,1017970110,2350 2 AVENUE,P5,C,1,0,0,,single_bldg_0_res_units_nonres_P
+1089830,1020019005,,,,,,0,2,no_pluto_match
+1091786,1007350025,,,,,,0,0,no_pluto_match
+1803582,1004220049,,,,,,0,0,no_pluto_match
+1001680,1001590060,100 PARK ROW,O3,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1003049,1002330017,151 GRAND STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1007174,1004790040,368 BROOME STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1012246,1006510056,PIER 56,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012524,1007100011,535 WEST 38 STREET,G2,C,1,0,0,4,single_bldg_0_res_units_nonres_G
+1015460,1008217506,636 AVENUE OF THE AMERICAS,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1015732,1008300042,258 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1015881,1008360065,40 WEST 35 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1024669,1010130057,258 WEST 42 STREET,J8,C,1,0,0,4,single_bldg_0_res_units_other
+1033936,1012480014,333 WEST 86 STREET,H6,"",1,0,18,1,single_bldg_0_res_units_nonres_H
+1034197,1012580018,29 WEST 42 STREET,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1045274,1014550008,409 EAST 60 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1045913,1014690041,414 EAST 75 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1056065,1018680059,256 WEST 97 STREET,H3,"",1,0,2,3,single_bldg_0_res_units_nonres_H
+1061541,1020640001,1801 AMSTERDAM AVENUE,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+1062477,1021010120,WEST 135 STREET,Y6,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1078009,1005560016,112 EAST 11 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1080354,1007100020,514 WEST 38 STREET,G2,C,1,0,0,,single_bldg_0_res_units_nonres_G
+1091787,1007350035,,,,,,0,0,no_pluto_match
+1091720,1022147501,401 WEST 218TH STREET,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1091683,1015690029,434 EAST 90 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1091823,1004640059,3 SAINT MARKS PLACE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091833,1021980001,3761 10 AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+1812319,1021180022,542 WEST 160 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+1002606,1002030017,140 HESTER STREET,HR,"",1,0,23,0,single_bldg_0_res_units_nonres_H
+1009772,1005820050,2 7 AVENUE,P6,C,1,0,0,0,single_bldg_0_res_units_nonres_P
+1012244,1006510011,46 MARGINAL STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012252,1006620002,MARGINAL STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012515,1007090052,522 WEST 38 STREET,H3,C,1,0,0,,single_bldg_0_res_units_nonres_H
+1014169,1007740008,253 WEST 24 STREET,N2,"",1,0,2,3,single_bldg_0_res_units_other
+1015940,1008380054,4 WEST 37 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1019164,1008940075,120 EAST 39 STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1020549,1009270018,329 EAST 21 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1020572,1009280017,329 EAST 22 STREET,V1,"",0,0,0,0,pluto_numbldgs_0_vacant_or_unbuilt
+1035721,1012880069,665 5 AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1035790,1012920064,8 EAST 57 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1041133,1013800030,47 EAST 65 STREET,W6,X,1,1,0,,single_bldg_1_or_2_units
+1045279,1014560001,,,,,,0,0,no_pluto_match
+1048767,1015310016,229 EAST 85 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1079058,1000720031,80 SOUTH STREET,O2,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1081423,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1084078,1019570129,275 CONVENT AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1085811,1021630001,4200 BROADWAY,T1,X,1,0,0,0,single_bldg_0_res_units_other
+1086201,1022330020,ACADEMY STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+1086684,1006960020,513 WEST 24 STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1088310,1000020001,4 SOUTH STREET,Y7,C,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1089512,1014610021,1233 YORK AVENUE,V1,"",1,0,0,0,single_bldg_0_res_units_other
+1090683,1000390041,120 WATER STREET,HB,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1091010,1012830021,270 PARK AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091778,1012780020,333 MADISON AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091815,1021750001,,,,,,0,3,no_pluto_match
+1814042,1002560003,MADISON STREET,Q1,C,1,0,0,,single_bldg_0_res_units_other
+1090338,1015870027,1740 YORK AVENUE,Y6,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1091724,1022337501,4790 BROADWAY,RM,X,1,1,1,3,single_bldg_1_or_2_units
+1091885,1007720075,256 WEST 23 STREET,J9,"",1,0,0,0,single_bldg_0_res_units_other
+1091892,1001670001,145-125 WHITE STREET,Z1,C,1,0,0,4,single_bldg_0_res_units_other
+1814086,1000730017,PIER 19,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1008773,1005440013,419 LAFAYETTE STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1008976,1005560036,93 PARK AVENUE SOUTH,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1009430,1005720041,,,,,,0,0,no_pluto_match
+1030307,1011510012,537 WEST 59 STREET,N2,X,1,0,0,0,single_bldg_0_res_units_other
+1035350,1012770027,51 EAST 42 STREET,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1043104,1014090068,112 EAST 75 STREET,M1,X,1,0,0,3,single_bldg_0_res_units_nonres_M
+1051394,1015940017,31 CENTRAL PARK NORTH,Y3,X,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1051632,1016180014,1367 5 AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+1058654,1019310010,253 WEST 125 STREET,J2,X,1,0,0,0,single_bldg_0_res_units_other
+1059825,1019900035,49 CLAREMONT AVENUE,H8,X,1,0,1,0,single_bldg_0_res_units_nonres_H
+1074338,1018190002,FDR DRIVE,Q6,C,1,0,0,4,single_bldg_0_res_units_other
+1079224,1001560001,38 LAFAYETTE STREET,O9,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1079651,1003030015,91 BOWERY,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1081212,1013850001,895 5 AVENUE,P7,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1082812,1014620005,1275 YORK AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1085766,1020019005,,,,,,1,2,no_pluto_match
+1085797,1000730010,95 SOUTH STREET,K6,C,1,0,0,0,single_bldg_0_res_units_nonres_K
+1087626,1007120036,61 9 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1087749,1006620066,MARGINAL STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1090380,1015870027,1740 YORK AVENUE,Y6,C,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1090789,1006850042,608 WEST 40 STREET,P9,X,1,0,0,0,single_bldg_0_res_units_nonres_P
+1091051,1008430039,14 EAST 16 STREET,H5,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1091058,1002410018,MARGINAL STREET WHARF,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1091643,1005790047,310 HUDSON STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1091739,1017340002,WEST 137 STREET,I9,C,1,0,0,0,single_bldg_0_res_units_nonres_I
+1091779,1010440015,,,,,,0,2,no_pluto_match
+1091037,1012657501,1250 AVENUE OF THE AMERICAS,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1795014,1001670001,145-125 WHITE STREET,Z1,C,1,0,0,4,single_bldg_0_res_units_other
+1000038,1000110021,80 BROAD STREET,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1009755,1005810001,201 VARICK STREET,O3,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1012255,1006620016,111B 11 AVENUE,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012261,1006650010,MARGINAL STREET,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1013615,1007610007,349 WEST 37 STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1013686,1007630034,601 8 AVENUE,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1014396,1007840012,255 WEST 34 STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1015227,1008110047,124 WEST 36 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1015939,1008380054,4 WEST 37 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1017176,1008660003,391 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1018489,1008880051,148 EAST 33 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1024873,1010270007,245 WEST 55 STREET,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1027084,1010870005,860 11 AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1027135,1010980036,711 11 AVENUE,G8,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1035077,1012730071,1412 AVENUE OF THE AMERICAS,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1035349,1012770014,330 MADISON AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1035352,1012770027,51 EAST 42 STREET,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1035354,1012777501,509 5 AVENUE,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1047124,1015050033,1190 PARK AVENUE,M1,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+1050351,1015590031,430 EAST 80 STREET,I7,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+1051738,1016250033,1768 3 AVENUE,H8,"",1,0,0,2,single_bldg_0_res_units_nonres_H
+1054488,1017740056,132 EAST 126 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1066526,1002820044,88 EAST BROADWAY,K2,C,1,0,0,4,single_bldg_0_res_units_nonres_K
+1071443,1012920008,9 EAST 56 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1081364,1016827501,302 EAST 111TH STREET,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1000869,1000360012,PIER 9,Y7,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+1001061,1000550016,80 WEST STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1001233,1000880002,14 VESEY STREET,O7,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1008983,1005560068,119 EAST 11 STREET,P1,"",1,0,0,0,single_bldg_0_res_units_nonres_P
+1012254,1006620010,163 12 AVENUE,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1015114,1008040032,105 WEST 28 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1015115,1008040032,105 WEST 28 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1016148,1008470029,37 EAST 18 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1017032,1008620067,10 EAST 33 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1035791,1012920066,4 EAST 57 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1040070,1013530012,1 AVENUE,T9,X,1,0,0,0,single_bldg_0_res_units_other
+1042478,1014020049,921 LEXINGTON AVENUE,W5,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+1059934,1019990001,2321 JOE DIMAGGIO HIGHWAY,T9,C,1,0,0,0,single_bldg_0_res_units_other
+1077349,1007260001,314 10 AVENUE,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1080924,1010500001,460 W. 41ST STREET,I7,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1081420,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1081911,1022260041,186 SHERMAN AVENUE,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+1085768,1020019005,,,,,,9,4,no_pluto_match
+1086037,1016270001,1301 PARK AVENUE,T9,C,1,0,0,0,single_bldg_0_res_units_other
+1090747,1008300073,44 WEST 29 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1091805,1009230035,,,,,,0,0,no_pluto_match
+1086586,1001810016,181 FRANKLIN STREET,O5,"",1,1,0,0,single_bldg_1_or_2_units
+1086679,1006460030,420 WEST 14 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1087763,1001600001,464 PEARL STREET,Z1,X,1,0,0,0,single_bldg_0_res_units_other
+1090459,1007840012,255 WEST 34 STREET,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1091663,1011090020,WEST 57 STREET,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1091834,1010340056,,,,,,0,0,no_pluto_match
+1795015,1001670001,145-125 WHITE STREET,Z1,C,1,0,0,4,single_bldg_0_res_units_other
+1001158,1000730010,95 SOUTH STREET,K6,C,1,0,0,0,single_bldg_0_res_units_nonres_K
+1001678,1001590040,128 PARK ROW,Y3,X,1,0,0,0,single_bldg_0_res_units_nonres_Y
+1001971,1001770002,59 LEONARD STREET,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1002721,1002110003,350 CANAL STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1006643,1004620004,3 TARAS SHEVCHENKO PL,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1010377,1005980042,561 GREENWICH STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1012256,1006620011,111A 11 AVENUE,T2,X,1,0,0,0,single_bldg_0_res_units_other
+1012527,1007100029,501 10 AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1013820,1007660061,230 WEST 17 STREET,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1014478,1007880026,223 WEST 38 STREET,Z3,"",1,0,0,0,single_bldg_0_res_units_other
+1015786,1008320041,286 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1024764,1010190055,234 WEST 48 STREET,H2,"",1,0,2,0,single_bldg_0_res_units_nonres_H
+1026317,1010487502,353 WEST 57 STREET,RC,"",1,0,48,1,single_bldg_0_res_units_condo_comm_R
+1028826,1011310001,1 AMSTERDAM AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1034483,1012630024,15 WEST 47 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1034824,1012710023,23 WEST 55 STREET,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+1035066,1012730012,37 WEST 57 STREET,V1,"",1,0,0,0,single_bldg_0_res_units_other
+1042470,1014020024,149 EAST 67 STREET,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1044694,1014397503,337 EAST 64TH STREET,RA,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1046821,1014960026,51 EAST 84 STREET,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1050319,1015570008,309 EAST 94TH STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1057391,1018970100,501 RIVERSIDE DRIVE,Q9,X,1,0,0,0,single_bldg_0_res_units_other
+1060196,1020150006,721 ESPLANADE GDNS PLAZA,O9,C,1,0,0,0,single_bldg_0_res_units_nonres_O
+1076221,1011090020,WEST 57 STREET,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1076275,1013370001,828 2 AVENUE,Z4,X,1,2,0,0,single_bldg_1_or_2_units
+1076766,1022130006,4069 10 AVENUE,T9,C,1,0,0,0,single_bldg_0_res_units_other
+1080351,1007080065,450 11 AVENUE,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1080352,1007080065,450 11 AVENUE,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1086711,1008020056,122 WEST 27 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1086744,1008310002,838 AVENUE OF THE AMERICAS,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1088134,1020660061,474 WEST 152 STREET,J1,C,1,0,0,,single_bldg_0_res_units_other
+1089434,1014850115,524 EAST 74 STREET,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1089786,1007350035,,,,,,0,0,no_pluto_match
+1090274,1007050039,427 10 AVENUE,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1091776,1014320021,,,,,,0,0,no_pluto_match
+1082841,1001610003,PARK ROW,Z1,X,1,0,0,0,single_bldg_0_res_units_other
+1085495,1021400050,1051 RIVERSIDE DRIVE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1086727,1008260065,40 WEST 25 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1087430,1001060017,320 PEARL STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1088138,1019450051,441 MANHATTAN AVENUE,P5,C,1,0,0,4,single_bldg_0_res_units_nonres_P
+1088913,1000170045,25 WEST STREET,G1,C,1,0,0,0,single_bldg_0_res_units_nonres_G
+1091659,1022330010,,,,,,0,3,no_pluto_match
+1091777,1010170001,740 8 AVENUE,H1,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1087854,1003220008,321 DELANCEY STREET,T9,C,1,0,0,,single_bldg_0_res_units_other
+1090189,1019950031,3207 BROADWAY,W6,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1091877,1018080008,413 EAST 120 STREET,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+1044092,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1053941,1017390033,2340 5 AVENUE,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1084820,1007557501,441 8TH AVENUE,RC,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1085096,1010140055,250 WEST 43 STREET,H3,"",1,0,2,0,single_bldg_0_res_units_nonres_H
+1085672,1012809090,100 EAST 45 STREET,O4,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1085735,1012809010,,,,,,0,0,no_pluto_match
+1085767,1020019005,,,,,,13,2,no_pluto_match
+1086647,1005770071,55 WEST 13 STREET,O3,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+1086718,1008060009,145 WEST 30 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1086739,1008300042,258 5 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1087900,1019630060,1255 AMSTERDAM AVENUE,W6,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1088426,1006650019,451 12 AVENUE,T2,C,1,0,0,4,single_bldg_0_res_units_other
+1089691,1007060001,400 11 AVENUE,O3,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1089941,1019310006,261 WEST 125 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1000854,1000300005,46 WATER STREET,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1006953,1004700064,124 BOWERY,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1013879,1007680020,217 WEST 18 STREET,Z3,X,1,0,0,0,single_bldg_0_res_units_other
+1015995,1008400019,39 WEST 38 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1016224,1008490063,912 BROADWAY,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1017839,1008720078,44 UNION SQUARE,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1026801,1010640048,430 WEST 55 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+1027087,1010900001,520 WEST STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1032084,1012130054,150 WEST 83 STREET,M1,X,1,0,0,3,single_bldg_0_res_units_nonres_M
+1035364,1012780065,6 EAST 44 STREET,H5,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1035369,1012790009,7 EAST 44 STREET,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1038563,1013270029,240 EAST 54 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+1038912,1013400039,326 EAST 48 STREET,Z4,X,1,0,0,0,single_bldg_0_res_units_other
+1039827,1013460005,307 EAST 53 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1053963,1017450055,1826 MADISON AVENUE,W4,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+1078007,1005560016,112 EAST 11 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1078008,1005560016,112 EAST 11 STREET,H2,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+1080270,1006460001,40 10 AVENUE,O6,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+1080576,1007920070,113 7 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1081164,1013110001,445 PARK AVENUE,O4,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+1081424,1014310046,1345 THIRD AVENUE,I1,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+1082136,1009040001,,,,,,0,0,no_pluto_match
+1083584,1007350025,,,,,,0,0,no_pluto_match
+1091713,1014367506,323 EAST 61ST STREET,RB,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+1091722,1017700036,2226 3 AVENUE,O6,"",1,0,0,0,single_bldg_0_res_units_nonres_O

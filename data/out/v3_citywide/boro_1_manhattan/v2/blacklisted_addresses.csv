@@ -1,0 +1,558 @@
+norm_addr,reg_degree,entity_degree,reasons
+909 THIRD AVE 10022,301,573,high_degree_ge_15_entities
+770 LEXINGTON AVE 10065,444,548,high_degree_ge_15_entities
+271 MADISON AVE 10016,154,346,high_degree_ge_15_entities
+9 EAST 38 ST 10016,151,286,high_degree_ge_15_entities
+1995 BROADWAY 10023,119,276,high_degree_ge_15_entities
+99 PARK AVE 10016,345,272,high_degree_ge_15_entities
+575 FIFTH AVE 10017,371,258,high_degree_ge_15_entities
+1430 BROADWAY 10018,154,240,high_degree_ge_15_entities
+20 TUCKAHOE RD 10710,86,213,high_degree_ge_15_entities
+156 WEST 56 ST 10019,114,190,high_degree_ge_15_entities
+ONE UNION SQUARE WEST 10003,123,184,high_degree_ge_15_entities
+210 EAST 23 ST 10010,67,170,high_degree_ge_15_entities
+161 BOWERY 10002,214,167,high_degree_ge_15_entities
+250 WEST 57TH ST 10107,177,157,high_degree_ge_15_entities
+254 WEST 31ST ST 10001,111,155,high_degree_ge_15_entities
+225 WEST 35TH ST 10001,130,151,high_degree_ge_15_entities
+50 WEST 17TH ST 10011,75,142,high_degree_ge_15_entities
+6 EAST 39TH ST 10016,93,134,high_degree_ge_15_entities
+80 FIFTH AVE 10011,246,130,high_degree_ge_15_entities
+5804A TYNDALL AVE 10471,128,128,high_degree_ge_15_entities
+45 WEST 21ST ST 10010,84,127,high_degree_ge_15_entities
+872 MADISON AVE 10021,80,126,high_degree_ge_15_entities
+156 WEST 56TH ST 10019,75,126,high_degree_ge_15_entities
+385 5TH AVE 10016,130,122,high_degree_ge_15_entities
+156 W 56TH ST 10019,68,118,high_degree_ge_15_entities
+424 WEST 51 ST 10019,116,118,high_degree_ge_15_entities
+120 BROADWAY 10271,81,117,high_degree_ge_15_entities
+136 EAST 57TH ST 10022,129,117,high_degree_ge_15_entities
+101 AVE OF THE AMERICAS 10013,43,109,high_degree_ge_15_entities
+1185 SIXTH AVE 10036,135,106,high_degree_ge_15_entities
+1261 BROADWAY 10001,100,106,high_degree_ge_15_entities
+777 THIRD AVE 10017,165,103,high_degree_ge_15_entities
+270 MALCOLM X BLVD 10027,54,102,high_degree_ge_15_entities
+152 WEST 57TH ST 10019,85,102,high_degree_ge_15_entities
+22 WEST 21ST ST 10010,97,102,high_degree_ge_15_entities
+9 PARK PL 11021,106,102,high_degree_ge_15_entities
+641 LEXINGTON AVE 10022,52,100,high_degree_ge_15_entities
+579 5TH AVE 10017,114,97,high_degree_ge_15_entities
+375 PEARL ST 10038,59,96,high_degree_ge_15_entities
+3 WEST MAIN ST 10523,76,94,high_degree_ge_15_entities
+8 WEST 36TH ST 10018,65,94,high_degree_ge_15_entities
+7 PENN PLAZA 10001,112,93,high_degree_ge_15_entities
+7 PENNSYLVANIA PLAZA 10001,66,92,high_degree_ge_15_entities
+111 N CENTRAL PARK AVE 10530,122,90,high_degree_ge_15_entities
+1499 CONEY ISLAND AVE 11230,113,89,high_degree_ge_15_entities
+441 LEXINGTON AVE 10017,68,86,high_degree_ge_15_entities
+9 EAST 38TH ST 10016,67,85,high_degree_ge_15_entities
+210 EAST 23RD ST 10010,40,84,high_degree_ge_15_entities
+8 WEST 36 ST 10018,82,84,high_degree_ge_15_entities
+20 WEST 20TH ST 10011,81,83,high_degree_ge_15_entities
+740 ST NICHOLAS AVE 10031,57,80,high_degree_ge_15_entities
+11 GRACE AVE 11021,77,79,high_degree_ge_15_entities
+1501 BROADWAY 10036,65,78,high_degree_ge_15_entities
+435 WEST 43 ST 10036,121,76,high_degree_ge_15_entities
+88 RIVINGTON ST 10002,44,75,high_degree_ge_15_entities
+2061 BROADWAY 10023,42,70,high_degree_ge_15_entities
+44 WEST 28TH ST 10001,68,70,high_degree_ge_15_entities
+419 LAFAYETTE ST 10003,68,67,high_degree_ge_15_entities
+417 FIFTH AVE 10016,74,65,high_degree_ge_15_entities
+260 MADISON AVE 10016,54,64,high_degree_ge_15_entities
+316 EAST 89TH ST 10128,82,63,high_degree_ge_15_entities
+14 PENN PLAZA 10122,57,62,high_degree_ge_15_entities
+20 WEST 20 ST 10011,54,62,high_degree_ge_15_entities
+1601 BRONXDALE AVE 10462,51,61,high_degree_ge_15_entities
+511 EAST 78TH ST 10075,70,60,high_degree_ge_15_entities
+250 PARK AVE 10177,47,60,high_degree_ge_15_entities
+38 W 31ST ST 10001,64,59,high_degree_ge_15_entities
+450 SEVENTH AVE 10123,33,59,high_degree_ge_15_entities
+1776 BROADWAY 10019,38,58,high_degree_ge_15_entities
+353 WEST 12TH ST 10014,56,58,high_degree_ge_15_entities
+231 WEST 29TH ST 10001,52,56,high_degree_ge_15_entities
+10818 QUEENS BLVD 11375,60,56,high_degree_ge_15_entities
+3110 37TH AVE 11101,82,56,high_degree_ge_15_entities
+183 MADISON AVE 10016,46,56,high_degree_ge_15_entities
+501 SURF AVE 11224,46,56,high_degree_ge_15_entities
+244 WEST 54TH ST 10019,33,55,high_degree_ge_15_entities
+300 WEST 55TH ST 10019,55,52,high_degree_ge_15_entities
+501 MADISON AVE 10022,47,52,high_degree_ge_15_entities
+157 E 25 ST 10010,36,52,high_degree_ge_15_entities
+30 EAST 33RD ST 10016,19,52,high_degree_ge_15_entities
+261 LENOX RD OFFICE 11226,61,50,high_degree_ge_15_entities
+125 PARK AVE 10017,50,50,high_degree_ge_15_entities
+1 PENN PLAZA 10119,46,50,high_degree_ge_15_entities
+369 EAST 62ND ST 10065,25,49,high_degree_ge_15_entities
+14150 85TH RD 11435,34,49,high_degree_ge_15_entities
+347 FIFTH AVE 10016,40,48,high_degree_ge_15_entities
+150 BROADWAY 10038,60,48,high_degree_ge_15_entities
+161 BOWERY 10012,50,48,high_degree_ge_15_entities
+165 WEST 73RD ST 10023,42,48,high_degree_ge_15_entities
+50 BANK ST 10014,45,47,high_degree_ge_15_entities
+4310 11TH ST 11101,23,47,high_degree_ge_15_entities
+766 AMSTERDAM AVE 10025,43,46,high_degree_ge_15_entities
+230 EAST 85TH ST 10028,43,46,high_degree_ge_15_entities
+514 WEST 184TH ST 10033,40,45,high_degree_ge_15_entities
+515 MADISON AVE 10022,47,45,high_degree_ge_15_entities
+25311 80TH AVE 11004,64,44,high_degree_ge_15_entities
+1735 PARK AVE 10035,83,43,high_degree_ge_15_entities
+1328 NEW YORK AVE 11746,79,43,high_degree_ge_15_entities
+1114 6TH AVE 10036,44,43,high_degree_ge_15_entities
+163 WEST 74 ST 10023,55,43,high_degree_ge_15_entities
+200 WEST 15TH ST 10011,60,43,high_degree_ge_15_entities
+122 EAST 55TH ST 10022,30,42,high_degree_ge_15_entities
+24 CHURCH ST 07042,45,42,high_degree_ge_15_entities
+3030 NORTHERN BLVD 11101,45,42,high_degree_ge_15_entities
+5925 BROADWAY 10463,64,41,high_degree_ge_15_entities
+6 EAST 45TH ST 10017,52,40,high_degree_ge_15_entities
+250 WEST 57 ST 10107,70,40,high_degree_ge_15_entities
+131 CHARLES ST 10014,28,39,high_degree_ge_15_entities
+347 5TH AVE 10016,35,39,high_degree_ge_15_entities
+700 COLUMBUS AVE 10025,20,39,high_degree_ge_15_entities
+950 THIRD AVE 10022,34,39,high_degree_ge_15_entities
+215 LEXINGTON AVE 10016,39,39,high_degree_ge_15_entities
+40 WEST 57TH ST 10019,52,38,high_degree_ge_15_entities
+718 COURT ST 11231,37,38,high_degree_ge_15_entities
+231 WEST 29 ST 10001,30,37,high_degree_ge_15_entities
+341 ST NICHOLAS AVE 10027,20,37,high_degree_ge_15_entities
+8714 116TH ST 11418,60,37,high_degree_ge_15_entities
+185 MADISON AVE 10016,34,37,high_degree_ge_15_entities
+29 WEST 36TH ST 10018,31,36,high_degree_ge_15_entities
+489 FIFTH AVE 10017,19,36,high_degree_ge_15_entities
+805 THIRD AVE 10022,18,36,high_degree_ge_15_entities
+157 EAST 25 ST 10010,31,36,high_degree_ge_15_entities
+303 EAST 6TH ST 10003,33,35,high_degree_ge_15_entities
+6 GRACE AVE 11021,29,35,high_degree_ge_15_entities
+159 WEST 75TH ST 10023,37,35,high_degree_ge_15_entities
+133 WEST 72 ST 10023,26,35,high_degree_ge_15_entities
+270 LENOX AVE 10027,21,35,high_degree_ge_15_entities
+440 PARK AVE SOUTH 10016,39,34,high_degree_ge_15_entities
+307 EAST 89TH ST 10128,25,34,high_degree_ge_15_entities
+1652 AMSTERDAM AVE 10031,83,34,high_degree_ge_15_entities
+263 WEST 38 ST 10018,19,34,high_degree_ge_15_entities
+1675 BROADWAY 10019,56,34,high_degree_ge_15_entities
+585 WEST END AVE 10024,44,34,high_degree_ge_15_entities
+224 WEST 35TH ST 10001,32,33,high_degree_ge_15_entities
+9 EAST BROADWAY 10038,30,33,high_degree_ge_15_entities
+78 MANHATTAN AVE 10025,33,33,high_degree_ge_15_entities
+745 FIFTH AVE 10151,114,33,high_degree_ge_15_entities
+2207 CONEY ISLAND AVE 11223,25,33,high_degree_ge_15_entities
+939 EIGHTH AVE 10019,21,32,high_degree_ge_15_entities
+36 MAPLE PL 11030,34,32,high_degree_ge_15_entities
+246 WEST 38TH ST 10018,24,32,high_degree_ge_15_entities
+49 WEST 38TH ST 10018,22,32,high_degree_ge_15_entities
+150 EAST 58TH ST 10155,49,32,high_degree_ge_15_entities
+55 FIFTH AVE 10003,30,32,high_degree_ge_15_entities
+144 EAST 44TH ST 10017,29,32,high_degree_ge_15_entities
+257 PARK AVE SOUTH 10010,27,32,high_degree_ge_15_entities
+241 LEXINGTON AVE 10549,28,32,high_degree_ge_15_entities
+155 RIVERSIDE DRIVE 10024,29,31,high_degree_ge_15_entities
+200 PARK AVE SOUTH 10003,21,31,high_degree_ge_15_entities
+30 HUDSON YARDS 10001,32,31,high_degree_ge_15_entities
+345 PARK AVE 10154,83,31,high_degree_ge_15_entities
+10850 71 AVE 11375,27,31,high_degree_ge_15_entities
+17 EAST 48TH ST 10017,26,31,high_degree_ge_15_entities
+4080 BROADWAY 10032,30,30,high_degree_ge_15_entities
+57 WEST 57TH ST 10019,17,30,high_degree_ge_15_entities
+336 LEXINGTON AVE 10016,23,29,high_degree_ge_15_entities
+3605 SEDGWICK AVE 10463,37,29,high_degree_ge_15_entities
+500 EAST 77TH ST 10162,27,29,high_degree_ge_15_entities
+265 PLEASANT AVE 10029,23,28,high_degree_ge_15_entities
+11835 QUEENS BLVD 11375,16,28,high_degree_ge_15_entities
+485 WEST 187TH ST 10033,26,28,high_degree_ge_15_entities
+95 DELANCEY ST 10002,19,28,high_degree_ge_15_entities
+99 TULIP AVE 11001,21,28,high_degree_ge_15_entities
+82 NASSAU ST 10038,26,27,high_degree_ge_15_entities
+342 WEST 71 ST 10023,41,27,high_degree_ge_15_entities
+122 EAST 42ND ST 10168,15,27,high_degree_ge_15_entities
+45 CUTTERMILL RD 11021,24,27,high_degree_ge_15_entities
+9 E 38TH ST 10016,27,27,high_degree_ge_15_entities
+8 HAVEN AVE 11050,23,27,high_degree_ge_15_entities
+52A WEST 8TH ST 10011,36,27,high_degree_ge_15_entities
+41 MADISON AVE 10010,30,27,high_degree_ge_15_entities
+263 WEST 38TH ST 10018,15,26,high_degree_ge_15_entities
+224 WEST 4TH ST 10014,19,26,high_degree_ge_15_entities
+3810 14TH AVE 11218,28,26,high_degree_ge_15_entities
+445 CENTRAL AVE 11516,42,26,high_degree_ge_15_entities
+1650 BROADWAY 10019,23,26,high_degree_ge_15_entities
+176 WEST HOUSTON ST 10014,24,26,high_degree_ge_15_entities
+8 W 36TH ST 10018,24,26,high_degree_ge_15_entities
+1636 RT 46 E 07024,28,26,high_degree_ge_15_entities
+111 GREAT NECK RD 11021,21,25,high_degree_ge_15_entities
+6 E 39TH ST 10016,26,25,high_degree_ge_15_entities
+555 MADISON AVE 10022,22,25,high_degree_ge_15_entities
+31 EAST 32ND ST 10016,17,25,high_degree_ge_15_entities
+276 RIVERSIDE DR 10025,11,25,high_degree_ge_15_entities
+143 WEST 72ND ST 10023,20,25,high_degree_ge_15_entities
+3636 33RD ST 11106,14,25,high_degree_ge_15_entities
+2345 BROADWAY 10024,22,25,high_degree_ge_15_entities
+200 MADISON AVE 10016,14,25,high_degree_ge_15_entities
+13 WEST 38TH ST 10018,17,25,high_degree_ge_15_entities
+226 EAST 54TH ST 10022,19,24,high_degree_ge_15_entities
+1360 EAST 14TH ST 11230,22,24,high_degree_ge_15_entities
+400 WEST 59TH ST 10019,27,24,high_degree_ge_15_entities
+10915 14TH AVE 11356,14,24,high_degree_ge_15_entities
+1057 FIRST AVE 10022,22,24,high_degree_ge_15_entities
+20 CLINTON ST 10002,10,24,high_degree_ge_15_entities
+236 WEST 26TH ST 10001,26,24,high_degree_ge_15_entities
+73 WEST 108TH ST 10025,44,24,high_degree_ge_15_entities
+110 YORK ST 11201,21,24,high_degree_ge_15_entities
+100 PARK AVE 10017,10,24,high_degree_ge_15_entities
+421 SEVENTH AVE 10001,16,24,high_degree_ge_15_entities
+1460 BROADWAY 10036,21,23,high_degree_ge_15_entities
+542 MAIN ST 10801,41,23,high_degree_ge_15_entities
+1221 FAIRFAX AVE 10465,25,23,high_degree_ge_15_entities
+1387 ST NICHOLAS AVE 10033,37,23,high_degree_ge_15_entities
+22 WEST 21 ST 10010,14,23,high_degree_ge_15_entities
+221 WEST 38 ST 10018,18,23,high_degree_ge_15_entities
+73 MARKET ST 10710,29,23,high_degree_ge_15_entities
+233 BROADWAY 10279,21,23,high_degree_ge_15_entities
+3333 NEW HYDE PARK RD 11042,17,23,high_degree_ge_15_entities
+381 PARK AVE SOUTH 10016,21,23,high_degree_ge_15_entities
+276 5TH AVE 10001,25,23,high_degree_ge_15_entities
+11 HANOVER SQUARE 10005,23,23,high_degree_ge_15_entities
+105 CLAY ST 11222,22,23,high_degree_ge_15_entities
+177 E MAIN ST 10801,10,22,high_degree_ge_15_entities
+1140 BRONX RIVER AVE 10472,23,22,high_degree_ge_15_entities
+312 EAST 82 ST 10028,49,22,high_degree_ge_15_entities
+266 BROADWAY 11211,20,22,high_degree_ge_15_entities
+513 EAST 13TH ST 10009,16,22,high_degree_ge_15_entities
+4502 DITMARS BLVD 11105,13,22,high_degree_ge_15_entities
+575 RIVERSIDE DRIVE 10031,15,22,high_degree_ge_15_entities
+2001 MARKET ST 19103,12,22,high_degree_ge_15_entities
+44 WEST 69TH ST 10023,19,22,high_degree_ge_15_entities
+146 WEST 29 ST 10001,17,22,high_degree_ge_15_entities
+6 MARGARET LANE 12561,16,22,high_degree_ge_15_entities
+1536 THIRD AVE 10028,11,22,high_degree_ge_15_entities
+143 W 72ND 10023,20,22,high_degree_ge_15_entities
+18 EAST 50TH ST 10022,21,22,high_degree_ge_15_entities
+84 E 2ND ST 10003,14,21,high_degree_ge_15_entities
+134 WEST 25TH ST 10001,32,21,high_degree_ge_15_entities
+11 WAVERLY PL 10003,23,21,high_degree_ge_15_entities
+223 EAST 50 10022,11,21,high_degree_ge_15_entities
+138 EAST 31 ST 10016,23,21,high_degree_ge_15_entities
+201 CLINTON ST 11201,22,21,high_degree_ge_15_entities
+928 BROADWAY 10010,20,21,high_degree_ge_15_entities
+420 LEXINGTON AVE 10170,14,21,high_degree_ge_15_entities
+477 MADISON AVE 10022,10,21,high_degree_ge_15_entities
+866 LEXINGTON AVE 10065,19,21,high_degree_ge_15_entities
+600 SYLVAN AVE 07632,19,21,high_degree_ge_15_entities
+3154 ALBANY CRESCENT 10463,16,21,high_degree_ge_15_entities
+500 5TH AVE 10110,10,20,high_degree_ge_15_entities
+33 EAST 33 ST 10016,29,20,high_degree_ge_15_entities
+30 ROCKEFELLER PLAZA 10112,19,20,high_degree_ge_15_entities
+270 WEST 123RD ST 10027,26,20,high_degree_ge_15_entities
+1080 MADISON AVE 10028,19,20,high_degree_ge_15_entities
+225 WEST 35 10001,22,20,high_degree_ge_15_entities
+591 THIRD AVE 10016,12,20,high_degree_ge_15_entities
+452 EAST 149TH ST 10455,20,20,high_degree_ge_15_entities
+1 STATE ST 10004,19,20,high_degree_ge_15_entities
+1950 THIRD AVE 10029,24,20,high_degree_ge_15_entities
+146 WEST 29TH ST 10001,17,20,high_degree_ge_15_entities
+500 PARK AVE 10022,20,20,high_degree_ge_15_entities
+328 WEST 76TH ST 10023,16,20,high_degree_ge_15_entities
+136 EAST 57 ST 10022,18,20,high_degree_ge_15_entities
+13 WEST 38 ST 10018,13,20,high_degree_ge_15_entities
+1350 6 AVE 10019,22,20,high_degree_ge_15_entities
+20 SOUTH BROADWAY 10701,14,19,high_degree_ge_15_entities
+401 PARK AVE S 10016,19,19,high_degree_ge_15_entities
+711 STEWART AVE 11530,14,19,high_degree_ge_15_entities
+666 BROADWAY 10012,16,19,high_degree_ge_15_entities
+316 W 118 ST 10026,28,19,high_degree_ge_15_entities
+303 E 6TH ST 10003,12,19,high_degree_ge_15_entities
+254 WEST 31 ST 10001,22,19,high_degree_ge_15_entities
+60 CUTTER MILL RD 11021,9,19,high_degree_ge_15_entities
+55 WATER MILL LANE 11021,21,19,high_degree_ge_15_entities
+20 CONFUCIUS PLAZA 10002,10,19,high_degree_ge_15_entities
+100 GOLD ST 10038,56,19,high_degree_ge_15_entities
+3000 MARCUS AVE 11042,10,19,high_degree_ge_15_entities
+900 THIRD AVE 10022,14,19,high_degree_ge_15_entities
+249 EAST 48 ST 10017,8,19,high_degree_ge_15_entities
+175 CANAL ST 10013,15,19,high_degree_ge_15_entities
+13 EAST 17TH ST 10003,17,19,high_degree_ge_15_entities
+59 EAST 54TH ST 10022,10,19,high_degree_ge_15_entities
+1387 SAINT NICHOLAS AVE 10033,18,19,high_degree_ge_15_entities
+323 WEST 14 ST 10014,16,19,high_degree_ge_15_entities
+101 WEST 55TH ST 10019,35,18,high_degree_ge_15_entities
+60 CUTTERMILL RD 11021,34,18,high_degree_ge_15_entities
+148 MADISON AVE 10016,29,18,high_degree_ge_15_entities
+279 WEST 231ST ST 10463,87,18,high_degree_ge_15_entities
+66 MINEOLA AVE 11577,17,18,high_degree_ge_15_entities
+1155 AVE OF THE AMERICAS 10036,23,18,high_degree_ge_15_entities
+221 WEST 38TH ST 10018,16,18,high_degree_ge_15_entities
+770 LEXINGTON AVE 10021,21,18,high_degree_ge_15_entities
+1624 WEBSTER AVE 10457,14,18,high_degree_ge_15_entities
+2 ALLEN ST 10002,16,18,high_degree_ge_15_entities
+307 7TH AVE 10001,20,18,high_degree_ge_15_entities
+66 MARBLEDALE RD 10707,20,18,high_degree_ge_15_entities
+18 E 50TH ST 10022,12,18,high_degree_ge_15_entities
+747 THIRD AVE 10017,17,18,high_degree_ge_15_entities
+24825 NORTHERN BLVD 11362,14,18,high_degree_ge_15_entities
+156A EAST 83RD ST 10028,16,18,high_degree_ge_15_entities
+157 EAST 25TH ST 10010,12,18,high_degree_ge_15_entities
+14945 NORTHERN BLVD 11354,19,18,high_degree_ge_15_entities
+25311 80 AVE 11004,19,18,high_degree_ge_15_entities
+5047 BROADWAY 10034,16,18,high_degree_ge_15_entities
+205 WEST 15 ST 10011,28,18,high_degree_ge_15_entities
+4502 13TH AVE 11219,22,18,high_degree_ge_15_entities
+307 EAST 18TH ST 10003,13,18,high_degree_ge_15_entities
+377 PARK AVE SOUTH 10016,20,18,high_degree_ge_15_entities
+15 PARKVILLE AVE 11230,15,18,high_degree_ge_15_entities
+44 WEST 85TH ST 10024,21,17,high_degree_ge_15_entities
+56 2ND AVE 11215,15,17,high_degree_ge_15_entities
+27 AUDUBON AVE 10032,18,17,high_degree_ge_15_entities
+99 TULIP AVE 302 11001,14,17,high_degree_ge_15_entities
+400 W 59TH ST 10019,16,17,high_degree_ge_15_entities
+1586 FIRST AVE 10028,17,17,high_degree_ge_15_entities
+579 FIFTH AVE 10017,52,17,high_degree_ge_15_entities
+1140 BROADWAY 10001,34,17,high_degree_ge_15_entities
+98 CUTTER MILL RD 11021,13,17,high_degree_ge_15_entities
+ONE STATION PLAZA 10543,19,17,high_degree_ge_15_entities
+403 WEST 40TH ST 10018,14,17,high_degree_ge_15_entities
+3 COLUMBUS CIRCLE 10019,12,17,high_degree_ge_15_entities
+67A CUTTERMILL RD 11021,17,17,high_degree_ge_15_entities
+770 LEXINGTON AVNEUE 10065,7,17,high_degree_ge_15_entities
+81 SULLIVAN ST 10012,17,17,high_degree_ge_15_entities
+146 WEST 75TH ST 10023,8,17,high_degree_ge_15_entities
+277 PARK AVE 10172,32,17,high_degree_ge_15_entities
+174 EAST 104 ST 10029,66,17,high_degree_ge_15_entities
+161 SUFFOLK ST 10002,18,17,high_degree_ge_15_entities
+1695 LEXINGTON AVE 10029,7,17,high_degree_ge_15_entities
+1019 AVE P 11223,9,17,high_degree_ge_15_entities
+8714 116 ST 11418,68,17,high_degree_ge_15_entities
+177 EAST 87TH ST 10128,15,17,high_degree_ge_15_entities
+42 BAYVIEW AVE 11030,17,17,high_degree_ge_15_entities
+1111 44TH DRIVE 11101,17,17,high_degree_ge_15_entities
+244 W 54 ST 10019,8,17,high_degree_ge_15_entities
+331 EDGECOMBE AVE 10031,18,16,high_degree_ge_15_entities
+142 WEST 92ND ST 10025,19,16,high_degree_ge_15_entities
+2325 31ST ST 11105,12,16,high_degree_ge_15_entities
+1407 BROADWAY 10018,12,16,high_degree_ge_15_entities
+1702 EAST 5TH ST 11223,7,16,high_degree_ge_15_entities
+85 DELANCEY ST 10002,11,16,high_degree_ge_15_entities
+444 MADISON AVE 10022,8,16,high_degree_ge_15_entities
+1850 AMSTERDAM AVE 10031,16,16,high_degree_ge_15_entities
+228 E 3RD ST 10009,19,16,high_degree_ge_15_entities
+152 W 57TH ST 10019,17,16,high_degree_ge_15_entities
+109 SPENCER PL 10543,17,16,high_degree_ge_15_entities
+228 PARK AVE SOUTH 10003,18,16,high_degree_ge_15_entities
+17 BARSTOW RD 11021,11,16,high_degree_ge_15_entities
+44 EAST 32ND ST 10016,21,16,high_degree_ge_15_entities
+31 E 32ND ST 10016,10,16,high_degree_ge_15_entities
+110 EAST 55TH ST 10022,12,16,high_degree_ge_15_entities
+22110 JAMAICA AVE 11428,15,16,high_degree_ge_15_entities
+106 WASHINGTON AVE 10570,15,16,high_degree_ge_15_entities
+226 EAST 54 ST 10022,17,16,high_degree_ge_15_entities
+556 THIRD AVE 10016,8,16,high_degree_ge_15_entities
+290 LENOX AVE 10027,16,16,high_degree_ge_15_entities
+14958 CROSS ISLAND PKWY 11357,7,16,high_degree_ge_15_entities
+14445 76 AVE 11367,14,16,high_degree_ge_15_entities
+152 WEST 57 ST 10019,8,16,high_degree_ge_15_entities
+226 E 54TH ST 10022,11,16,high_degree_ge_15_entities
+600 MADISON AVE 10022,11,16,high_degree_ge_15_entities
+335 EAST 10TH ST 10009,15,16,high_degree_ge_15_entities
+163 W 74TH ST 10023,18,15,high_degree_ge_15_entities
+211 EAST 31ST ST 10016,13,15,high_degree_ge_15_entities
+10850 71ST AVE 11375,14,15,high_degree_ge_15_entities
+217 WEST 115TH 10026,13,15,high_degree_ge_15_entities
+157 COLUMBUS AVE 10023,13,15,high_degree_ge_15_entities
+114 FIRST AVE 10009,6,15,high_degree_ge_15_entities
+226 E 54 ST 10022,17,15,high_degree_ge_15_entities
+1633 BROADWAY 10019,12,15,high_degree_ge_15_entities
+3397 EAST TREMONT AVE 10461,9,15,high_degree_ge_15_entities
+23 BARROW ST 10014,14,15,high_degree_ge_15_entities
+377 FIFTH AVE 10016,9,15,high_degree_ge_15_entities
+372 WEST 46TH ST 10036,14,15,high_degree_ge_15_entities
+717 EAST 9TH ST NY NY 10009 10009,19,15,high_degree_ge_15_entities
+331 WEST 11 ST 10014,11,15,high_degree_ge_15_entities
+553 MANHATTAN AVE 10027,11,15,high_degree_ge_15_entities
+4214 ASTORIA BLVD 11103,8,15,high_degree_ge_15_entities
+109 MONTGOMERY AVE 10583,11,15,high_degree_ge_15_entities
+323 EAST 9TH ST 10003,15,15,high_degree_ge_15_entities
+4 EXECUTIVE BLVD 10901,14,15,high_degree_ge_15_entities
+215 WEST 83 ST 10024,15,15,high_degree_ge_15_entities
+1605 DR MARTIN LUTHER KING JR BLVD 10453,15,15,high_degree_ge_15_entities
+757 THIRD AVE 10017,20,15,high_degree_ge_15_entities
+75 E HOUSTON ST 10012,12,15,high_degree_ge_15_entities
+150 EAST 58 ST 10155,27,15,high_degree_ge_15_entities
+244 WEST 54 ST 10019,10,15,high_degree_ge_15_entities
+38 WEST 31ST ST 10001,18,15,high_degree_ge_15_entities
+202 CENTRE ST 10013,12,15,high_degree_ge_15_entities
+920 PROSPECT AVE 10459,33,15,high_degree_ge_15_entities
+225 WEST 35 ST 10001,11,15,high_degree_ge_15_entities
+1345 AVE OF THE AMERICAS 10105,25,15,high_degree_ge_15_entities
+560 WEST 180TH ST 10033,5,15,high_degree_ge_15_entities
+295 MADISON AVE 10017,7,15,high_degree_ge_15_entities
+141 NORFOLK ST 10002,41,15,high_degree_ge_15_entities
+165 W 73RD ST 10023,11,15,high_degree_ge_15_entities
+5917 JUNCTION BLVD 11373,6,15,high_degree_ge_15_entities
+12419 METROPOLITAN AVE 11415,9,15,high_degree_ge_15_entities
+27 WEST 70TH ST 10023,10,15,high_degree_ge_15_entities
+410 PARK AVE 10022,6,15,high_degree_ge_15_entities
+375 PEARL 10038,10,15,high_degree_ge_15_entities
+PO BOX 121 10013,13,12,po_box
+POBOX 3423 10163,8,8,po_box
+PO BOX 370 10040,7,6,po_box
+147 ATTORNEY ST 10002,4,6,registered_agent_or_law_firm_kw
+PO BOX 8 11803,7,6,po_box
+POBOX 392 11542,4,6,po_box
+222131 PO BOX 222131 11022,3,5,po_box
+3557 P O BOX 3557 11040,5,5,po_box
+PO BOX 640426 11364,4,5,po_box
+PO BOX 645 11560,2,5,po_box
+230413 PO BOX 230413 GREAT NECK 11023,3,5,po_box
+PO BOX S GRACIE STATION 10028,5,5,po_box
+3557 P O BOX 11040,8,5,po_box
+1349 PO BOX 10185,1,5,po_box
+1 P O BOX 1036 11023,3,4,po_box
+2038 HILLSIDE AVE P O BOX 2242 11040,3,4,po_box
+PO BOX 250 11753,4,4,po_box
+964 PO BOX 07902,1,4,po_box
+507 PO BOX VILLAGE STATION 10014,1,4,po_box
+POBOX 222131 11022,3,4,po_box
+PO BOX 1418 CATHEDRAL STATION 10025,2,4,po_box
+PO BOX 222131 11022,7,4,po_box
+PO BOX 193 VILLAGE STATION 10014,1,3,po_box
+7323 PO BOX 85246,4,3,po_box
+751237 P O BOX 11375,2,3,po_box
+PO BOX 632 11598,1,3,po_box
+PO BOX 60698 10306,1,3,po_box
+POBOX1075 PO BOX 1075 10002,1,3,po_box
+PO BOX 455 07626,2,3,po_box
+0 PO BOX 1805 45071,1,3,po_box
+PO BOX 392 11542,3,3,po_box
+PO BOX 30405 10011,1,3,po_box
+PO BOX 468 10031,1,3,po_box
+PO BOX 876 07657,1,3,po_box
+PO BOX 126 10471,2,3,po_box
+PO BOX 401 11568,2,3,po_box
+256 PO BOX 11568,3,3,po_box
+PO BOX 964 11975,1,3,po_box
+PO BOX 130062 10013,2,3,po_box
+PO BOX 1043 KNICKERBOCKER STN 10002,1,3,po_box
+PO BOX 1094 07644,1,3,po_box
+PO BOX 234602 11023,1,3,po_box
+JAF POST OFFICE P O BOX 8486 10016,4,2,po_box
+P O BOX 157 CATHEDRAL STATION 10025,1,2,po_box
+PO BOX 1532 06825,1,2,po_box
+9 PO BOX 9 10509,2,2,po_box
+PO BOX 1186 11747,1,2,po_box
+PO BOX 196 01259,1,2,po_box
+PO BOX 260 INWOOD STATION 10034,1,2,po_box
+POBOX FROST MILL RD 11765,1,2,po_box
+PO BOX 3423 10163,3,2,po_box
+PO BOX 145 10982,1,2,po_box
+POBOX 130139 CHINATOWN STATION 10013,1,2,po_box
+478 PO BOX 478 12442,1,2,po_box
+1 PO BOX 1178 07024,1,2,po_box
+141 ATTORNEY ST 10002,1,2,registered_agent_or_law_firm_kw
+PO BOX 1183 07620,1,2,po_box
+POBOX 31 P O BOX 31 07024,1,2,po_box
+POBOX 231027 11023,3,2,po_box
+237 PO BOX 237 07620,1,2,po_box
+PO BOX 236 08831,1,2,po_box
+PO BOX 507 10014,1,2,po_box
+PO BOX 2185 STUYVESANT STATION 10009,1,2,po_box
+PO BOX 1251 11023,2,2,po_box
+PO BOX 0691 10009,1,2,po_box
+PO BOX 327 11375,1,2,po_box
+PO BOX 8 01245,1,2,po_box
+POBOX 1036 11023,1,2,po_box
+PO BOX 1027 12775,4,2,po_box
+554 P O BOX 11791,1,2,po_box
+PO BOX 610239 11361,2,2,po_box
+PO BOX 1055 11791,1,2,po_box
+10 E MAPLE PO BOX 1828 06840,1,2,po_box
+NA P O BOX 267 07746,1,2,po_box
+908 PO BOX 10952,1,2,po_box
+POBOX 362 11030,1,2,po_box
+PO BOX 290464 11229,1,2,po_box
+PO BOX G 10159,1,2,po_box
+4060 PO BOX 19807,1,2,po_box
+2151 PO BOX 2151 95473,1,2,po_box
+PO BOX 20298 CHEROKEE STATION 10021,2,1,po_box
+476 PO BOX FDR STATION 10022,2,1,po_box
+0 PO BOX 998 GILEAD RD 28070,1,1,po_box
+BOX 72 P O BOX 72 11939,1,1,po_box
+PO BOX 20604 10021,1,1,po_box
+PO BOX S GRACIE STA 10028,1,1,po_box
+PO BOX 340 07620,1,1,po_box
+PO BOX 4876 06831,1,1,po_box
+PO BOX 517 JAF STATION 10116,1,1,po_box
+PO BOX 3197 10027,1,1,po_box
+PO BOX 630256 11102,1,1,po_box
+73 PO BOX 07603,1,1,po_box
+PO BOX 670637 11367,1,1,po_box
+P O BOX 1981 11963,1,1,po_box
+PO BOX 4190 10163,1,1,po_box
+PO BOX 754094 11375,1,1,po_box
+POBOX 912 10150,1,1,po_box
+2038 HILLSIDE AVE PO BOX 2242 11040,1,1,po_box
+PO BOX 121 10011,1,1,po_box
+PO PO BOX 1075 10002,1,1,po_box
+213 MEADOWS WEST PO BOX 1391 11932,1,1,po_box
+0 PO BOX 757 10025,1,1,po_box
+444 P O BOX 08869,1,1,po_box
+478 P O BOX 12442,1,1,po_box
+41214 P O BOX 20835 10009,1,1,po_box
+PO BOX 8 GRACIA STA 10028,1,1,po_box
+PO BOX 26830 19426,3,1,po_box
+POBOX 964 11975,1,1,po_box
+368 PO BOX 368 10272,1,1,po_box
+POBOX 6175 12402,1,1,po_box
+PO BOX 212 10013,1,1,po_box
+PO PO BOX 1027 12775,1,1,po_box
+20410 PO BOX 10001,1,1,po_box
+368 P O BOX 368 10272,2,1,po_box
+PO BOX 1055  11791,1,1,po_box
+PO BOX 9 10509,1,1,po_box
+PO BOX 747 PLANETARIUM STA 11024,1,1,po_box
+PO BOX 247 FDR STATION 10150,1,1,po_box
+PO BOX 10913,1,1,po_box
+PO BOX 20835 10009,1,1,po_box
+8 PO BOX 8 11803,1,1,po_box
+PO BOX 608,1,1,po_box
+PO BOX 222121 11022,1,1,po_box
+1452 PO BOX 1452 10013,1,1,po_box
+136 136 GLENWOOD RD PO BOX 401 11547,1,1,po_box
+PO 620756 P O BOX 620756 11362,1,1,po_box
+PO BOX 297120 11229,1,1,po_box
+PO BOX 390 10029,1,1,po_box
+JAF POST P O BOX 8486 10016,1,1,po_box
+PO BOX 129 11507,1,1,po_box
+PO BOX 5532 11105,1,1,po_box
+PO BOX 1805 45071,1,1,po_box
+POBOX 1676 07024,3,1,po_box
+POBOX 1717 11758,1,1,po_box
+583 PO BOX 583 10031,1,1,po_box
+PO BOX 695 11975,1,1,po_box
+PO BOX 231290 11023,1,1,po_box
+147 ATTORNEY 10002,1,1,registered_agent_or_law_firm_kw
+PO BOX 5234 10185,1,1,po_box
+1471 PO BOX 1471 11050,1,1,po_box
+PO BOX 570712 11357,1,1,po_box
+PO BOX 6406 11106,1,1,po_box
+POBOX 129 11507,2,1,po_box
+PO BOX 2242 11040,1,1,po_box
+PO BOX 3073 10163,1,1,po_box
+PO BOX 630256 11363,1,1,po_box
+PO BOX GRACIE STATION 10028,1,1,po_box
+478X PO BOX 478 12442,1,1,po_box
+PO BOX 12775,2,1,po_box
+POBOX 640426 11364,1,1,po_box
+50114 PO BOX 10305,1,1,po_box
+PO BOX 50  10964,3,1,po_box
+PO BOX 291 07976,1,1,po_box
+P O BOX 3423 10163,1,1,po_box
+PO BOX 6356 08844,1,1,po_box
+PO BOX 10027 11747,1,1,po_box
+PO BOX 1171 10025,1,1,po_box
+4214 ASTORIA BLVD PO BOX 3204 11103,1,1,po_box
+580352 PO BOX MT CARMEL STATION 10458,4,1,po_box
+PO BOX 5567 11105,1,1,po_box
+861 PO BOX,1,1,po_box
+PO BOX 31 P O BOX 31 07024,1,1,po_box
+PO BOX 209  13503,1,1,po_box
+PO BOX 61 10024,1,1,po_box
+PO BOX 220370 11222,1,1,po_box
+6 DOYERS ST P O BOX 130202 10013,1,1,po_box

@@ -1,0 +1,735 @@
+{
+  "generated_utc": "2026-12-12T20:17:40Z",
+  "report_year": 2024,
+  "raw_dir": "C:\\Users\\mcder\\.gemini\\antigravity\\scratch\\nyc-civic-audit\\data\\raw\\v3_citywide",
+  "raw_manifest_sha256": "a782a117a412dc0c3137cd77bb7c475490aa75beaa11892e2fba395442985d94",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d",
+  "cbl_joined": true,
+  "raw_bronx_multifamily_rows": 6437,
+  "included_bin_count": 3845,
+  "campus_ledger_rows": 2002,
+  "exclusion_counts": [
+    {
+      "exclusion_reason": "included",
+      "row_count": 3845
+    },
+    {
+      "exclusion_reason": "campus_parent_or_child",
+      "row_count": 1697
+    },
+    {
+      "exclusion_reason": "duplicate_bin_in_ll84",
+      "row_count": 338
+    },
+    {
+      "exclusion_reason": "multi_bin_string",
+      "row_count": 185
+    },
+    {
+      "exclusion_reason": "missing_site_eui",
+      "row_count": 161
+    },
+    {
+      "exclusion_reason": "pluto_multi_building_lot",
+      "row_count": 120
+    },
+    {
+      "exclusion_reason": "missing_pluto_match",
+      "row_count": 46
+    },
+    {
+      "exclusion_reason": "zero_or_missing_units",
+      "row_count": 42
+    },
+    {
+      "exclusion_reason": "implausible_site_eui_le0_or_gt1000",
+      "row_count": 3
+    }
+  ],
+  "ll97_agreement": {
+    "n_comparable": 3845,
+    "median_abs_delta_tco2e": 22.609554885999998,
+    "median_ratio_recomputed_to_reported": 0.9145750508006625
+  },
+  "pivot_audit": {
+    "pivot_threshold": 0.25,
+    "raw_positive_eui_rows": 5509,
+    "raw_p90_eui_kbtu_ft": 106.3,
+    "apparent_top_decile_n": 552,
+    "campus_or_multi_bldg_in_top_decile": 212,
+    "implausible_gt_1000_in_top_decile": 26,
+    "meter_audit_500_to_1000_in_top_decile": 13,
+    "strict_defect_count": 213,
+    "strict_defect_share": 0.3858695652173913,
+    "broad_defect_count": 215,
+    "broad_defect_share": 0.3894927536231884,
+    "clean_included_p90_eui": 103.2,
+    "clean_included_top_decile_n": 386,
+    "clean_included_gt_500_n": 2,
+    "pivot_triggered": true
+  },
+  "eui_open_class_c_results": [
+    {
+      "cell": "all_eras",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 3845,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 54.0,
+        "p75": 86.3,
+        "p90": 103.2
+      },
+      "top_decile": {
+        "n_buildings": 386,
+        "total_units": 20909,
+        "total_events": 7317,
+        "median": 0.23717105263157895,
+        "p25": 0.06724137931034482,
+        "p75": 0.5096153846153846,
+        "iqr": 0.4423740053050398,
+        "mean_per_unit": 0.3961036947677501,
+        "pooled_rate_per_unit": 0.3499449997608685
+      },
+      "iqr_peers": {
+        "n_buildings": 1927,
+        "total_units": 132488,
+        "total_events": 18919,
+        "median": 0.06666666666666667,
+        "p25": 0.0,
+        "p75": 0.22442438513867086,
+        "iqr": 0.22442438513867086,
+        "mean_per_unit": 0.17971988185063462,
+        "pooled_rate_per_unit": 0.14279783829478895
+      },
+      "rate_ratio_mean": 2.2040059824708336,
+      "rate_ratio_pooled": 2.450632334072517,
+      "mann_whitney_u": 502873.0,
+      "mann_whitney_p": 3.214524344758273e-28,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "pre-1940",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 2106,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 93.0,
+        "p90": 108.2
+      },
+      "top_decile": {
+        "n_buildings": 213,
+        "total_units": 9215,
+        "total_events": 4117,
+        "median": 0.2857142857142857,
+        "p25": 0.09433962264150944,
+        "p75": 0.5714285714285714,
+        "iqr": 0.477088948787062,
+        "mean_per_unit": 0.4323196197743463,
+        "pooled_rate_per_unit": 0.44677156809549645
+      },
+      "iqr_peers": {
+        "n_buildings": 1056,
+        "total_units": 55429,
+        "total_events": 14036,
+        "median": 0.14710382513661202,
+        "p25": 0.03333333333333333,
+        "p75": 0.3611111111111111,
+        "iqr": 0.3277777777777778,
+        "mean_per_unit": 0.2727371110851845,
+        "pooled_rate_per_unit": 0.2532248461996428
+      },
+      "rate_ratio_mean": 1.585114757776103,
+      "rate_ratio_pooled": 1.7643275326279046,
+      "mann_whitney_u": 140596.5,
+      "mann_whitney_p": 7.637709507618792e-09,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1940-1979",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 642,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 85.775,
+        "p90": 99.23999999999998
+      },
+      "top_decile": {
+        "n_buildings": 65,
+        "total_units": 7107,
+        "total_events": 1217,
+        "median": 0.14583333333333334,
+        "p25": 0.04807692307692308,
+        "p75": 0.26,
+        "iqr": 0.21192307692307694,
+        "mean_per_unit": 0.2069191793007225,
+        "pooled_rate_per_unit": 0.1712396229069931
+      },
+      "iqr_peers": {
+        "n_buildings": 321,
+        "total_units": 27549,
+        "total_events": 3502,
+        "median": 0.07,
+        "p25": 0.014492753623188406,
+        "p75": 0.20588235294117646,
+        "iqr": 0.19138959931798805,
+        "mean_per_unit": 0.14109975726760923,
+        "pooled_rate_per_unit": 0.1271189516860866
+      },
+      "rate_ratio_mean": 1.4664743817261177,
+      "rate_ratio_pooled": 1.3470817736906775,
+      "mann_whitney_u": 12636.5,
+      "mann_whitney_p": 0.007088573553632633,
+      "permutation_p": 0.010798920107989201,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1980+",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 1092,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 35.3,
+        "p75": 65.05,
+        "p90": 80.89
+      },
+      "top_decile": {
+        "n_buildings": 110,
+        "total_units": 8739,
+        "total_events": 349,
+        "median": 0.004623193900332786,
+        "p25": 0.0,
+        "p75": 0.06845461365341335,
+        "iqr": 0.06845461365341335,
+        "mean_per_unit": 0.05678014731968158,
+        "pooled_rate_per_unit": 0.03993591944158371
+      },
+      "iqr_peers": {
+        "n_buildings": 548,
+        "total_units": 47516,
+        "total_events": 1449,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.02569628647214854,
+        "iqr": 0.02569628647214854,
+        "mean_per_unit": 0.0414438892567756,
+        "pooled_rate_per_unit": 0.030494991160872127
+      },
+      "rate_ratio_mean": 1.3700487173847633,
+      "rate_ratio_pooled": 1.3095894742486482,
+      "mann_whitney_u": 36080.5,
+      "mann_whitney_p": 0.00018331045874875877,
+      "permutation_p": 0.37666233376662334,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    }
+  ],
+  "eui_open_active_class_c_results": [
+    {
+      "cell": "all_eras",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_active_class_c_per_unit",
+      "n_total": 3845,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 54.0,
+        "p75": 86.3,
+        "p90": 103.2
+      },
+      "top_decile": {
+        "n_buildings": 386,
+        "total_units": 20909,
+        "total_events": 5658,
+        "median": 0.19246031746031744,
+        "p25": 0.04940587867417136,
+        "p75": 0.4035714285714286,
+        "iqr": 0.35416554989725724,
+        "mean_per_unit": 0.3109607131042974,
+        "pooled_rate_per_unit": 0.27060117652685445
+      },
+      "iqr_peers": {
+        "n_buildings": 1927,
+        "total_units": 132488,
+        "total_events": 15755,
+        "median": 0.05555555555555555,
+        "p25": 0.0,
+        "p75": 0.18333333333333332,
+        "iqr": 0.18333333333333332,
+        "mean_per_unit": 0.14818326926309586,
+        "pooled_rate_per_unit": 0.11891643016726043
+      },
+      "rate_ratio_mean": 2.098487330254498,
+      "rate_ratio_pooled": 2.2755575167051663,
+      "mann_whitney_u": 498279.0,
+      "mann_whitney_p": 1.8170031251276438e-26,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "pre-1940",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_active_class_c_per_unit",
+      "n_total": 2106,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 93.0,
+        "p90": 108.2
+      },
+      "top_decile": {
+        "n_buildings": 213,
+        "total_units": 9215,
+        "total_events": 3277,
+        "median": 0.23333333333333334,
+        "p25": 0.07894736842105263,
+        "p75": 0.47619047619047616,
+        "iqr": 0.3972431077694235,
+        "mean_per_unit": 0.34937724245883056,
+        "pooled_rate_per_unit": 0.35561584373304395
+      },
+      "iqr_peers": {
+        "n_buildings": 1056,
+        "total_units": 55429,
+        "total_events": 11420,
+        "median": 0.11978260869565217,
+        "p25": 0.027777777777777776,
+        "p75": 0.3025017618040874,
+        "iqr": 0.2747239840263096,
+        "mean_per_unit": 0.21913874979652728,
+        "pooled_rate_per_unit": 0.20602933482473074
+      },
+      "rate_ratio_mean": 1.5943197758645202,
+      "rate_ratio_pooled": 1.7260447112328277,
+      "mann_whitney_u": 140640.0,
+      "mann_whitney_p": 7.06599056486687e-09,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1940-1979",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_active_class_c_per_unit",
+      "n_total": 642,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 85.775,
+        "p90": 99.23999999999998
+      },
+      "top_decile": {
+        "n_buildings": 65,
+        "total_units": 7107,
+        "total_events": 921,
+        "median": 0.08333333333333333,
+        "p25": 0.02857142857142857,
+        "p75": 0.21621621621621623,
+        "iqr": 0.18764478764478765,
+        "mean_per_unit": 0.15427978160778988,
+        "pooled_rate_per_unit": 0.12959054453355848
+      },
+      "iqr_peers": {
+        "n_buildings": 321,
+        "total_units": 27549,
+        "total_events": 2909,
+        "median": 0.057692307692307696,
+        "p25": 0.011904761904761904,
+        "p75": 0.16964285714285715,
+        "iqr": 0.15773809523809523,
+        "mean_per_unit": 0.11705358767361955,
+        "pooled_rate_per_unit": 0.10559366946168645
+      },
+      "rate_ratio_mean": 1.3180269368416806,
+      "rate_ratio_pooled": 1.2272567588019947,
+      "mann_whitney_u": 12107.5,
+      "mann_whitney_p": 0.04047541527634889,
+      "permutation_p": 0.09379062093790622,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1980+",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_active_class_c_per_unit",
+      "n_total": 1092,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 35.3,
+        "p75": 65.05,
+        "p90": 80.89
+      },
+      "top_decile": {
+        "n_buildings": 110,
+        "total_units": 8739,
+        "total_events": 317,
+        "median": 0.0029111527996079026,
+        "p25": 0.0,
+        "p75": 0.06202651515151515,
+        "iqr": 0.06202651515151515,
+        "mean_per_unit": 0.052592580957916656,
+        "pooled_rate_per_unit": 0.036274173246366864
+      },
+      "iqr_peers": {
+        "n_buildings": 548,
+        "total_units": 47516,
+        "total_events": 1237,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.022937710437710437,
+        "iqr": 0.022937710437710437,
+        "mean_per_unit": 0.038120114784308975,
+        "pooled_rate_per_unit": 0.026033336139405675
+      },
+      "rate_ratio_mean": 1.3796543178187082,
+      "rate_ratio_pooled": 1.3933739821943152,
+      "mann_whitney_u": 35698.5,
+      "mann_whitney_p": 0.00038991981753898477,
+      "permutation_p": 0.37076292370762925,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    }
+  ],
+  "eui_open_no_access_class_c_results": [
+    {
+      "cell": "all_eras",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_no_access_class_c_per_unit",
+      "n_total": 3845,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 54.0,
+        "p75": 86.3,
+        "p90": 103.2
+      },
+      "top_decile": {
+        "n_buildings": 386,
+        "total_units": 20909,
+        "total_events": 1659,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.08511904761904762,
+        "iqr": 0.08511904761904762,
+        "mean_per_unit": 0.08514298166345265,
+        "pooled_rate_per_unit": 0.07934382323401407
+      },
+      "iqr_peers": {
+        "n_buildings": 1927,
+        "total_units": 132488,
+        "total_events": 3164,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.018867924528301886,
+        "iqr": 0.018867924528301886,
+        "mean_per_unit": 0.03153661258753879,
+        "pooled_rate_per_unit": 0.02388140812752853
+      },
+      "rate_ratio_mean": 2.6998137934793798,
+      "rate_ratio_pooled": 3.3224097511466675,
+      "mann_whitney_u": 454790.5,
+      "mann_whitney_p": 4.51443680640624e-16,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "pre-1940",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_no_access_class_c_per_unit",
+      "n_total": 2106,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 93.0,
+        "p90": 108.2
+      },
+      "top_decile": {
+        "n_buildings": 213,
+        "total_units": 9215,
+        "total_events": 840,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.09615384615384616,
+        "iqr": 0.09615384615384616,
+        "mean_per_unit": 0.08294237731551576,
+        "pooled_rate_per_unit": 0.09115572436245252
+      },
+      "iqr_peers": {
+        "n_buildings": 1056,
+        "total_units": 55429,
+        "total_events": 2616,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.04678848283499446,
+        "iqr": 0.04678848283499446,
+        "mean_per_unit": 0.05359836128865726,
+        "pooled_rate_per_unit": 0.04719551137491205
+      },
+      "rate_ratio_mean": 1.547479723658425,
+      "rate_ratio_pooled": 1.931449023580421,
+      "mann_whitney_u": 126065.5,
+      "mann_whitney_p": 0.0020265519142579342,
+      "permutation_p": 0.022897710228977103,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1940-1979",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_no_access_class_c_per_unit",
+      "n_total": 642,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 65.0,
+        "p75": 85.775,
+        "p90": 99.23999999999998
+      },
+      "top_decile": {
+        "n_buildings": 65,
+        "total_units": 7107,
+        "total_events": 296,
+        "median": 0.02040816326530612,
+        "p25": 0.0,
+        "p75": 0.0660377358490566,
+        "iqr": 0.0660377358490566,
+        "mean_per_unit": 0.05263939769293266,
+        "pooled_rate_per_unit": 0.04164907837343464
+      },
+      "iqr_peers": {
+        "n_buildings": 321,
+        "total_units": 27549,
+        "total_events": 593,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.022727272727272728,
+        "iqr": 0.022727272727272728,
+        "mean_per_unit": 0.02404616959398969,
+        "pooled_rate_per_unit": 0.02152528222440016
+      },
+      "rate_ratio_mean": 2.189096998887083,
+      "rate_ratio_pooled": 1.9348911637601196,
+      "mann_whitney_u": 13193.0,
+      "mann_whitney_p": 0.0001511217809668631,
+      "permutation_p": 0.0008999100089991,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1980+",
+      "exposure": "site_eui_kbtu_ft",
+      "outcome": "open_no_access_class_c_per_unit",
+      "n_total": 1092,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": 35.3,
+        "p75": 65.05,
+        "p90": 80.89
+      },
+      "top_decile": {
+        "n_buildings": 110,
+        "total_units": 8739,
+        "total_events": 32,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0,
+        "mean_per_unit": 0.004187566361764923,
+        "pooled_rate_per_unit": 0.003661746195216844
+      },
+      "iqr_peers": {
+        "n_buildings": 548,
+        "total_units": 47516,
+        "total_events": 212,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "iqr": 0.0,
+        "mean_per_unit": 0.0033237744724666208,
+        "pooled_rate_per_unit": 0.004461655021466454
+      },
+      "rate_ratio_mean": 1.2598828219103777,
+      "rate_ratio_pooled": 0.820714774584545,
+      "mann_whitney_u": 32097.0,
+      "mann_whitney_p": 0.025068484957163767,
+      "permutation_p": 0.7402259774022598,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    }
+  ],
+  "ll97_overshoot_open_class_c_results": [
+    {
+      "cell": "all_eras",
+      "exposure": "ll97_overshoot_intensity_tco2e_sqft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 3845,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": -0.0033051722341274565,
+        "p75": -0.0016471075413359198,
+        "p90": -0.0006638988546288282
+      },
+      "top_decile": {
+        "n_buildings": 385,
+        "total_units": 21540,
+        "total_events": 6489,
+        "median": 0.21052631578947367,
+        "p25": 0.038834951456310676,
+        "p75": 0.475,
+        "iqr": 0.4361650485436893,
+        "mean_per_unit": 0.34574611136757366,
+        "pooled_rate_per_unit": 0.3012534818941504
+      },
+      "iqr_peers": {
+        "n_buildings": 1923,
+        "total_units": 134563,
+        "total_events": 18740,
+        "median": 0.0625,
+        "p25": 0.0,
+        "p75": 0.22394419306184013,
+        "iqr": 0.22394419306184013,
+        "mean_per_unit": 0.1788139001828907,
+        "pooled_rate_per_unit": 0.13926562279378432
+      },
+      "rate_ratio_mean": 1.9335527663897765,
+      "rate_ratio_pooled": 2.163157539174096,
+      "mann_whitney_u": 478914.0,
+      "mann_whitney_p": 3.906967528577763e-20,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "pre-1940",
+      "exposure": "ll97_overshoot_intensity_tco2e_sqft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 2106,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": -0.0029055078537044334,
+        "p75": -0.0013288575862907585,
+        "p90": -0.00035156254101994253
+      },
+      "top_decile": {
+        "n_buildings": 211,
+        "total_units": 9165,
+        "total_events": 4011,
+        "median": 0.2558139534883721,
+        "p25": 0.07080200501253132,
+        "p75": 0.5506493506493506,
+        "iqr": 0.4798473456368193,
+        "mean_per_unit": 0.42185907089484936,
+        "pooled_rate_per_unit": 0.4376432078559738
+      },
+      "iqr_peers": {
+        "n_buildings": 1052,
+        "total_units": 55491,
+        "total_events": 13983,
+        "median": 0.14784456587735276,
+        "p25": 0.03333333333333333,
+        "p75": 0.3678405572755418,
+        "iqr": 0.3345072239422085,
+        "mean_per_unit": 0.27338367645862827,
+        "pooled_rate_per_unit": 0.2519868086716765
+      },
+      "rate_ratio_mean": 1.5431026327524358,
+      "rate_ratio_pooled": 1.7367703101720549,
+      "mann_whitney_u": 132361.0,
+      "mann_whitney_p": 9.43836087826473e-06,
+      "permutation_p": 9.999000099990002e-05,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1940-1979",
+      "exposure": "ll97_overshoot_intensity_tco2e_sqft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 642,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": -0.002939375723742518,
+        "p75": -0.0017014805915536706,
+        "p90": -0.0009133824254037553
+      },
+      "top_decile": {
+        "n_buildings": 65,
+        "total_units": 7443,
+        "total_events": 1289,
+        "median": 0.14285714285714285,
+        "p25": 0.04,
+        "p75": 0.26,
+        "iqr": 0.22,
+        "mean_per_unit": 0.20824557308082722,
+        "pooled_rate_per_unit": 0.17318285637511757
+      },
+      "iqr_peers": {
+        "n_buildings": 320,
+        "total_units": 27578,
+        "total_events": 3601,
+        "median": 0.06972222222222223,
+        "p25": 0.013847352024922118,
+        "p75": 0.21009615384615385,
+        "iqr": 0.19624880182123172,
+        "mean_per_unit": 0.1455530178914412,
+        "pooled_rate_per_unit": 0.1305750960910871
+      },
+      "rate_ratio_mean": 1.4307197205360898,
+      "rate_ratio_pooled": 1.326308473510967,
+      "mann_whitney_u": 12314.0,
+      "mann_whitney_p": 0.019026970388466846,
+      "permutation_p": 0.021997800219978002,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    },
+    {
+      "cell": "1980+",
+      "exposure": "ll97_overshoot_intensity_tco2e_sqft",
+      "outcome": "open_class_c_per_unit",
+      "n_total": 1092,
+      "insufficient_n": false,
+      "exposure_cutoffs": {
+        "p25": -0.004131585979608228,
+        "p75": -0.002503900923484097,
+        "p90": -0.0015900017539090267
+      },
+      "top_decile": {
+        "n_buildings": 110,
+        "total_units": 8448,
+        "total_events": 337,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0625,
+        "iqr": 0.0625,
+        "mean_per_unit": 0.057105185577411906,
+        "pooled_rate_per_unit": 0.03989109848484849
+      },
+      "iqr_peers": {
+        "n_buildings": 546,
+        "total_units": 45101,
+        "total_events": 1509,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.02857142857142857,
+        "iqr": 0.02857142857142857,
+        "mean_per_unit": 0.04622659879406002,
+        "pooled_rate_per_unit": 0.033458238176537106
+      },
+      "rate_ratio_mean": 1.2353317584928993,
+      "rate_ratio_pooled": 1.1922653629987752,
+      "mann_whitney_u": 34417.5,
+      "mann_whitney_p": 0.0057195977846044395,
+      "permutation_p": 0.5666433356664333,
+      "n_permutations": 10000,
+      "rng_seed": 42
+    }
+  ]
+}

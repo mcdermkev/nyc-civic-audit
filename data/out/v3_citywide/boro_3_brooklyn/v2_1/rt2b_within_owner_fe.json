@@ -1,0 +1,711 @@
+{
+  "generated_utc": "2026-12-12T20:43:02Z",
+  "estimator": "Wooldridge (1999) Conditional Poisson FE QML with portfolio-clustered sandwich SE & 1000-draw bootstrap",
+  "pre1940_thermal_p90_kbtu_ft": 93.30458329444444,
+  "pre1940_median_to_p90_log_jump": 0.3520717837177365,
+  "specs": [
+    {
+      "spec_name": "pre1940_owner_binary_stock_fullctrl",
+      "exposure": "top_decile_thermal",
+      "outcome": "open_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 82,
+        "n_identifying_buildings": 477,
+        "total_events": 9239,
+        "n_controls_kept": 41,
+        "beta": 0.14282816013379085,
+        "se_qml": 0.10311198765325855,
+        "irr": 1.1535315619244837,
+        "ci95_low_qml": 0.9424510138868185,
+        "ci95_high_qml": 1.4118877742708213,
+        "p_qml": 0.16599892566026542,
+        "boot_n_converged": 992,
+        "boot_irr_median": 1.1468266177751432,
+        "boot_ci95_low": 0.9360231350211867,
+        "boot_ci95_high": 1.4374738883464662
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 477,
+        "n_portfolios": 82,
+        "total_events": 9239,
+        "beta": 0.16728554538904095,
+        "se_qml": 0.11745799360618152,
+        "irr": 1.1820917579722436,
+        "ci95_low": 0.9390072093830922,
+        "ci95_high": 1.4881045750265673,
+        "p_qml": 0.15438397542420157
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 27471,
+        "beta": 0.4562797015775049,
+        "se_qml": 0.09976868615976309,
+        "irr": 1.578191705748622,
+        "ci95_low": 1.297881184470731,
+        "ci95_high": 1.9190424284557568,
+        "p_qml": 4.799280610503729e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_binary_stock_unitonly",
+      "exposure": "top_decile_thermal",
+      "outcome": "open_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 82,
+        "n_identifying_buildings": 477,
+        "total_events": 9239,
+        "n_controls_kept": 3,
+        "beta": 0.1920904368377765,
+        "se_qml": 0.0974480113694423,
+        "irr": 1.2117801015700498,
+        "ci95_low_qml": 1.0010929313683454,
+        "ci95_high_qml": 1.4668078942022098,
+        "p_qml": 0.048699928218349786,
+        "boot_n_converged": 983,
+        "boot_irr_median": 1.2176889568813003,
+        "boot_ci95_low": 1.0258257369901063,
+        "boot_ci95_high": 1.4930213626221827
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 477,
+        "n_portfolios": 82,
+        "total_events": 9239,
+        "beta": 0.2208733889672755,
+        "se_qml": 0.09906851172600808,
+        "irr": 1.2471655156534756,
+        "ci95_low": 1.027058720442557,
+        "ci95_high": 1.5144429354194788,
+        "p_qml": 0.02578055999610077
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 27471,
+        "beta": 0.5590565500116947,
+        "se_qml": 0.10517899067689764,
+        "irr": 1.7490216072361442,
+        "ci95_low": 1.4231969698901468,
+        "ci95_high": 2.149440061564372,
+        "p_qml": 1.0648919325658055e-07
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_logtherm_stock_fullctrl",
+      "exposure": "log_thermal_eui",
+      "outcome": "open_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 324,
+        "n_identifying_buildings": 1369,
+        "total_events": 20665,
+        "n_controls_kept": 48,
+        "beta": 0.17370372874225534,
+        "se_qml": 0.07298695603876072,
+        "irr": 1.1897030387854837,
+        "ci95_low_qml": 1.0311238200920974,
+        "ci95_high_qml": 1.3726705686703995,
+        "p_qml": 0.017316002738604785,
+        "boot_n_converged": 995,
+        "boot_irr_median": 1.1896115920642412,
+        "boot_ci95_low": 1.0405872775536291,
+        "boot_ci95_high": 1.4649995054717095,
+        "implied_irr_median_to_p90": 1.0630649324221706
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 1369,
+        "n_portfolios": 324,
+        "total_events": 20665,
+        "beta": 0.38278297113464504,
+        "se_qml": 0.1687265521428297,
+        "irr": 1.4663597531385815,
+        "ci95_low": 1.053458887619793,
+        "ci95_high": 2.0410961935903096,
+        "p_qml": 0.023289085108302004
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 27471,
+        "beta": 0.4053763013801828,
+        "se_qml": 0.12165914334020755,
+        "irr": 1.4998667958228287,
+        "ci95_low": 1.1816649049417016,
+        "ci95_high": 1.9037549442350792,
+        "p_qml": 0.0008620379375967186
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_binary_prosp_fullctrl",
+      "exposure": "top_decile_thermal",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": false,
+        "n_identifying_portfolios": 82,
+        "n_identifying_buildings": 478,
+        "total_events": 15942,
+        "n_controls_kept": 41,
+        "beta": 0.22040539010949664,
+        "se_qml": 0.12824049302369772,
+        "irr": 1.246581980174308,
+        "ci95_low_qml": 0.9695279492288235,
+        "ci95_high_qml": 1.6028074637057617,
+        "p_qml": 0.0856712072813175,
+        "boot_n_converged": 996,
+        "boot_irr_median": 1.23798148461903,
+        "boot_ci95_low": 0.9219035391606234,
+        "boot_ci95_high": 1.6442231754344012
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 478,
+        "n_portfolios": 82,
+        "total_events": 15942,
+        "beta": 0.28081674151993913,
+        "se_qml": 0.17168949672761039,
+        "irr": 1.3242109088195373,
+        "ci95_low": 0.9458278794796048,
+        "ci95_high": 1.8539679037601013,
+        "p_qml": 0.10192162185804289
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 40306,
+        "beta": 0.606736674559984,
+        "se_qml": 0.12764690297761674,
+        "irr": 1.8344352611728074,
+        "ci95_low": 1.4283911553541555,
+        "ci95_high": 2.3559042037051747,
+        "p_qml": 2.001800828913008e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_binary_prosp_unitonly",
+      "exposure": "top_decile_thermal",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 82,
+        "n_identifying_buildings": 478,
+        "total_events": 15942,
+        "n_controls_kept": 3,
+        "beta": 0.22344138115347717,
+        "se_qml": 0.1619305851516229,
+        "irr": 1.2503723427437217,
+        "ci95_low_qml": 0.9103350451556363,
+        "ci95_high_qml": 1.7174237153872611,
+        "p_qml": 0.16763005133247377,
+        "boot_n_converged": 992,
+        "boot_irr_median": 1.2394262053997318,
+        "boot_ci95_low": 0.9343636652646821,
+        "boot_ci95_high": 1.7903688302990022
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 478,
+        "n_portfolios": 82,
+        "total_events": 15942,
+        "beta": 0.3213199004604561,
+        "se_qml": 0.18171363377366465,
+        "irr": 1.3789466360069287,
+        "ci95_low": 0.9657610634054703,
+        "ci95_high": 1.9689071106778422,
+        "p_qml": 0.07701473459187333
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 40306,
+        "beta": 0.7269063690467322,
+        "se_qml": 0.15013839484400637,
+        "irr": 2.0686709936777863,
+        "ci95_low": 1.5413137160618977,
+        "ci95_high": 2.7764624654206247,
+        "p_qml": 1.2881373668225412e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_owner_logtherm_prosp_fullctrl",
+      "exposure": "log_thermal_eui",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 327,
+        "n_identifying_buildings": 1375,
+        "total_events": 33024,
+        "n_controls_kept": 48,
+        "beta": 0.13773898505139165,
+        "se_qml": 0.08715195964677452,
+        "irr": 1.1476759505966183,
+        "ci95_low_qml": 0.9674622665155428,
+        "ci95_high_qml": 1.3614588735556548,
+        "p_qml": 0.11400471419162939,
+        "boot_n_converged": 986,
+        "boot_irr_median": 1.1386131739679959,
+        "boot_ci95_low": 0.9826156623500687,
+        "boot_ci95_high": 1.443733924278226,
+        "implied_irr_median_to_p90": 1.0496890843260713
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 1375,
+        "n_portfolios": 327,
+        "total_events": 33024,
+        "beta": 0.5337540290161386,
+        "se_qml": 0.1996212572358242,
+        "irr": 1.7053221360962634,
+        "ci95_low": 1.1531488890620274,
+        "ci95_high": 2.521897749236348,
+        "p_qml": 0.007498964552551358
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 973,
+        "total_events": 40306,
+        "beta": 0.5772438229812112,
+        "se_qml": 0.16154709391404076,
+        "irr": 1.7811225702753495,
+        "ci95_low": 1.2977234264847433,
+        "ci95_high": 2.444586839999966,
+        "p_qml": 0.00035261396143531964
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_stock_fullctrl",
+      "exposure": "top_decile_thermal",
+      "outcome": "open_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 80,
+        "n_identifying_buildings": 669,
+        "total_events": 10204,
+        "n_controls_kept": 46,
+        "beta": 0.17124716281960106,
+        "se_qml": 0.1107101061909335,
+        "irr": 1.1867840416646958,
+        "ci95_low_qml": 0.9552858677703773,
+        "ci95_high_qml": 1.4743820766838163,
+        "p_qml": 0.12190980136881202,
+        "boot_n_converged": 999,
+        "boot_irr_median": 1.1973179670275098,
+        "boot_ci95_low": 0.9584700646448088,
+        "boot_ci95_high": 1.5468853770951323
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 669,
+        "n_portfolios": 80,
+        "total_events": 10204,
+        "beta": 0.3082809529053696,
+        "se_qml": 0.10377553949538827,
+        "irr": 1.361083335541511,
+        "ci95_low": 1.1105783275954964,
+        "ci95_high": 1.6680929208295832,
+        "p_qml": 0.0029716887673956545
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 27471,
+        "beta": 0.4562797015775049,
+        "se_qml": 0.10228389540736904,
+        "irr": 1.578191705748622,
+        "ci95_low": 1.2914986220029145,
+        "ci95_high": 1.9285263008883988,
+        "p_qml": 8.161068675100451e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_stock_unitonly",
+      "exposure": "top_decile_thermal",
+      "outcome": "open_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 80,
+        "n_identifying_buildings": 669,
+        "total_events": 10204,
+        "n_controls_kept": 3,
+        "beta": 0.21321479505496457,
+        "se_qml": 0.11009213458613672,
+        "irr": 1.2376504638943764,
+        "ci95_low_qml": 0.9974375000886407,
+        "ci95_high_qml": 1.535713937606956,
+        "p_qml": 0.05278273902118924,
+        "boot_n_converged": 977,
+        "boot_irr_median": 1.248973273443077,
+        "boot_ci95_low": 1.020859977748282,
+        "boot_ci95_high": 1.5709053466692462
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 669,
+        "n_portfolios": 80,
+        "total_events": 10204,
+        "beta": 0.4433398771317104,
+        "se_qml": 0.1324922218674307,
+        "irr": 1.5579017395450454,
+        "ci95_low": 1.2016013460857196,
+        "ci95_high": 2.0198527889334916,
+        "p_qml": 0.0008193975985953055
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 27471,
+        "beta": 0.5590565500116947,
+        "se_qml": 0.11081936130388192,
+        "irr": 1.7490216072361442,
+        "ci95_low": 1.407549996448264,
+        "ci95_high": 2.1733342263493407,
+        "p_qml": 4.541023593987402e-07
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_logtherm_stock_fullctrl",
+      "exposure": "log_thermal_eui",
+      "outcome": "open_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 281,
+        "n_identifying_buildings": 1453,
+        "total_events": 20360,
+        "n_controls_kept": 47,
+        "beta": 0.20265205971984585,
+        "se_qml": 0.08329563189001701,
+        "irr": 1.2246462903362185,
+        "ci95_low_qml": 1.0401787997527356,
+        "ci95_high_qml": 1.4418276327019681,
+        "p_qml": 0.014977385746526961,
+        "boot_n_converged": 975,
+        "boot_irr_median": 1.227478043092084,
+        "boot_ci95_low": 1.060678704528578,
+        "boot_ci95_high": 1.525588368481058,
+        "implied_irr_median_to_p90": 1.0739549746247132
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 1453,
+        "n_portfolios": 281,
+        "total_events": 20360,
+        "beta": 0.27801185317656657,
+        "se_qml": 0.15541894884533614,
+        "irr": 1.3205018492579077,
+        "ci95_low": 0.9737416211479676,
+        "ci95_high": 1.7907472537097,
+        "p_qml": 0.07364865065465967
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 27471,
+        "beta": 0.4053763013801828,
+        "se_qml": 0.12440925998445156,
+        "irr": 1.4998667958228287,
+        "ci95_low": 1.1753125965262328,
+        "ci95_high": 1.9140443247700942,
+        "p_qml": 0.0011203864744446686
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_prosp_fullctrl",
+      "exposure": "top_decile_thermal",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 80,
+        "n_identifying_buildings": 670,
+        "total_events": 16854,
+        "n_controls_kept": 46,
+        "beta": 0.1401362228670103,
+        "se_qml": 0.11686968533672748,
+        "irr": 1.1504305031250643,
+        "ci95_low_qml": 0.9149111150994874,
+        "ci95_high_qml": 1.4465780562483084,
+        "p_qml": 0.23049643891529792,
+        "boot_n_converged": 1000,
+        "boot_irr_median": 1.145594162964374,
+        "boot_ci95_low": 0.8920371508108796,
+        "boot_ci95_high": 1.4716119393235094
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 670,
+        "n_portfolios": 80,
+        "total_events": 16854,
+        "beta": 0.41522527725963565,
+        "se_qml": 0.18004063067506107,
+        "irr": 1.5147119324125087,
+        "ci95_low": 1.0643301574440165,
+        "ci95_high": 2.1556771854541,
+        "p_qml": 0.021094628575491808
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 40306,
+        "beta": 0.606736674559984,
+        "se_qml": 0.1319311236346356,
+        "irr": 1.8344352611728074,
+        "ci95_low": 1.416447069142834,
+        "ci95_high": 2.3757701934252835,
+        "p_qml": 4.2474874852035935e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_binary_prosp_unitonly",
+      "exposure": "top_decile_thermal",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 80,
+        "n_identifying_buildings": 670,
+        "total_events": 16854,
+        "n_controls_kept": 3,
+        "beta": 0.17858546198178857,
+        "se_qml": 0.1598960241946139,
+        "irr": 1.1955250508478181,
+        "ci95_low_qml": 0.8738812820568223,
+        "ci95_high_qml": 1.6355541382470555,
+        "p_qml": 0.2640435230372944,
+        "boot_n_converged": 983,
+        "boot_irr_median": 1.1744530326990208,
+        "boot_ci95_low": 0.8848472366059811,
+        "boot_ci95_high": 1.710651142779994
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 670,
+        "n_portfolios": 80,
+        "total_events": 16854,
+        "beta": 0.5545392729648903,
+        "se_qml": 0.220885777445574,
+        "irr": 1.741138610320819,
+        "ci95_low": 1.129305846880147,
+        "ci95_high": 2.684448742318123,
+        "p_qml": 0.012055177567425874
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 40306,
+        "beta": 0.7269063690467322,
+        "se_qml": 0.1556710310691792,
+        "irr": 2.0686709936777863,
+        "ci95_low": 1.524690057090804,
+        "ci95_high": 2.8067341688114507,
+        "p_qml": 3.0192907856301006e-06
+      }
+    },
+    {
+      "spec_name": "pre1940_ops_logtherm_prosp_fullctrl",
+      "exposure": "log_thermal_eui",
+      "outcome": "prospective_2025_2026_class_c",
+      "group_col": "ops_cluster_id",
+      "controls": [
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 284,
+        "n_identifying_buildings": 1455,
+        "total_events": 30999,
+        "n_controls_kept": 47,
+        "beta": 0.15188613596634787,
+        "se_qml": 0.08257453714640571,
+        "irr": 1.1640276879981677,
+        "ci95_low_qml": 0.9900894792662281,
+        "ci95_high_qml": 1.368523236334703,
+        "p_qml": 0.06585898648680688,
+        "boot_n_converged": 1000,
+        "boot_irr_median": 1.1604880172936962,
+        "boot_ci95_low": 0.9907133548078929,
+        "boot_ci95_high": 1.4574763528692873,
+        "implied_irr_median_to_p90": 1.054930431251087
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 1455,
+        "n_portfolios": 284,
+        "total_events": 30999,
+        "beta": 0.43125777574291796,
+        "se_qml": 0.19946275818945358,
+        "irr": 1.5391922652525474,
+        "ci95_low": 1.0411342769005012,
+        "ci95_high": 2.2755113168170897,
+        "p_qml": 0.030610721615520874
+      },
+      "pooled_full_sample": {
+        "n_buildings": 2053,
+        "n_portfolios": 850,
+        "total_events": 40306,
+        "beta": 0.5772438229812112,
+        "se_qml": 0.16688005860745486,
+        "irr": 1.7811225702753495,
+        "ci95_low": 1.2842294749534966,
+        "ci95_high": 2.4702731655175123,
+        "p_qml": 0.0005421161492220411
+      }
+    },
+    {
+      "spec_name": "all_eras_owner_binary_stock",
+      "exposure": "top_decile_thermal",
+      "outcome": "open_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "era",
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 129,
+        "n_identifying_buildings": 875,
+        "total_events": 14855,
+        "n_controls_kept": 48,
+        "beta": 0.2412319108692279,
+        "se_qml": 0.0587171548607443,
+        "irr": 1.2728161809900613,
+        "ci95_low_qml": 1.1344481115440963,
+        "ci95_high_qml": 1.4280609347439088,
+        "p_qml": 3.984580582128139e-05,
+        "boot_n_converged": 994,
+        "boot_irr_median": 1.2617276096462209,
+        "boot_ci95_low": 1.0900774723627003,
+        "boot_ci95_high": 1.4221781257306398
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 875,
+        "n_portfolios": 129,
+        "total_events": 14855,
+        "beta": 0.26609131343517256,
+        "se_qml": 0.09779225218255502,
+        "irr": 1.3048542039668263,
+        "ci95_low": 1.077257542546924,
+        "ci95_high": 1.580536154413358,
+        "p_qml": 0.006508758979511981
+      },
+      "pooled_full_sample": {
+        "n_buildings": 3631,
+        "n_portfolios": 1709,
+        "total_events": 37275,
+        "beta": 0.4598008194061302,
+        "se_qml": 0.08083769330900945,
+        "irr": 1.5837584996177423,
+        "ci95_low": 1.3516944323765043,
+        "ci95_high": 1.8556642130288634,
+        "p_qml": 1.2857287760044938e-08
+      }
+    },
+    {
+      "spec_name": "all_eras_owner_logtherm_stock",
+      "exposure": "log_thermal_eui",
+      "outcome": "open_class_c",
+      "group_col": "owner_cluster_id",
+      "controls": [
+        "era",
+        "unit_band",
+        "nta"
+      ],
+      "fe_qml": {
+        "insufficient_groups": false,
+        "converged": true,
+        "n_identifying_portfolios": 481,
+        "n_identifying_buildings": 2320,
+        "total_events": 29086,
+        "n_controls_kept": 52,
+        "beta": 0.24080727325388476,
+        "se_qml": 0.06500604499562271,
+        "irr": 1.2722758101012182,
+        "ci95_low_qml": 1.1200747510205211,
+        "ci95_high_qml": 1.4451586695387035,
+        "p_qml": 0.00021190607486021307,
+        "boot_n_converged": 992,
+        "boot_irr_median": 1.2739809008992287,
+        "boot_ci95_low": 1.1283862300229754,
+        "boot_ci95_high": 1.4755833512818637,
+        "implied_irr_median_to_p90": 1.0884791494752157
+      },
+      "pooled_identifying_sample": {
+        "n_buildings": 2320,
+        "n_portfolios": 481,
+        "total_events": 29086,
+        "beta": 0.36258392529683964,
+        "se_qml": 0.09416246009725761,
+        "irr": 1.4370378197510023,
+        "ci95_low": 1.1948557938583841,
+        "ci95_high": 1.7283070526245197,
+        "p_qml": 0.00011781881048175794
+      },
+      "pooled_full_sample": {
+        "n_buildings": 3631,
+        "n_portfolios": 1709,
+        "total_events": 37275,
+        "beta": 0.3561117539341199,
+        "se_qml": 0.07406572367309505,
+        "irr": 1.4277670979387285,
+        "ci95_low": 1.2348418874589673,
+        "ci95_high": 1.6508339299626464,
+        "p_qml": 1.5240912377214072e-06
+      }
+    }
+  ]
+}
