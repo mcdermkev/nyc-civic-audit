@@ -14,6 +14,7 @@ import polars as pl
 import statsmodels.api as sm
 from scipy.stats import norm
 
+from src.boro import add_boro_argument, get_borough
 from src.receipts import verify_manifest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -255,8 +256,10 @@ def run_rt2b_within_owner_fe(
     *,
     v2_out_dir: Path,
     v2_1_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Run within-owner and within-ops Conditional Poisson FE QML across pre-1940 & all-eras."""
+    get_borough(boro)
     verify_manifest(v2_out_dir / "manifest.json", base_dir=v2_out_dir)
     v2_1_out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -405,10 +408,11 @@ def run_rt2b_within_owner_fe(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-2b Within-Owner Conditional Poisson FE QML.")
+    add_boro_argument(parser)
     parser.add_argument("--v2-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2")
     parser.add_argument("--v2-1-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2_1")
     args = parser.parse_args(argv)
-    run_rt2b_within_owner_fe(v2_out_dir=args.v2_out_dir.resolve(), v2_1_out_dir=args.v2_1_out_dir.resolve())
+    run_rt2b_within_owner_fe(v2_out_dir=args.v2_out_dir.resolve(), v2_1_out_dir=args.v2_1_out_dir.resolve(), boro=args.boro)
     return 0
 
 

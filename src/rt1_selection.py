@@ -14,6 +14,7 @@ import numpy as np
 import polars as pl
 from scipy.stats import mannwhitneyu
 
+from src.boro import add_boro_argument, get_borough
 from src.build_audit import N_PERMUTATIONS, RNG_SEED, _permutation_pvalue_two_sided
 from src.receipts import verify_manifest
 
@@ -75,8 +76,10 @@ def run_rt1_selection(
     v1_out_dir: Path,
     v2_raw_dir: Path,
     v2_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Execute RT-1 non-filer audit and HPD complaint-yield control."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
@@ -88,12 +91,12 @@ def run_rt1_selection(
         raise SystemExit(2)
 
     cbl_path = cbl_file.resolve().as_posix()
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (v1_raw_dir / "hpd_bronx.parquet").resolve().as_posix()
-    pluto_path = (v1_raw_dir / "pluto_bronx.parquet").resolve().as_posix()
-    audit_path = (v1_out_dir / "bronx_bin_audit.parquet").resolve().as_posix()
-    reg_path = (v2_raw_dir / "hpd_registrations_bronx.parquet").resolve().as_posix()
-    comp_path = (v2_raw_dir / "hpd_complaints_bronx.parquet").resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (v1_raw_dir / boro_spec.hpd_filename).resolve().as_posix()
+    pluto_path = (v1_raw_dir / boro_spec.pluto_filename).resolve().as_posix()
+    audit_path = (v1_out_dir / boro_spec.audit_filename).resolve().as_posix()
+    reg_path = (v2_raw_dir / boro_spec.reg_filename).resolve().as_posix()
+    comp_path = (v2_raw_dir / boro_spec.comp_filename).resolve().as_posix()
 
     con = duckdb.connect(":memory:")
     try:
@@ -109,7 +112,7 @@ def run_rt1_selection(
                     ll84_coverage_col_e,
                     ll84_coverage_col_f
                 FROM read_parquet('{cbl_path}')
-                WHERE bin_7 LIKE '2%'
+                WHERE bin_7 LIKE '{boro_spec.bin_like}'
                   AND UPPER(TRIM(COALESCE(ll84_coverage_col_e, ''))) = 'Y'
                 QUALIFY ROW_NUMBER() OVER (PARTITION BY bin_7 ORDER BY bbl_10 NULLS LAST) = 1
             ),
@@ -120,8 +123,8 @@ def run_rt1_selection(
                     FROM read_parquet('{ll84_path}')
                     WHERE TRY_CAST(report_year AS INTEGER) = 2024
                 )
-                WHERE REGEXP_MATCHES(tok, '^2[0-9]{{6}}$')
-                  AND tok NOT IN ('2000000', '2999999')
+                WHERE REGEXP_MATCHES(tok, '{boro_spec.bin_regex}')
+                  AND tok NOT IN {boro_spec.sentinel_bins_sql}
             ),
             pluto AS (
                 SELECT
@@ -172,7 +175,7 @@ def run_rt1_selection(
         ).pl()
 
         nonfilers_df = cbl_joined.filter(~pl.col("filed_ll84_cy2024"))
-        nonfilers_df.write_parquet(v2_out_dir / "cbl_nonfilers_bronx.parquet", compression="zstd")
+        nonfilers_df.write_parquet(v2_out_dir / boro_spec.cbl_nonfilers_filename, compression="zstd")
 
         # Single-building residential CBL non-filers vs v1 clean filers (Top Decile vs IQR)
         audit_df = pl.read_parquet(audit_path)
@@ -482,6 +485,7 @@ def run_rt1_selection(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-1 Selection Bias & Complaint Yield.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
@@ -492,6 +496,7 @@ def main(argv: list[str] | None = None) -> int:
         v1_out_dir=args.v1_out_dir.resolve(),
         v2_raw_dir=args.v2_raw_dir.resolve(),
         v2_out_dir=args.v2_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

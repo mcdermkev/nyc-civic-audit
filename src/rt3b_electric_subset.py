@@ -13,6 +13,7 @@ import duckdb
 import numpy as np
 import polars as pl
 
+from src.boro import add_boro_argument, get_borough
 from src.receipts import verify_manifest
 from src.rt3_physics import _compare_top_vs_iqr
 from src.statute_classifier import classify_hmc_violation
@@ -57,15 +58,17 @@ def run_rt3b_electric_subset(
     v1_out_dir: Path,
     v2_out_dir: Path,
     v2_1_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Enumerate electric meter fields, run whole-building electric subset, and decompose non-thermal Class C."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_out_dir / "manifest.json", base_dir=v2_out_dir)
     v2_1_out_dir.mkdir(parents=True, exist_ok=True)
 
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (v1_raw_dir / "hpd_bronx.parquet").resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (v1_raw_dir / boro_spec.hpd_filename).resolve().as_posix()
     phys_path = (v2_out_dir / "rt3_building_physics.parquet").resolve().as_posix()
 
     con = duckdb.connect(":memory:")
@@ -308,6 +311,7 @@ def run_rt3b_electric_subset(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-3b Electric Metering Subset & Non-Thermal Decomposition.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2")
@@ -318,6 +322,7 @@ def main(argv: list[str] | None = None) -> int:
         v1_out_dir=args.v1_out_dir.resolve(),
         v2_out_dir=args.v2_out_dir.resolve(),
         v2_1_out_dir=args.v2_1_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

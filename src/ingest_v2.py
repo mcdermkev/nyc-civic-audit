@@ -19,6 +19,7 @@ import openpyxl
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from src.boro import add_boro_argument, get_borough
 from src.ingest import _normalize_bbl_py, _normalize_bin_py, download_socrata_to_parquet
 from src.receipts import (
     ManifestVerificationError,
@@ -61,6 +62,7 @@ def ingest_cbl_with_inspection(
     v2_raw_dir: Path,
     v2_out_dir: Path,
     timeout: float,
+    boro: int = 2,
 ) -> tuple[Path, dict[str, Any]]:
     """Acquire DOB CBL 2026 Excel (or fail with BLOCKED_MISSING_CBL) and convert to Parquet."""
     local_xlsx = v2_raw_dir / "cbl26.xlsx"
@@ -159,18 +161,19 @@ def ingest_cbl_with_inspection(
     v2_out_dir.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(":memory:")
     try:
+        boro_spec = get_borough(boro)
         out_posix = out_parquet.resolve().as_posix()
         col_c = con.execute(
-            f"SELECT ll97_pathway_col_c, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '2%' GROUP BY 1 ORDER BY 2 DESC"
+            f"SELECT ll97_pathway_col_c, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '{boro_spec.bin_like}' GROUP BY 1 ORDER BY 2 DESC"
         ).fetchall()
         col_d = con.execute(
-            f"SELECT ll97_pathway_col_d, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '2%' GROUP BY 1 ORDER BY 2 DESC"
+            f"SELECT ll97_pathway_col_d, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '{boro_spec.bin_like}' GROUP BY 1 ORDER BY 2 DESC"
         ).fetchall()
         col_e = con.execute(
-            f"SELECT ll84_coverage_col_e, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '2%' GROUP BY 1 ORDER BY 2 DESC"
+            f"SELECT ll84_coverage_col_e, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '{boro_spec.bin_like}' GROUP BY 1 ORDER BY 2 DESC"
         ).fetchall()
         col_f = con.execute(
-            f"SELECT ll84_coverage_col_f, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '2%' GROUP BY 1 ORDER BY 2 DESC"
+            f"SELECT ll84_coverage_col_f, COUNT(*) FROM read_parquet('{out_posix}') WHERE bin_7 LIKE '{boro_spec.bin_like}' GROUP BY 1 ORDER BY 2 DESC"
         ).fetchall()
     finally:
         con.close()
@@ -386,10 +389,12 @@ def download_complaints_sharded(
     out_parquet: Path,
     timeout: float,
     n_shards: int = 4,
+    boro: int = 2,
 ) -> dict[str, Any]:
-    """Download Bronx HPD Complaints & Problems (ygpa-z7cr) using 4 disjoint problem_id shards."""
+    """Download borough HPD Complaints & Problems (ygpa-z7cr) using 4 disjoint problem_id shards."""
+    boro_spec = get_borough(boro)
     dataset_id = "ygpa-z7cr"
-    where_clause = "borough='BRONX'"
+    where_clause = f"borough='{boro_spec.name_upper}'"
     tmp_dir = out_parquet.parent / ".tmp_hpd_complaints"
     if tmp_dir.exists():
         shutil.rmtree(tmp_dir)
@@ -541,6 +546,7 @@ def download_complaints_sharded(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Immutable v2 raw data ingestion.")
+    add_boro_argument(parser)
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v2-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2")
@@ -555,6 +561,7 @@ def main(argv: list[str] | None = None) -> int:
     verify_manifest(v1_manifest_path, base_dir=args.v1_raw_dir.resolve())
     v1_manifest_sha = sha256_file(v1_manifest_path)
 
+    boro_spec = get_borough(args.boro)
     v2_raw_dir = args.v2_raw_dir.resolve()
     v2_manifest_path = v2_raw_dir / "manifest.json"
     if v2_manifest_path.is_file() and args.skip_existing:
@@ -590,6 +597,7 @@ def main(argv: list[str] | None = None) -> int:
             v2_raw_dir=v2_raw_dir,
             v2_out_dir=args.v2_out_dir.resolve(),
             timeout=args.timeout,
+            boro=args.boro,
         )
     entries.append(
         make_entry(
@@ -601,8 +609,8 @@ def main(argv: list[str] | None = None) -> int:
         )
     )
 
-    # 2. HPD Registrations (tesw-yqqr, boroid=2)
-    reg_parquet = v2_raw_dir / "hpd_registrations_bronx.parquet"
+    # 2. HPD Registrations (tesw-yqqr, boroid=boro)
+    reg_parquet = v2_raw_dir / boro_spec.reg_filename
     if args.resume and reg_parquet.is_file():
         reg_rows = parquet_row_count(reg_parquet)
         reg_meta = {"dataset_id": "tesw-yqqr", "source_url": f"{SOCRATA_BASE}/tesw-yqqr.csv", "actual_rows": reg_rows}
@@ -610,8 +618,8 @@ def main(argv: list[str] | None = None) -> int:
     else:
         reg_meta = download_socrata_to_parquet(
             dataset_id="tesw-yqqr",
-            name="hpd_registrations_bronx",
-            where_clause="boroid=2",
+            name=f"hpd_registrations_{boro_spec.slug}",
+            where_clause=f"boroid={boro_spec.code}",
             out_parquet=reg_parquet,
             timeout=args.timeout,
         )
@@ -644,14 +652,14 @@ def main(argv: list[str] | None = None) -> int:
         )
     )
 
-    # 4. HPD Complaints & Problems (ygpa-z7cr, borough='BRONX', 4-shard keyset)
-    comp_parquet = v2_raw_dir / "hpd_complaints_bronx.parquet"
+    # 4. HPD Complaints & Problems (ygpa-z7cr, 4-shard keyset)
+    comp_parquet = v2_raw_dir / boro_spec.comp_filename
     if args.resume and comp_parquet.is_file():
         comp_rows = parquet_row_count(comp_parquet)
         comp_meta = {"dataset_id": "ygpa-z7cr", "source_url": f"{SOCRATA_BASE}/ygpa-z7cr.csv", "actual_rows": comp_rows}
         print(f"[RESUME] Reusing {comp_parquet.name} ({comp_rows:,} rows)", flush=True)
     else:
-        comp_meta = download_complaints_sharded(out_parquet=comp_parquet, timeout=args.timeout, n_shards=4)
+        comp_meta = download_complaints_sharded(out_parquet=comp_parquet, timeout=args.timeout, n_shards=4, boro=args.boro)
     entries.append(
         make_entry(
             comp_parquet,
@@ -666,7 +674,7 @@ def main(argv: list[str] | None = None) -> int:
         v2_manifest_path,
         entries,
         run_metadata={
-            "scope": "bronx_v2_red_team",
+            "scope": f"{boro_spec.slug}_v2_red_team",
             "v1_raw_dir": str(args.v1_raw_dir.resolve()),
             "v1_raw_manifest_sha256": v1_manifest_sha,
             "red_team_protocol_sha256": sha256_file(PROTOCOL_PATH) if PROTOCOL_PATH.is_file() else None,

@@ -16,6 +16,7 @@ import pandas as pd
 import polars as pl
 import statsmodels.api as sm
 
+from src.boro import add_boro_argument, get_borough
 from src.receipts import verify_manifest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -277,17 +278,19 @@ def run_rt2_portfolio_glm(
     v1_out_dir: Path,
     v2_raw_dir: Path,
     v2_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Execute RT-2 entity resolution, address blacklisting, and cluster-robust NB GLM."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
     v2_out_dir.mkdir(parents=True, exist_ok=True)
 
-    audit_path = (v1_out_dir / "bronx_bin_audit.parquet").resolve().as_posix()
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (v1_raw_dir / "hpd_bronx.parquet").resolve().as_posix()
-    reg_path = (v2_raw_dir / "hpd_registrations_bronx.parquet").resolve().as_posix()
+    audit_path = (v1_out_dir / boro_spec.audit_filename).resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (v1_raw_dir / boro_spec.hpd_filename).resolve().as_posix()
+    reg_path = (v2_raw_dir / boro_spec.reg_filename).resolve().as_posix()
     contacts_path = (v2_raw_dir / "hpd_contacts.parquet").resolve().as_posix()
     cbl_path = (v2_raw_dir / "dob_cbl_2026.parquet").resolve().as_posix()
 
@@ -301,7 +304,7 @@ def run_rt2_portfolio_glm(
                 TRIM(registrationid) AS registrationid,
                 TRIM(buildingid) AS buildingid
             FROM read_parquet('{reg_path}')
-            WHERE REGEXP_MATCHES(REGEXP_REPLACE(REGEXP_REPLACE(TRIM(COALESCE(bin, '')), '\\.0+$', ''), '[^0-9]', '', 'g'), '^2[0-9]{{6}}$')
+            WHERE REGEXP_MATCHES(REGEXP_REPLACE(REGEXP_REPLACE(TRIM(COALESCE(bin, '')), '\\.0+$', ''), '[^0-9]', '', 'g'), '{boro_spec.bin_regex}')
             QUALIFY ROW_NUMBER() OVER (
                 PARTITION BY REGEXP_REPLACE(REGEXP_REPLACE(TRIM(COALESCE(bin, '')), '\\.0+$', ''), '[^0-9]', '', 'g')
                 ORDER BY TRY_CAST(lastregistrationdate AS DATE) DESC NULLS LAST, TRY_CAST(registrationid AS BIGINT) DESC NULLS LAST
@@ -352,7 +355,7 @@ def run_rt2_portfolio_glm(
                         ELSE 'NOT_IN_LL97_CBL'
                     END AS cbl_pathway
                 FROM read_parquet('{cbl_path}')
-                WHERE bin_7 LIKE '2%'
+                WHERE bin_7 LIKE '{boro_spec.bin_like}'
                 QUALIFY ROW_NUMBER() OVER (PARTITION BY bin_7 ORDER BY bbl_10 NULLS LAST) = 1
             )
             SELECT
@@ -554,6 +557,7 @@ def run_rt2_portfolio_glm(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-2 Portfolio Clustering & Negative Binomial GLM.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
@@ -564,6 +568,7 @@ def main(argv: list[str] | None = None) -> int:
         v1_out_dir=args.v1_out_dir.resolve(),
         v2_raw_dir=args.v2_raw_dir.resolve(),
         v2_out_dir=args.v2_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

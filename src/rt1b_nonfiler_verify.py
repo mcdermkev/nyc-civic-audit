@@ -12,6 +12,7 @@ import duckdb
 import numpy as np
 import polars as pl
 
+from src.boro import add_boro_argument, get_borough
 from src.rt1_selection import _two_group_compare
 from src.receipts import verify_manifest
 
@@ -26,8 +27,10 @@ def run_rt1b_nonfiler_verify(
     v2_out_dir: Path,
     v2_1_raw_dir: Path,
     v2_1_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Verify pre-1940 CBL non-filers, profile 1980+ non-filers, and label the 159 other non-filers."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
@@ -35,13 +38,13 @@ def run_rt1b_nonfiler_verify(
     verify_manifest(v2_1_raw_dir / "manifest.json", base_dir=v2_1_raw_dir)
     v2_1_out_dir.mkdir(parents=True, exist_ok=True)
 
-    nf_path = (v2_out_dir / "cbl_nonfilers_bronx.parquet").resolve().as_posix()
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    pluto_path = (v1_raw_dir / "pluto_bronx.parquet").resolve().as_posix()
-    reg_path = (v2_raw_dir / "hpd_registrations_bronx.parquet").resolve().as_posix()
-    vac_path = (v2_1_raw_dir / "hpd_vacate_orders_bronx.parquet").resolve().as_posix()
-    dob_path = (v2_1_raw_dir / "dob_major_jobs_bronx.parquet").resolve().as_posix()
-    audit_path = (v1_out_dir / "bronx_bin_audit.parquet").resolve().as_posix()
+    nf_path = (v2_out_dir / boro_spec.cbl_nonfilers_filename).resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    pluto_path = (v1_raw_dir / boro_spec.pluto_filename).resolve().as_posix()
+    reg_path = (v2_raw_dir / boro_spec.reg_filename).resolve().as_posix()
+    vac_path = (v2_1_raw_dir / boro_spec.vac_filename).resolve().as_posix()
+    dob_path = (v2_1_raw_dir / boro_spec.dob_jobs_filename).resolve().as_posix()
+    audit_path = (v1_out_dir / boro_spec.audit_filename).resolve().as_posix()
 
     con = duckdb.connect(":memory:")
     try:
@@ -59,7 +62,7 @@ def run_rt1b_nonfiler_verify(
                     FROM read_parquet('{ll84_path}')
                     WHERE TRY_CAST(report_year AS INTEGER) = 2024
                 )
-                WHERE REGEXP_MATCHES(tok, '^2[0-9]{{9}}$')
+                WHERE REGEXP_MATCHES(tok, '{boro_spec.bbl_regex}')
                 GROUP BY 1
             ),
             ll84_bbl_25 AS (
@@ -69,7 +72,7 @@ def run_rt1b_nonfiler_verify(
                     FROM read_parquet('{ll84_path}')
                     WHERE TRY_CAST(report_year AS INTEGER) = 2025
                 )
-                WHERE REGEXP_MATCHES(tok, '^2[0-9]{{9}}$')
+                WHERE REGEXP_MATCHES(tok, '{boro_spec.bbl_regex}')
             ),
             pluto_extra AS (
                 SELECT
@@ -386,6 +389,7 @@ def run_rt1b_nonfiler_verify(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-1b Non-Filer Delinquency Verification.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
@@ -400,6 +404,7 @@ def main(argv: list[str] | None = None) -> int:
         v2_out_dir=args.v2_out_dir.resolve(),
         v2_1_raw_dir=args.v2_1_raw_dir.resolve(),
         v2_1_out_dir=args.v2_1_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

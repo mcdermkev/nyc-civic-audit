@@ -10,6 +10,7 @@ from typing import Any
 
 import duckdb
 
+from src.boro import ALL_SENTINEL_BINS, add_boro_argument, get_borough
 from src.receipts import verify_manifest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -36,14 +37,15 @@ def _query_dicts(con: duckdb.DuckDBPyConnection, sql: str) -> list[dict[str, Any
     return [dict(zip(cols, row)) for row in rows]
 
 
-def run_profile(raw_dir: Path, out_dir: Path) -> dict[str, Any]:
+def run_profile(raw_dir: Path, out_dir: Path, boro: int = 2) -> dict[str, Any]:
     """Run read-only Step 0 profiling against verified raw Parquets."""
+    boro_spec = get_borough(boro)
     manifest = verify_manifest(raw_dir / "manifest.json", base_dir=raw_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    ll84_path = (raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (raw_dir / "hpd_bronx.parquet").resolve().as_posix()
-    pluto_path = (raw_dir / "pluto_bronx.parquet").resolve().as_posix()
+    ll84_path = (raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (raw_dir / boro_spec.hpd_filename).resolve().as_posix()
+    pluto_path = (raw_dir / boro_spec.pluto_filename).resolve().as_posix()
 
     con = duckdb.connect(":memory:")
     try:
@@ -336,12 +338,13 @@ def run_profile(raw_dir: Path, out_dir: Path) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Step 0 read-only raw data profiler.")
+    add_boro_argument(parser)
     parser.add_argument("--raw-dir", type=Path, default=None, help="Raw snapshot directory (defaults to latest under data/raw)")
     parser.add_argument("--out-dir", type=Path, default=REPO_ROOT / "data" / "out", help="Output directory")
     args = parser.parse_args(argv)
 
     raw_dir = args.raw_dir.resolve() if args.raw_dir else find_latest_raw_dir(REPO_ROOT / "data" / "raw")
-    run_profile(raw_dir, args.out_dir.resolve())
+    run_profile(raw_dir, args.out_dir.resolve(), boro=args.boro)
     return 0
 
 

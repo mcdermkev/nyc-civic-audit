@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from src.boro import add_boro_argument, get_borough
 from src.ingest import download_socrata_to_parquet
 from src.receipts import (
     ManifestVerificationError,
@@ -24,6 +25,7 @@ PROTOCOL_PATH = REPO_ROOT / "RED_TEAM_PROTOCOL.md"
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Immutable v2.1 raw data ingestion (HPD Vacate + DOB Major Jobs).")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
     parser.add_argument("--v2-1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2_1-2026-12-11")
@@ -54,19 +56,20 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         shutil.rmtree(raw_dir)
 
+    boro_spec = get_borough(args.boro)
     raw_dir.mkdir(parents=True, exist_ok=True)
     datasets = [
         {
-            "name": "hpd_vacate_orders_bronx",
+            "name": f"hpd_vacate_orders_{boro_spec.slug}",
             "dataset_id": "tb8q-a3ar",
-            "where": "boro_short_name='BX'",
-            "filename": "hpd_vacate_orders_bronx.parquet",
+            "where": f"boro_short_name='{boro_spec.pluto_code}'",
+            "filename": boro_spec.vac_filename,
         },
         {
-            "name": "dob_major_jobs_bronx",
+            "name": f"dob_major_jobs_{boro_spec.slug}",
             "dataset_id": "ic3t-wcy2",
-            "where": "borough='BRONX' AND job_type IN ('A1', 'DM', 'NB')",
-            "filename": "dob_major_jobs_bronx.parquet",
+            "where": f"borough='{boro_spec.dob_jobs_upper}' AND job_type IN ('A1', 'DM', 'NB')",
+            "filename": boro_spec.dob_jobs_filename,
         },
     ]
 
@@ -94,7 +97,7 @@ def main(argv: list[str] | None = None) -> int:
         manifest_path,
         entries,
         run_metadata={
-            "scope": "bronx_v2_1_micro_audits",
+            "scope": f"{boro_spec.slug}_v2_1_micro_audits",
             "v1_raw_manifest_sha256": sha256_file(v1_manifest),
             "v2_raw_manifest_sha256": sha256_file(v2_manifest),
             "red_team_protocol_sha256": sha256_file(PROTOCOL_PATH) if PROTOCOL_PATH.is_file() else None,

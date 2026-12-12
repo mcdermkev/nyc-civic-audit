@@ -17,6 +17,7 @@ import openpyxl
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from src.boro import add_boro_argument, get_borough
 from src.receipts import (
     ManifestVerificationError,
     make_entry,
@@ -378,7 +379,8 @@ def main(argv: list[str] | None = None) -> int:
         help="Snapshot date folder under data/raw/ (YYYY-MM-DD)",
     )
     parser.add_argument("--raw-root", type=Path, default=REPO_ROOT / "data" / "raw")
-    parser.add_argument("--citywide", action="store_true", help="Download full citywide tables instead of Bronx pilot")
+    add_boro_argument(parser)
+    parser.add_argument("--citywide", action="store_true", help="Download full citywide tables instead of borough pilot")
     parser.add_argument("--cbl-xlsx", type=Path, default=None, help="Optional path to DOB Sustainability Law CBL 2026 .xlsx")
     parser.add_argument("--skip-existing", action="store_true", help="Reuse verified existing raw snapshot if present")
     parser.add_argument("--force", action="store_true", help="Overwrite existing date snapshot")
@@ -387,7 +389,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     target_dir = (args.raw_root / args.date).resolve()
     manifest_path = target_dir / "manifest.json"
-    scope = "citywide" if args.citywide else "bronx"
+    boro_spec = get_borough(args.boro)
+    scope = "citywide" if args.citywide else boro_spec.slug
 
     if manifest_path.exists() and args.skip_existing:
         try:
@@ -436,21 +439,19 @@ def main(argv: list[str] | None = None) -> int:
         {
             "name": f"ll84_{scope}",
             "dataset_id": "5zyy-y8am",
-            "where": None
-            if args.citywide
-            else "upper(borough)='BRONX' OR nyc_borough_block_and_lot like '2%' OR nyc_building_identification like '2%'",
+            "where": None if args.citywide else boro_spec.ll84_socrata_where,
             "filename": f"ll84_{scope}.parquet",
         },
         {
             "name": f"hpd_{scope}",
             "dataset_id": "wvxf-dwi5",
-            "where": None if args.citywide else "boroid=2",
+            "where": None if args.citywide else f"boroid={boro_spec.code}",
             "filename": f"hpd_{scope}.parquet",
         },
         {
             "name": f"pluto_{scope}",
             "dataset_id": "64uk-42ks",
-            "where": None if args.citywide else "borough='BX'",
+            "where": None if args.citywide else f"borough='{boro_spec.pluto_code}'",
             "filename": f"pluto_{scope}.parquet",
         },
     ]

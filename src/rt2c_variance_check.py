@@ -11,6 +11,7 @@ from typing import Any
 import numpy as np
 import polars as pl
 
+from src.boro import add_boro_argument, get_borough
 from src.receipts import verify_manifest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -65,8 +66,10 @@ def run_rt2c_variance_check(
     *,
     v2_out_dir: Path,
     v2_1b_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Compute log(thermal_eui) variance decomposition and ops cross-owner distribution."""
+    get_borough(boro)
     verify_manifest(v2_out_dir / "manifest.json", base_dir=v2_out_dir)
     v2_1b_out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -215,10 +218,11 @@ def run_rt2c_variance_check(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-2c Within-Owner Variance & Ops Cross-Owner Check.")
+    add_boro_argument(parser)
     parser.add_argument("--v2-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2")
     parser.add_argument("--v2-1b-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2_1b")
     args = parser.parse_args(argv)
-    run_rt2c_variance_check(v2_out_dir=args.v2_out_dir.resolve(), v2_1b_out_dir=args.v2_1b_out_dir.resolve())
+    run_rt2c_variance_check(v2_out_dir=args.v2_out_dir.resolve(), v2_1b_out_dir=args.v2_1b_out_dir.resolve(), boro=args.boro)
     return 0
 
 

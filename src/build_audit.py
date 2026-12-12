@@ -16,6 +16,7 @@ import numpy as np
 import polars as pl
 from scipy.stats import mannwhitneyu
 
+from src.boro import add_boro_argument, get_borough
 from src.profile_raw import find_latest_raw_dir, run_profile
 from src.receipts import ManifestVerificationError, make_entry, sha256_file, verify_manifest, write_manifest
 
@@ -316,8 +317,10 @@ def run_build_audit(
     *,
     strict_guards: bool = False,
     custom_sql_path: Path | None = None,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Execute SQL pipeline, enforce fail-closed guards via atomic staging, and sign outputs."""
+    boro_spec = get_borough(boro)
     raw_manifest_path = raw_dir / "manifest.json"
     try:
         verify_manifest(raw_manifest_path, base_dir=raw_dir)
@@ -331,12 +334,12 @@ def run_build_audit(
             target_year = int(prof["recommended_report_year"])
         else:
             out_dir.mkdir(parents=True, exist_ok=True)
-            prof = run_profile(raw_dir, out_dir)
+            prof = run_profile(raw_dir, out_dir, boro=boro)
             target_year = int(prof["recommended_report_year"])
 
-    ll84_path = (raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (raw_dir / "hpd_bronx.parquet").resolve().as_posix()
-    pluto_path = (raw_dir / "pluto_bronx.parquet").resolve().as_posix()
+    ll84_path = (raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (raw_dir / boro_spec.hpd_filename).resolve().as_posix()
+    pluto_path = (raw_dir / boro_spec.pluto_filename).resolve().as_posix()
     cbl_file = raw_dir / "dob_cbl_2026.parquet"
     sql_file = custom_sql_path.resolve() if custom_sql_path else SQL_PATH
 
@@ -346,6 +349,9 @@ def run_build_audit(
         con = duckdb.connect(":memory:")
         try:
             con.execute(f"SET VARIABLE target_year = {int(target_year)}")
+            con.execute(f"SET VARIABLE target_boro_name = '{boro_spec.name_upper}'")
+            con.execute(f"SET VARIABLE target_boro_alt_name = '{boro_spec.name_alt_upper}'")
+            con.execute(f"SET VARIABLE target_boro_prefix = '{boro_spec.code_str}'")
             con.execute(f"CREATE OR REPLACE TEMP VIEW raw_ll84 AS SELECT * FROM read_parquet('{ll84_path}')")
             con.execute(f"CREATE OR REPLACE TEMP VIEW raw_hpd AS SELECT * FROM read_parquet('{hpd_path}')")
             con.execute(f"CREATE OR REPLACE TEMP VIEW raw_pluto AS SELECT * FROM read_parquet('{pluto_path}')")
@@ -414,8 +420,8 @@ def run_build_audit(
                     raise AuditInvariantError("ERR_BBL_BIN_SWAP", f"Found {swapped} BBL/BIN borough mismatches in bronx_bin_audit")
 
             excl_out = stage_dir / "exclusion_ledger.parquet"
-            audit_out = stage_dir / "bronx_bin_audit.parquet"
-            campus_out = stage_dir / "bronx_campus_ledger.parquet"
+            audit_out = stage_dir / boro_spec.audit_filename
+            campus_out = stage_dir / boro_spec.campus_ledger_filename
             excl_csv = stage_dir / "exclusion_ledger_summary.csv"
             hpd_csv = stage_dir / "hpd_status_matrix.csv"
 
@@ -466,8 +472,8 @@ def run_build_audit(
             shutil.rmtree(stage_dir, ignore_errors=True)
 
     excl_out = out_dir / "exclusion_ledger.parquet"
-    audit_out = out_dir / "bronx_bin_audit.parquet"
-    campus_out = out_dir / "bronx_campus_ledger.parquet"
+    audit_out = out_dir / boro_spec.audit_filename
+    campus_out = out_dir / boro_spec.campus_ledger_filename
     excl_csv = out_dir / "exclusion_ledger_summary.csv"
     hpd_csv = out_dir / "hpd_status_matrix.csv"
 
@@ -531,7 +537,7 @@ def run_build_audit(
     summary_json = out_dir / "audit_summary.json"
     summary_json.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
-    briefing_md = out_dir / "bronx_briefing.md"
+    briefing_md = out_dir / boro_spec.briefing_filename
     briefing_md.write_text(_render_briefing(summary, audit_df, campus_df), encoding="utf-8")
 
     # Manifest for all outputs in data/out
@@ -571,6 +577,7 @@ def run_build_audit(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run deterministic DuckDB audit pipeline.")
+    add_boro_argument(parser)
     parser.add_argument("--raw-dir", type=Path, default=None, help="Raw snapshot directory")
     parser.add_argument("--out-dir", type=Path, default=REPO_ROOT / "data" / "out", help="Output directory")
     parser.add_argument("--year", type=int, default=None, help="Override LL84 report_year (default: from raw_profile.json)")
@@ -586,6 +593,7 @@ def main(argv: list[str] | None = None) -> int:
             target_year=args.year,
             strict_guards=args.strict_guards,
             custom_sql_path=args.custom_sql,
+            boro=args.boro,
         )
     except AuditInvariantError as exc:
         print(f"[FAIL] {exc}", file=sys.stderr)

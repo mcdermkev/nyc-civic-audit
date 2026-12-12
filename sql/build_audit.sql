@@ -70,12 +70,15 @@ WITH parsed AS (
     FROM raw_ll84
     WHERE TRY_CAST(report_year AS INTEGER) = getvariable('target_year')
       AND (
-          UPPER(TRIM(COALESCE(borough, ''))) = 'BRONX'
+          UPPER(TRIM(COALESCE(borough, ''))) IN (
+              COALESCE(CAST(getvariable('target_boro_name') AS VARCHAR), 'BRONX'),
+              COALESCE(CAST(getvariable('target_boro_alt_name') AS VARCHAR), 'BRONX')
+          )
           OR (
               NULLIF(TRIM(COALESCE(borough, '')), '') IS NULL
               AND (
-                  TRIM(COALESCE(nyc_borough_block_and_lot, '')) LIKE '2%'
-                  OR TRIM(COALESCE(nyc_building_identification, '')) LIKE '2%'
+                  TRIM(COALESCE(nyc_borough_block_and_lot, '')) LIKE COALESCE(CAST(getvariable('target_boro_prefix') AS VARCHAR), '2') || '%'
+                  OR TRIM(COALESCE(nyc_building_identification, '')) LIKE COALESCE(CAST(getvariable('target_boro_prefix') AS VARCHAR), '2') || '%'
               )
           )
       )
@@ -106,7 +109,7 @@ SELECT
     CASE
         WHEN NOT n.is_multi_bin_delim
              AND REGEXP_MATCHES(n.bin_digits, '^[1-5][0-9]{6}$')
-             AND n.bin_digits NOT IN ('1000000','2000000','3000000','4000000','5000000','2999999','3999999')
+             AND n.bin_digits NOT IN ('1000000','2000000','3000000','4000000','5000000','1999999','2999999','3999999','4999999','5999999')
         THEN n.bin_digits
         ELSE NULL
     END AS bin_7,
@@ -120,7 +123,7 @@ SELECT
         WHEN n.is_multi_bin_delim THEN 'multi_bin_delimiter'
         WHEN NULLIF(n.raw_bin, '') IS NULL OR LOWER(n.raw_bin) = 'not available' THEN 'missing_bin'
         WHEN NOT REGEXP_MATCHES(n.bin_digits, '^[1-5][0-9]{6}$')
-             OR n.bin_digits IN ('1000000','2000000','3000000','4000000','5000000','2999999','3999999')
+             OR n.bin_digits IN ('1000000','2000000','3000000','4000000','5000000','1999999','2999999','3999999','4999999','5999999')
         THEN 'invalid_or_placeholder_bin'
         ELSE 'valid'
     END AS bin_issue_type,
@@ -132,7 +135,7 @@ SELECT
     (
         n.is_multi_bin_delim
         OR NOT REGEXP_MATCHES(n.bin_digits, '^[1-5][0-9]{6}$')
-        OR n.bin_digits IN ('1000000','2000000','3000000','4000000','5000000','2999999','3999999')
+        OR n.bin_digits IN ('1000000','2000000','3000000','4000000','5000000','1999999','2999999','3999999','4999999','5999999')
     ) AS flag_multi_or_invalid_bin,
     -- Deterministic LL97 2024-2029 emissions (1 RCNY § 103-14)
     CASE
@@ -254,7 +257,7 @@ valid_bin AS (
         (vstatus IN ('close', 'closed')) AS is_closed
     FROM norm
     WHERE REGEXP_MATCHES(bin_7, '^[1-5][0-9]{6}$')
-      AND bin_7 NOT IN ('1000000','2000000','3000000','4000000','5000000','2999999','3999999')
+      AND bin_7 NOT IN ('1000000','2000000','3000000','4000000','5000000','1999999','2999999','3999999','4999999','5999999')
 )
 SELECT
     bin_7,

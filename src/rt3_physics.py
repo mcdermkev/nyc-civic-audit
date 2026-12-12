@@ -15,6 +15,7 @@ import polars as pl
 import statsmodels.api as sm
 from scipy.stats import mannwhitneyu
 
+from src.boro import add_boro_argument, get_borough
 from src.build_audit import N_PERMUTATIONS, RNG_SEED, _permutation_pvalue_two_sided
 from src.receipts import verify_manifest
 
@@ -106,16 +107,18 @@ def run_rt3_physics(
     v1_out_dir: Path,
     v2_raw_dir: Path,
     v2_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Execute RT-3 physics falsification tests."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
     v2_out_dir.mkdir(parents=True, exist_ok=True)
 
-    audit_path = (v1_out_dir / "bronx_bin_audit.parquet").resolve().as_posix()
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
-    hpd_path = (v1_raw_dir / "hpd_bronx.parquet").resolve().as_posix()
+    audit_path = (v1_out_dir / boro_spec.audit_filename).resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
+    hpd_path = (v1_raw_dir / boro_spec.hpd_filename).resolve().as_posix()
     statute_path = (v2_out_dir / "bin_statute_counts.parquet").resolve().as_posix()
     clusters_path = (v2_out_dir / "bin_clusters.parquet").resolve().as_posix()
 
@@ -380,6 +383,7 @@ def run_rt3_physics(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="RT-3 Physics Falsification.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
@@ -390,6 +394,7 @@ def main(argv: list[str] | None = None) -> int:
         v1_out_dir=args.v1_out_dir.resolve(),
         v2_raw_dir=args.v2_raw_dir.resolve(),
         v2_out_dir=args.v2_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

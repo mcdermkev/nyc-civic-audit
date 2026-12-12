@@ -15,6 +15,7 @@ import numpy as np
 import polars as pl
 from scipy.stats import mannwhitneyu
 
+from src.boro import add_boro_argument, get_borough
 from src.build_audit import N_PERMUTATIONS, RNG_SEED, _permutation_pvalue_two_sided
 from src.receipts import verify_manifest
 
@@ -48,19 +49,21 @@ def run_campus_profile(
     v1_out_dir: Path,
     v2_raw_dir: Path,
     v2_1_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Deduplicate campus ledger to unique campus/BBL entities and aggregate BIN-level HPD counts."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v1_out_dir / "manifest.json", base_dir=v1_out_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
     v2_1_out_dir.mkdir(parents=True, exist_ok=True)
 
-    campus_path = (v1_out_dir / "bronx_campus_ledger.parquet").resolve().as_posix()
-    pluto_path = (v1_raw_dir / "pluto_bronx.parquet").resolve().as_posix()
-    hpd_path = (v1_raw_dir / "hpd_bronx.parquet").resolve().as_posix()
-    ll84_path = (v1_raw_dir / "ll84_bronx.parquet").resolve().as_posix()
+    campus_path = (v1_out_dir / boro_spec.campus_ledger_filename).resolve().as_posix()
+    pluto_path = (v1_raw_dir / boro_spec.pluto_filename).resolve().as_posix()
+    hpd_path = (v1_raw_dir / boro_spec.hpd_filename).resolve().as_posix()
+    ll84_path = (v1_raw_dir / boro_spec.ll84_filename).resolve().as_posix()
     cbl_path = (v2_raw_dir / "dob_cbl_2026.parquet").resolve().as_posix()
-    reg_path = (v2_raw_dir / "hpd_registrations_bronx.parquet").resolve().as_posix()
+    reg_path = (v2_raw_dir / boro_spec.reg_filename).resolve().as_posix()
 
     campus_df = pl.read_parquet(campus_path)
     all_pids = set(campus_df["property_id"].to_list())
@@ -86,7 +89,7 @@ def run_campus_profile(
                 TRY_CAST(numbldgs AS INTEGER) AS numbldgs,
                 TRY_CAST(bldgarea AS DOUBLE) AS bldgarea
             FROM read_parquet('{pluto_path}')
-            WHERE REGEXP_MATCHES(REGEXP_REPLACE(REGEXP_REPLACE(TRIM(bbl), '\\.0+$', ''), '[^0-9]', '', 'g'), '^2[0-9]{{9}}$')
+            WHERE REGEXP_MATCHES(REGEXP_REPLACE(REGEXP_REPLACE(TRIM(bbl), '\\.0+$', ''), '[^0-9]', '', 'g'), '{boro_spec.bbl_regex}')
             QUALIFY ROW_NUMBER() OVER (PARTITION BY REGEXP_REPLACE(REGEXP_REPLACE(TRIM(bbl), '\\.0+$', ''), '[^0-9]', '', 'g') ORDER BY bbl) = 1
             """
         ).pl()
@@ -94,7 +97,7 @@ def run_campus_profile(
         bbl_to_bins_df = con.execute(
             f"""
             SELECT DISTINCT bbl_10, bin_7 FROM (
-                SELECT bbl_10, bin_7 FROM read_parquet('{cbl_path}') WHERE bin_7 LIKE '2%' AND bbl_10 LIKE '2%'
+                SELECT bbl_10, bin_7 FROM read_parquet('{cbl_path}') WHERE bin_7 LIKE '{boro_spec.bin_like}' AND bbl_10 LIKE '{boro_spec.bbl_like}'
                 UNION
                 SELECT
                     REGEXP_REPLACE(REGEXP_REPLACE(TRIM(COALESCE(bbl, '')), '\\.0+$', ''), '[^0-9]', '', 'g') AS bbl_10,
@@ -102,13 +105,13 @@ def run_campus_profile(
                 FROM read_parquet('{hpd_path}')
                 UNION
                 SELECT
-                    '2' || LPAD(TRIM(CAST(block AS VARCHAR)), 5, '0') || LPAD(TRIM(CAST(lot AS VARCHAR)), 4, '0') AS bbl_10,
+                    '{boro_spec.code_str}' || LPAD(TRIM(CAST(block AS VARCHAR)), 5, '0') || LPAD(TRIM(CAST(lot AS VARCHAR)), 4, '0') AS bbl_10,
                     REGEXP_REPLACE(REGEXP_REPLACE(TRIM(COALESCE(bin, '')), '\\.0+$', ''), '[^0-9]', '', 'g') AS bin_7
                 FROM read_parquet('{reg_path}')
             )
-            WHERE REGEXP_MATCHES(bbl_10, '^2[0-9]{{9}}$')
-              AND REGEXP_MATCHES(bin_7, '^2[0-9]{{6}}$')
-              AND bin_7 NOT IN ('2000000', '2999999')
+            WHERE REGEXP_MATCHES(bbl_10, '{boro_spec.bbl_regex}')
+              AND REGEXP_MATCHES(bin_7, '{boro_spec.bin_regex}')
+              AND bin_7 NOT IN {boro_spec.sentinel_bins_sql}
             """
         ).pl()
 
@@ -121,14 +124,14 @@ def run_campus_profile(
                 SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'C' AND LOWER(TRIM(COALESCE(violationstatus, ''))) = 'open' AND (UPPER(COALESCE(currentstatus, '')) LIKE '%NO ACCESS%') THEN 1 ELSE 0 END) AS open_no_access_class_c
             FROM read_parquet('{hpd_path}')
             GROUP BY 1
-            HAVING REGEXP_MATCHES(bin_7, '^2[0-9]{{6}}$')
-               AND bin_7 NOT IN ('2000000', '2999999')
+            HAVING REGEXP_MATCHES(bin_7, '{boro_spec.bin_regex}')
+               AND bin_7 NOT IN {boro_spec.sentinel_bins_sql}
             """
         ).pl()
 
         cbl_ll84_bins = set(
             con.execute(
-                f"SELECT DISTINCT bin_7 FROM read_parquet('{cbl_path}') WHERE bin_7 LIKE '2%' AND UPPER(TRIM(COALESCE(ll84_coverage_col_e, ''))) = 'Y'"
+                f"SELECT DISTINCT bin_7 FROM read_parquet('{cbl_path}') WHERE bin_7 LIKE '{boro_spec.bin_like}' AND UPPER(TRIM(COALESCE(ll84_coverage_col_e, ''))) = 'Y'"
             )
             .pl()["bin_7"]
             .to_list()
@@ -142,8 +145,8 @@ def run_campus_profile(
                     FROM read_parquet('{ll84_path}')
                     WHERE TRY_CAST(report_year AS INTEGER) = 2024
                 )
-                WHERE REGEXP_MATCHES(tok, '^2[0-9]{{6}}$')
-                  AND tok NOT IN ('2000000', '2999999')
+                WHERE REGEXP_MATCHES(tok, '{boro_spec.bin_regex}')
+                  AND tok NOT IN {boro_spec.sentinel_bins_sql}
                 """
             )
             .pl()["bin_7"]
@@ -178,7 +181,7 @@ def run_campus_profile(
         bbl_tokens = []
         for tok in re.split(r"[,;/\s]+", raw_bbl_str.strip()):
             digits = re.sub(r"[^0-9]", "", re.sub(r"\.0+$", "", tok))
-            if re.match(r"^2[0-9]{9}$", digits):
+            if re.match(boro_spec.bbl_regex, digits):
                 bbl_tokens.append(digits)
                 uf.union(row_node, f"BBL:{digits}")
 
@@ -187,7 +190,7 @@ def run_campus_profile(
         bin_tokens = set()
         for tok in re.split(r"[,;/\s]+", raw_bin_str.strip()):
             digits = re.sub(r"[^0-9]", "", re.sub(r"\.0+$", "", tok))
-            if re.match(r"^2[0-9]{6}$", digits) and digits not in ("2000000", "2999999"):
+            if re.match(boro_spec.bin_regex, digits) and digits not in boro_spec.sentinel_bins:
                 bin_tokens.add(digits)
         for bbl_t in bbl_tokens:
             bin_tokens |= bbl_to_bins.get(bbl_t, set())
@@ -398,6 +401,7 @@ def run_campus_profile(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Deduplicated Campus-Tier Profile.")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v1-out-dir", type=Path, default=REPO_ROOT / "data" / "out")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
@@ -408,6 +412,7 @@ def main(argv: list[str] | None = None) -> int:
         v1_out_dir=args.v1_out_dir.resolve(),
         v2_raw_dir=args.v2_raw_dir.resolve(),
         v2_1_out_dir=args.v2_1_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 

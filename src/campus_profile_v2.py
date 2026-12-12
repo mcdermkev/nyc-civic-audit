@@ -14,6 +14,7 @@ import numpy as np
 import polars as pl
 from scipy.stats import mannwhitneyu
 
+from src.boro import add_boro_argument, get_borough
 from src.build_audit import N_PERMUTATIONS, RNG_SEED, _permutation_pvalue_two_sided
 from src.receipts import verify_manifest
 
@@ -84,8 +85,10 @@ def run_campus_profile_v2(
     v2_raw_dir: Path,
     v2_1_out_dir: Path,
     v2_1b_out_dir: Path,
+    boro: int = 2,
 ) -> dict[str, Any]:
     """Stratify the 408 deduplicated campus entities by jurisdiction and evaluate H3."""
+    boro_spec = get_borough(boro)
     verify_manifest(v1_raw_dir / "manifest.json", base_dir=v1_raw_dir)
     verify_manifest(v2_raw_dir / "manifest.json", base_dir=v2_raw_dir)
     verify_manifest(v2_1_out_dir / "manifest.json", base_dir=v2_1_out_dir)
@@ -93,7 +96,7 @@ def run_campus_profile_v2(
 
     ent_path = (v2_1_out_dir / "campus_entities.parquet").resolve().as_posix()
     ebins_path = (v2_1_out_dir / "campus_entity_bins.parquet").resolve().as_posix()
-    pluto_path = (v1_raw_dir / "pluto_bronx.parquet").resolve().as_posix()
+    pluto_path = (v1_raw_dir / boro_spec.pluto_filename).resolve().as_posix()
     cbl_path = (v2_raw_dir / "dob_cbl_2026.parquet").resolve().as_posix()
 
     con = duckdb.connect(":memory:")
@@ -158,7 +161,7 @@ def run_campus_profile_v2(
                          THEN 'CP' || TRIM(ll97_pathway_col_d)
                          ELSE 'NOT_LL97' END AS cbl_pathway
                 FROM read_parquet('{cbl_path}')
-                WHERE bin_7 LIKE '2%'
+                WHERE bin_7 LIKE '{boro_spec.bin_like}'
                 QUALIFY ROW_NUMBER() OVER (PARTITION BY bin_7 ORDER BY bbl_10 NULLS LAST) = 1
             )
             SELECT eb.campus_entity_id, eb.bin_7, COALESCE(cbl.cbl_pathway, 'NOT_IN_CBL') AS cbl_pathway
@@ -318,6 +321,7 @@ def run_campus_profile_v2(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Campus Jurisdiction Stratification (v2.1b).")
+    add_boro_argument(parser)
     parser.add_argument("--v1-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "2026-12-11")
     parser.add_argument("--v2-raw-dir", type=Path, default=REPO_ROOT / "data" / "raw" / "v2-2026-12-11")
     parser.add_argument("--v2-1-out-dir", type=Path, default=REPO_ROOT / "data" / "out" / "v2_1")
@@ -328,6 +332,7 @@ def main(argv: list[str] | None = None) -> int:
         v2_raw_dir=args.v2_raw_dir.resolve(),
         v2_1_out_dir=args.v2_1_out_dir.resolve(),
         v2_1b_out_dir=args.v2_1b_out_dir.resolve(),
+        boro=args.boro,
     )
     return 0
 
