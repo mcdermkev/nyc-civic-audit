@@ -105,6 +105,14 @@
       "utc_timestamp": "2026-12-12T01:20:22Z"
     },
     {
+      "path": "gold_set_150_labeled.csv",
+      "row_count": 150,
+      "sha256": "2853011b4140eb8db161a7ff9179beb1af571bc7d9048a51a4ea8f676ccc73cb",
+      "size_bytes": 43088,
+      "source": "human_blind_labeling",
+      "utc_timestamp": "2026-12-12T16:52:56Z"
+    },
+    {
       "path": "gold_set_150_unlabeled.csv",
       "row_count": null,
       "sha256": "a7b902a75f16fab2610b1752b84c4181009df9d61e14487aa50ac80634114686",
@@ -193,7 +201,7 @@
       "utc_timestamp": "2026-12-12T01:20:22Z"
     }
   ],
-  "generated_utc": "2026-12-12T01:20:22Z",
+  "generated_utc": "2026-12-12T16:52:56Z",
   "run_metadata": {
     "git_branch": "feat/v2-red-team",
     "git_commit": "a1a6d375204f0bb5f369beee7066c78025f02d5c",
