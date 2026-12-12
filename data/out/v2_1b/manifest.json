@@ -1,0 +1,90 @@
+{
+  "entries": [
+    {
+      "path": "V2_1B_CLOSING_CHECKS_REPORT.md",
+      "row_count": null,
+      "sha256": "0f10a22293ce439bc73adf44396956296c0724b54a686eb1e1006d29bc7698d0",
+      "size_bytes": 1201,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "campus_jurisdiction_entities.parquet",
+      "row_count": 408,
+      "sha256": "96e8ed23c48eb12f6899cf150a74f4792f958857d3e8983484c184026d722e4e",
+      "size_bytes": 35297,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "campus_jurisdiction_enum.csv",
+      "row_count": null,
+      "sha256": "5b2beba65d098a4ec5061d4272abc4e7069b1bf02c7fd769d265e66008cce37b",
+      "size_bytes": 667,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "campus_mixed_lot_tiebreaks.csv",
+      "row_count": null,
+      "sha256": "92a8ebdc33ede46dfda3c561a232c6d1c24b437569eb4aa437330fd32e6fc72b",
+      "size_bytes": 2213,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "campus_profile_v2.json",
+      "row_count": null,
+      "sha256": "4fe70051946588d52460d0030e57f51bd30627982e2418066ff77057e681ee59",
+      "size_bytes": 5808,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "campus_profile_v2.md",
+      "row_count": null,
+      "sha256": "6f22a3dfec3d9971c37b804470aa20be3c5aa4bef97040c144a94cce95245785",
+      "size_bytes": 1956,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "ops_cross_owner_dist.csv",
+      "row_count": null,
+      "sha256": "b9d0ffa8a99165cdd22582f60c2e3b092e85c2e62dd3dae6a8c57a489b051bdf",
+      "size_bytes": 4045,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "rt2c_variance_check.json",
+      "row_count": null,
+      "sha256": "356b438d0315a2fdfc5c015e91d1f153944d547788f542430b13270d2400c09f",
+      "size_bytes": 2643,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    },
+    {
+      "path": "rt2c_variance_check.md",
+      "row_count": null,
+      "sha256": "d6e6bde2defb29a827b3d38386633067546e3a0196debcd9213eaa7d9b4c3e14",
+      "size_bytes": 1091,
+      "source": "v2_1b_closing_checks",
+      "utc_timestamp": "2026-12-12T16:09:15Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T16:09:15Z",
+  "run_metadata": {
+    "git_branch": "feat/v2-1b-closing-checks",
+    "git_commit": "2c7fa730d9406c33bd6688da11f208f08d1cbcd7",
+    "red_team_protocol_sha256": "26a2a426ed1c755dfe4a4568bccae501a1366b08b3040243e87858d394768f8d",
+    "v1_raw_manifest_sha256": "13e849c163aa2e21f3a662d958db902456ff92479983b68c406447198b9a26ed",
+    "v1_tag_commit": "a1a6d375204f0bb5f369beee7066c78025f02d5c",
+    "v2_1_raw_manifest_sha256": "a7cf68560e3352c8251e3e6c3c6d27d65ad941618e02cff8b305db41bd26ab3e",
+    "v2_raw_manifest_sha256": "5063b0b8d410cd65c3dfc8e65e3498c54c8e13aa142e5e437bf2edf300f07c29",
+    "v2_tag_commit": "963b76ed339c06745f1d1f95901f1119e8e0f6a4"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

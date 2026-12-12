@@ -1,0 +1,75 @@
+ops_cluster_id,n_buildings,n_top_decile_buildings,n_distinct_owner_clusters,n_owners_top_decile,n_owners_non_top,spans_ge_2_owners,has_cross_owner_contrast,total_open_class_c
+ops_A:1 WEST FARMS SQ PLAZA 10460,233,18,58,15,55,true,true,5035
+ops_A:1035 COLLEGE AVE 10456,151,13,53,11,50,true,true,2788
+ops_A:8714 116 ST 11416,58,9,9,4,8,true,true,778
+ops_N:MIDAS PROPERTY MGMT,9,4,8,4,5,true,true,189
+ops_A:49 WEST 27TH ST 10001,63,7,7,5,6,true,true,1322
+ops_N:ONE SOURCE PROPERTY MGMT,7,2,6,2,5,true,true,64
+ops_A:1285 CROES AVE 10472,13,1,5,1,5,true,true,254
+ops_A:1100 SHERMAN AVE 10456,21,2,4,2,3,true,true,744
+ops_A:105 EAST 198 ST 10468,9,1,4,1,3,true,true,84
+ops_A:1 STATE ST 10008,15,3,3,2,3,true,true,878
+ops_N:BCBG MGMT LLC,3,1,3,1,2,true,true,108
+ops_A:2519 CRESTON AVE 10468,21,2,3,2,2,true,true,431
+ops_A:22110 JAMAICA AVE 3RD FL 11428,14,4,3,2,3,true,true,733
+ops_A:367 WILLOUGHBY AVE 11211,13,2,3,2,3,true,true,176
+ops_A:110 E 55TH ST 10022,14,2,3,2,3,true,true,668
+ops_A:2260 WASHINGTON AVE 10457,9,2,3,2,2,true,true,155
+ops_A:1139 CLAY AVE 10456,3,1,3,1,2,true,true,38
+ops_A:4355 11 ST 11101,4,1,2,1,2,true,true,172
+ops_A:3327 RADIO DR 10465,25,5,2,1,2,true,true,122
+ops_P:GUZMAN JOSE,4,3,2,1,1,true,true,172
+ops_A:2027 WILLAMSBRIDGE RD 10461,8,2,2,2,2,true,false,58
+ops_A:11788 EAST 180TH ST 10460,7,1,2,1,2,true,true,293
+ops_A:1559 VYSE AVE 10460,8,2,2,1,2,true,true,4
+ops_P:RAUDY QUEZADA,9,1,2,1,2,true,true,189
+ops_A:1068 BROOK AVE 10456,14,2,2,1,2,true,true,170
+ops_A:51 E HOUSTON ST 10012,4,1,2,1,2,true,true,156
+ops_N:FINGER MGMT CORP,2,1,2,1,1,true,true,19
+ops_A:3501 30TH AVE 11103,7,1,1,1,1,false,false,874
+ops_A:4711 12 AVE 11219,33,5,1,1,1,false,false,990
+ops_A:3062 BAINBRIDGE AVE 10467,5,1,1,1,1,false,false,210
+ops_A:955 E 163RD ST 10459,14,3,1,1,1,false,false,249
+ops_A:515 515 MADISON AVE 10022,23,1,1,1,1,false,false,432
+ops_A:333 PEARSALL AVE 11516,6,1,1,1,1,false,false,740
+ops_P:JORGE RUIZ,15,3,1,1,1,false,false,287
+ops_N:LEMILE WOLFF INC,39,4,1,1,1,false,false,298
+ops_A:694 E 141 ST 10454,17,8,1,1,1,false,false,443
+ops_A:2252 NEWBOLD AVE 10462,4,3,1,1,1,false,false,122
+ops_N:2062 HOLDING CORP,2,1,1,1,1,false,false,44
+ops_A:1293 5TH ST 11230,13,2,1,1,1,false,false,176
+ops_A:105 COURT ST 11201,6,3,1,1,1,false,false,177
+ops_A:6225 BROADWAY 10471,4,1,1,1,1,false,false,1
+ops_A:10751 SHADY LN 11791,4,2,1,1,1,false,false,32
+ops_A:420 FIFTH AVE 10018,18,3,1,1,1,false,false,471
+ops_N:MP MGMT LLC,12,5,1,1,1,false,false,283
+ops_N:1981 REALTY CORP,7,1,1,1,1,false,false,98
+ops_P:ANGEL ZEPEDA,7,1,1,1,1,false,false,147
+ops_A:257 PARK AVE SOUTH 10016,13,1,1,1,1,false,false,54
+ops_A:1350 SHAKESPEARE AVE 10452,4,3,1,1,1,false,false,244
+ops_A:3150 ROCHAMBEAU AVE 10467,9,1,1,1,1,false,false,145
+ops_A:270 NORTH AVE SUITE 708 10801,7,2,1,1,1,false,false,51
+ops_A:1241 41 ST 11218,2,1,1,1,1,false,false,92
+ops_N:216 E 175 LLC,4,2,1,1,1,false,false,137
+ops_A:116 EAST 27TH ST 10016,16,1,1,1,1,false,false,248
+ops_A:20 W 38TH ST 10018,5,1,1,1,1,false,false,186
+ops_A:1015 BOYNTON AVE 10472,4,1,1,1,1,false,false,184
+ops_A:153 MARCY PL 10452,8,1,1,1,1,false,false,330
+ops_A:51 EAST HOUSTON ST 10012,4,1,1,1,1,false,false,195
+ops_A:2180 HOLLAND AVE 10462,5,1,1,1,1,false,false,79
+ops_A:205 E 42ND ST 10017,2,1,1,1,1,false,false,4
+ops_A:225 W 34TH ST 10122,9,1,1,1,1,false,false,300
+ops_A:261 LENOX RD 11226,5,1,1,1,1,false,false,101
+ops_A:5022 FORT HAMILTON PKWY 11219,3,1,1,1,1,false,false,88
+ops_N:21 REALTY ASSOCIATES,3,1,1,1,1,false,false,25
+ops_A:1225 STRATFORD AVE 10472,4,1,1,1,1,false,false,229
+ops_N:1625 FULTON LLC,2,1,1,1,1,false,false,27
+ops_A:1449 37TH ST 11219,4,2,1,1,1,false,false,89
+ops_A:3441 KINGSBRIDGE AVE 10463,4,1,1,1,1,false,false,85
+ops_A:3318 34 AVE 11106,2,1,1,1,1,false,false,3
+ops_A:1 GATEWAY PLAZA 10573,8,2,1,1,1,false,false,34
+ops_A:1310 WEST FARMS RD 10459,3,1,1,1,1,false,false,2
+ops_P:SOL PANETH,3,2,1,1,1,false,false,142
+ops_A:254 WEST 31ST ST 10001,2,1,1,1,1,false,false,63
+ops_A:280 MADISON AVE 10016,2,1,1,1,1,false,false,71
+ops_A:3211 27 ASTOR PL 10952,2,1,1,1,1,false,false,28
