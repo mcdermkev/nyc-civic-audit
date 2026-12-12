@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "metadata": {
+        "actual_rows": 62536,
+        "dataset_id": "ic3t-wcy2",
+        "expected_count": 62536,
+        "source_url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+        "where_clause": "borough='BRONX' AND job_type IN ('A1', 'DM', 'NB')"
+      },
+      "path": "dob_major_jobs_bronx.parquet",
+      "row_count": 62536,
+      "sha256": "9a01b6486122de2f0f53bedfa6124f1d529e97a9ccf7c03d5510821f9bacf086",
+      "size_bytes": 5657994,
+      "source": "https://data.cityofnewyork.us/resource/ic3t-wcy2.csv",
+      "utc_timestamp": "2026-12-12T01:30:47Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 2662,
+        "dataset_id": "tb8q-a3ar",
+        "expected_count": 2662,
+        "source_url": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+        "where_clause": "boro_short_name='BX'"
+      },
+      "path": "hpd_vacate_orders_bronx.parquet",
+      "row_count": 2662,
+      "sha256": "6f0008238ad3163280cfe52d971fc8b80dc8fe8b61c4e4722bbf073cf9de7656",
+      "size_bytes": 122591,
+      "source": "https://data.cityofnewyork.us/resource/tb8q-a3ar.csv",
+      "utc_timestamp": "2026-12-12T01:30:11Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T01:30:47Z",
+  "run_metadata": {
+    "red_team_protocol_sha256": "26a2a426ed1c755dfe4a4568bccae501a1366b08b3040243e87858d394768f8d",
+    "scope": "bronx_v2_1_micro_audits",
+    "v1_raw_manifest_sha256": "13e849c163aa2e21f3a662d958db902456ff92479983b68c406447198b9a26ed",
+    "v2_raw_manifest_sha256": "5063b0b8d410cd65c3dfc8e65e3498c54c8e13aa142e5e437bf2edf300f07c29"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

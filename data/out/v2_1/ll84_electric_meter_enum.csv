@@ -1,0 +1,8 @@
+metered_areas_energy,estimated_data_flag_elec,agg_elec_meters_bucket,alert_lt_12m,alert_gaps,alert_no_meters,n_buildings,median_electric_eui
+Whole Property,No,agg_null_or_0,Ok,Ok,Ok,2375,14.57
+Whole Property,Yes,agg_null_or_0,Ok,Ok,Ok,866,16.36
+<NULL>,No,agg_null_or_0,Ok,Ok,Ok,64,17.12
+<NULL>,Yes,agg_null_or_0,Ok,Ok,Ok,15,14.35
+Common areas (all energy or water loads),No,agg_null_or_0,Ok,Ok,Ok,2,7.0
+Whole Property,Not Available,agg_null_or_0,Ok,Ok,Ok,1,
+"Common Area Hot Water, Tenant Heating, Tenant Hot Water, Common Area Heating",No,agg_null_or_0,Ok,Ok,Ok,1,7.58

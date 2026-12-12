@@ -1,0 +1,160 @@
+bin_7,bbl_10,pluto_address,pluto_bldgclass,pluto_ownertype,pluto_numbldgs,pluto_unitsres,open_class_c,ll97_pathway_col_d,other_bucket
+2002621,2024500040,1261 MORRIS AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+2004053,2025990089,400 WALNUT AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2015121,2032350023,281 WEST FORDHAM ROAD,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2097039,2023230028,EXTERIOR STREET,E9,C,1,0,0,,single_bldg_0_res_units_nonres_E
+2115403,2052630192,3441 BIVONA STREET,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+2000967,2023350058,213 EAST 144 STREET,M9,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+2002992,2024850001,950 RIVER AVENUE,G1,C,1,0,0,4,single_bldg_0_res_units_nonres_G
+2009560,2029160002,1745 BATHGATE AVENUE,F1,C,1,0,0,0,single_bldg_0_res_units_nonres_F
+2010954,2030150049,1029 EAST 173 STREET,G1,C,1,0,0,,single_bldg_0_res_units_nonres_G
+2013960,2031790013,2080 JEROME AVENUE,G1,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+2017315,2033100072,3005 GRAND CONCOURSE,I5,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+2018692,2033600050,3530 WEBSTER AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2066550,2049530030,3680 PROVOST AVENUE,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+2072446,2052520014,3321 PEARTREE AVENUE,G8,"",1,0,0,0,single_bldg_0_res_units_nonres_G
+2106355,2044280007,,,,,,0,2,no_pluto_match
+2129719,2033310053,WEBSTER AVENUE,D6,X,1,0,0,2,single_bldg_0_res_units_other
+2130572,2028577501,1477 MACOMBS ROAD,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+2124641,2035400001,501 ZEREGA AVENUE,Y1,C,1,1,0,,single_bldg_1_or_2_units
+2003764,2025630040,755 EAST 134 STREET,F1,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+2004557,2026420056,769 EAST 150 STREET,E9,C,1,0,0,,single_bldg_0_res_units_nonres_E
+2015246,2032470230,2790 GOULDEN AVENUE,W5,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+2091307,2025770063,447 WALES AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2113096,2024620006,1046 GRAND CONCOURSE,P7,C,1,0,0,,single_bldg_0_res_units_nonres_P
+2000859,2023280025,391 EAST 149 STREET,O5,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+2009404,2028970042,1668 WEBSTER AVENUE,O2,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+2009448,2029000039,4109 PARK AVENUE,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+2111064,2044280007,,,,,,0,2,no_pluto_match
+2117389,2023590100,639 SAINT ANNS AVENUE,W3,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2003987,2025860026,131 WALNUT AVENUE,E1,C,1,0,0,4,single_bldg_0_res_units_nonres_E
+2094010,2023087501,20 BRUCKNER BLVD,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+2097339,2036470030,1430 BRUCKNER BOULEVARD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2097459,2038440016,2400 HALSEY STREET,O1,C,1,0,0,4,single_bldg_0_res_units_nonres_O
+2118894,2036040039,1960 PUGSLEY AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2120474,2028270001,1865 EAST 176 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2130765,2050800023,4521 MATILDA AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2128343,2028710061,1302 EDWARD L. GRANT HIGHWAY,W1,O,1,0,0,4,single_bldg_0_res_units_nonres_W
+2130903,2028530022,1956 JEROME AVENUE,W3,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2817997,2030210038,1044 EAST TREMONT AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2824677,2032930008,315 EAST KINGSBRIDGE RD,O5,P,1,0,0,0,single_bldg_0_res_units_nonres_O
+2006402,2027610193,1345 SENECA AVENUE,F4,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+2011117,2030290015,2044 WEBSTER AVENUE,K2,X,1,0,0,0,single_bldg_0_res_units_nonres_K
+2011459,2030440088,4263 3 AVENUE,W1,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2014571,2032100065,85 WEST BURNSIDE AVENUE,O7,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+2028348,2039040040,1104 EAST 177 STREET,G1,C,1,0,0,0,single_bldg_0_res_units_nonres_G
+2094535,2028300017,1340 SHERIDAN AVENUE,W1,C,1,0,0,,single_bldg_0_res_units_nonres_W
+2094717,2032730122,410 BEDFORD PARK BOULEVARD,V1,"",0,0,0,,pluto_numbldgs_0_vacant_or_unbuilt
+2100984,2027090001,991 LONGWOOD AVENUE,P3,C,1,0,0,4,single_bldg_0_res_units_nonres_P
+2113144,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2118038,2031410001,1087 EAST TREMONT AVENUE,P9,C,1,0,0,,single_bldg_0_res_units_nonres_P
+2124372,2052880001,3501 HUTCHINSON AVENUE,G9,X,1,0,0,0,single_bldg_0_res_units_nonres_G
+2124617,2042900032,2030 ANTIN PLACE,W9,O,1,0,0,,single_bldg_0_res_units_nonres_W
+2125003,2028660070,82 MACOMBS ROAD,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2128872,2023010012,EAST 139TH STREET,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2803215,2038380260,1396 COMMERCE AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2000023,2022630001,170 BROWN PLACE,W8,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2001142,2023530120,656 GERARD AVENUE,E9,"",1,0,0,,single_bldg_0_res_units_nonres_E
+2009558,2029140001,1625 BATHGATE AVENUE,F5,C,1,0,0,4,single_bldg_0_res_units_nonres_F
+2023898,2037410041,1548 WESTCHESTER AVENUE,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2027197,2038440001,1320 ZEREGA AVENUE,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2043887,2040620008,2443 POPLAR STREET,HH,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2097087,2023740086,647 ELTON AVENUE,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2097460,2038440016,2400 HALSEY STREET,O1,C,1,0,0,4,single_bldg_0_res_units_nonres_O
+2118599,2033360035,149 E MOSHOLU PARKWAY N,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2001537,2023850038,975 WASHINGTON AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2004287,2026140043,1185 BOSTON ROAD,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+2004359,2026190027,831 EAGLE AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2011420,2030410045,4729 3 AVENUE,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2015245,2032470220,2900I GOULDEN AVENUE,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2084656,2058411978,6393 BROADWAY,H4,X,1,0,0,,single_bldg_0_res_units_nonres_H
+2118358,2032160002,1930 ANDREWS AVENUE SOUTH,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2119156,2028650030,45 GOBLE PLACE,M1,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+2124203,2032200040,2553 UNIVERSITY AVENUE,I4,"",1,0,0,0,single_bldg_0_res_units_nonres_I
+2127779,2032730225,625 EAST FORDHAM ROAD,O7,"",1,0,0,0,single_bldg_0_res_units_nonres_O
+2003018,2024900001,45 RIVER AVENUE,Z2,C,1,0,0,4,single_bldg_0_res_units_other
+2004076,2026000079,450 TIMPSON PLACE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2005188,2026890047,867 LONGWOOD AVENUE,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2010519,2029777501,1527 SOUTHERN BOULEVARD,RB,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+2096897,2032660068,3027 BAILEY AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+2097086,2023740086,647 ELTON AVENUE,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2097458,2038440016,2400 HALSEY STREET,O1,C,1,0,0,4,single_bldg_0_res_units_nonres_O
+2113143,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2117311,2025460015,EAST 132 STREET,U9,C,1,0,0,,single_bldg_0_res_units_other
+2117390,2023590100,639 SAINT ANNS AVENUE,W3,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2117776,2028040031,1855 ANTHONY AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2004136,2026030083,581 AUSTIN PLACE,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2007013,2027770200,1290 VIELE AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2097205,2026790001,1058 UNION AVENUE,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2002778,2024580001,,,,,,0,,no_pluto_match
+2003588,2025460067,621 EAST 132 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2006866,2027710045,331 TIFFANY STREET,E1,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+2013329,2031430203,2261 WEBSTER AVENUE,P3,C,1,0,0,4,single_bldg_0_res_units_nonres_P
+2051282,2044280007,,,,,,0,2,no_pluto_match
+2097309,2032470165,250 BEDFORD PARK BL WEST,W5,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2097461,2038440016,2400 HALSEY STREET,O1,C,1,0,0,4,single_bldg_0_res_units_nonres_O
+2113140,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2113142,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2115863,2026890048,840 WESTCHESTER AVENUE,K4,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2001087,2023500016,135 EAST 144 STREET,E9,X,1,0,0,0,single_bldg_0_res_units_nonres_E
+2008638,2028710002,1240 EDWARD L GRANT HWY,K1,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2051283,2044280007,,,,,,2,3,no_pluto_match
+2094576,2029060093,463 EAST 173 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2109703,2026060252,515 TRUXTON STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2113145,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2127874,2039460007,2100 ST RAYMOND AVENUE,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2130559,2031830026,2347 MORRIS AVENUE,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+2805203,2023540001,580 RIVER AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2813816,2023400195,349 RIDER AVENUE,F5,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+2129192,2024590053,857 CONCOURSE VILLAGE WEST,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2129751,2025770063,447 WALES AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2131126,2022760001,560 BROOK AVENUE,Y3,C,1,0,0,0,single_bldg_0_res_units_nonres_Y
+2001950,2024220001,269 EAST 162 STREET,P8,C,1,0,0,,single_bldg_0_res_units_nonres_P
+2003584,2025460019,600 BRUCKNER BOULEVARD,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2003982,2025850026,840 EAST 134 STREET,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2007277,2027850029,1358 MORRIS AVENUE,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+2008421,2028650030,45 GOBLE PLACE,M1,"",1,0,0,0,single_bldg_0_res_units_nonres_M
+2094011,2023087501,20 BRUCKNER BLVD,RA,X,1,0,0,0,single_bldg_0_res_units_condo_comm_R
+2109704,2026140004,1176 FRANKLIN AVENUE,W2,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2111006,2043410013,650 WARING AVENUE,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+2127035,2024440001,231 EAST 161 STREET,Z1,O,1,0,0,0,single_bldg_0_res_units_other
+2007028,2027810306,HUNTS POINT AVENUE,Y6,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+2008410,2028640027,1366 CROMWELL AVENUE,W3,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2057432,2046490001,3700 BRONX BOULEVARD,M1,X,1,0,0,0,single_bldg_0_res_units_nonres_M
+2086837,2032660068,3027 BAILEY AVENUE,Y1,C,1,0,0,,single_bldg_0_res_units_nonres_Y
+2097462,2038440016,2400 HALSEY STREET,O1,C,1,0,0,4,single_bldg_0_res_units_nonres_O
+2109790,2027810306,HUNTS POINT AVENUE,Y6,C,1,0,0,0,single_bldg_0_res_units_nonres_Y
+2117452,2024990108,20 EAST 161 STREET,G1,C,1,0,0,4,single_bldg_0_res_units_nonres_G
+2113141,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2128630,2057120130,322 WEST 231 STREET,W8,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2129788,2031420031,320 EAST 180 STREET,W1,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2130992,2036730060,1948 BRUCKNER BOULEVARD,V1,"",0,0,0,0,pluto_numbldgs_0_vacant_or_unbuilt
+2128228,2022760101,564 EAST 149 STREET,Y2,C,1,0,0,4,single_bldg_0_res_units_nonres_Y
+2129170,2027270041,1095 SOUTHERN BOULEVARD,I5,X,1,0,0,0,single_bldg_0_res_units_nonres_I
+2130373,2024590049,869 CONCOURSE VILLAGE WEST,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2130891,2026560160,830 FOREST AVENUE,N9,X,1,0,0,0,single_bldg_0_res_units_other
+2803129,2036470030,1430 BRUCKNER BOULEVARD,E7,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2129588,2029530017,774 EAST 176 STREET,O7,X,1,0,0,0,single_bldg_0_res_units_nonres_O
+2129740,2028570001,1400 CROMWELL AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2130353,2027810300,HALLECK STREET,E1,C,1,0,0,0,single_bldg_0_res_units_nonres_E
+2009384,2028920059,1809 CARTER AVENUE,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2094575,2029060093,463 EAST 173 STREET,E9,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2097085,2023740086,647 ELTON AVENUE,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2097088,2023740086,647 ELTON AVENUE,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2113139,2029290008,3872 3 AVENUE,W9,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2118626,2033560036,3540 KINGS COLLEGE PLACE,W1,C,1,0,0,4,single_bldg_0_res_units_nonres_W
+2130993,2036730060,1948 BRUCKNER BOULEVARD,V1,"",0,0,0,0,pluto_numbldgs_0_vacant_or_unbuilt
+2128678,2028540008,1980 JEROME AVENUE,W9,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2130624,2027247503,1016 FOX STREET,RC,"",1,0,0,0,single_bldg_0_res_units_condo_comm_R
+2805208,2023310013,290 EAST 150 STREET,H3,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2119711,2028710061,1302 EDWARD L. GRANT HIGHWAY,W1,O,1,0,0,0,single_bldg_0_res_units_nonres_W
+2128906,2027450002,1122 SOUTHERN BOULEVARD,H9,"",1,0,0,0,single_bldg_0_res_units_nonres_H
+2129148,2025100003,,,,,,0,2,no_pluto_match
+2117391,2023590100,639 SAINT ANNS AVENUE,W3,C,1,0,0,0,single_bldg_0_res_units_nonres_W
+2003585,2025460027,94 BRUCKNER BOULEVARD,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W
+2004025,2025920035,855 EAST 140 STREET,F5,"",1,0,0,0,single_bldg_0_res_units_nonres_F
+2004170,2026060252,515 TRUXTON STREET,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2006879,2027710203,1250 OAK POINT AVENUE,E1,"",1,0,0,0,single_bldg_0_res_units_nonres_E
+2008083,2028420042,90 EAST 170 STREET,K2,"",1,0,0,0,single_bldg_0_res_units_nonres_K
+2129756,2028650015,1504 MACOMBS ROAD,W1,"",1,0,0,0,single_bldg_0_res_units_nonres_W
+2131120,2023220028,2522 PARK AVENUE,W3,X,1,0,0,0,single_bldg_0_res_units_nonres_W

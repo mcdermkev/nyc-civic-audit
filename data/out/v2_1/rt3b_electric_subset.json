@@ -1,0 +1,273 @@
+{
+  "generated_utc": "2026-12-12T01:41:55Z",
+  "meter_enum_total_buildings": 3324,
+  "meter_enumeration": [
+    {
+      "metered_areas_energy": "Whole Property",
+      "estimated_data_flag_elec": "No",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 2375,
+      "median_electric_eui": 14.57
+    },
+    {
+      "metered_areas_energy": "Whole Property",
+      "estimated_data_flag_elec": "Yes",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 866,
+      "median_electric_eui": 16.36
+    },
+    {
+      "metered_areas_energy": "<NULL>",
+      "estimated_data_flag_elec": "No",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 64,
+      "median_electric_eui": 17.12
+    },
+    {
+      "metered_areas_energy": "<NULL>",
+      "estimated_data_flag_elec": "Yes",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 15,
+      "median_electric_eui": 14.35
+    },
+    {
+      "metered_areas_energy": "Common areas (all energy or water loads)",
+      "estimated_data_flag_elec": "No",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 2,
+      "median_electric_eui": 7.0
+    },
+    {
+      "metered_areas_energy": "Whole Property",
+      "estimated_data_flag_elec": "Not Available",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 1,
+      "median_electric_eui": null
+    },
+    {
+      "metered_areas_energy": "Common Area Hot Water, Tenant Heating, Tenant Hot Water, Common Area Heating",
+      "estimated_data_flag_elec": "No",
+      "agg_elec_meters_bucket": "agg_null_or_0",
+      "alert_lt_12m": "Ok",
+      "alert_gaps": "Ok",
+      "alert_no_meters": "Ok",
+      "n_buildings": 1,
+      "median_electric_eui": 7.58
+    }
+  ],
+  "whole_building_rule": "metered_areas_energy == 'Whole Property' AND electric_eui_2024 > 0 AND estimated_data_flag_elec == 'No' AND alert_lt_12m == 'Ok' AND alert_gaps == 'Ok' AND alert_no_meters == 'Ok'",
+  "electric_subset_comparisons": [
+    {
+      "subset": "full_sample",
+      "n_all": 3324,
+      "n_pre1940": 2280,
+      "all_eras": {
+        "label": "full_sample_all",
+        "insufficient_n": false,
+        "n_top": 333,
+        "n_iqr": 1661,
+        "top_median": 0.13043478260869565,
+        "iqr_median": 0.2261904761904762,
+        "top_mean": 0.2936397736685979,
+        "iqr_mean": 0.4033959658931561,
+        "rate_ratio_mean": 0.7279194600234838,
+        "mann_whitney_p": 9.116132265179816e-07,
+        "permutation_p": 0.0034996500349965005
+      },
+      "pre1940": {
+        "label": "full_sample_pre1940",
+        "insufficient_n": false,
+        "n_top": 228,
+        "n_iqr": 1139,
+        "top_median": 0.29864864864864865,
+        "iqr_median": 0.28,
+        "top_mean": 0.44388040004438223,
+        "iqr_mean": 0.45686768912324205,
+        "rate_ratio_mean": 0.9715731941915541,
+        "mann_whitney_p": 0.8697629852322238,
+        "permutation_p": 0.7590240975902409
+      }
+    },
+    {
+      "subset": "whole_bldg_incl_estimated",
+      "n_all": 3241,
+      "n_pre1940": 2241,
+      "all_eras": {
+        "label": "whole_bldg_incl_estimated_all",
+        "insufficient_n": false,
+        "n_top": 325,
+        "n_iqr": 1621,
+        "top_median": 0.13855421686746988,
+        "iqr_median": 0.23,
+        "top_mean": 0.3029402508165515,
+        "iqr_mean": 0.40830262334778694,
+        "rate_ratio_mean": 0.7419502924881061,
+        "mann_whitney_p": 6.861605653450421e-06,
+        "permutation_p": 0.0046995300469953
+      },
+      "pre1940": {
+        "label": "whole_bldg_incl_estimated_pre1940",
+        "insufficient_n": false,
+        "n_top": 225,
+        "n_iqr": 1121,
+        "top_median": 0.3,
+        "iqr_median": 0.28125,
+        "top_mean": 0.44576081867365397,
+        "iqr_mean": 0.46011851362342115,
+        "rate_ratio_mean": 0.9687956591081269,
+        "mann_whitney_p": 0.9405929813343318,
+        "permutation_p": 0.7453254674532547
+      }
+    },
+    {
+      "subset": "whole_bldg_elec_strict",
+      "n_all": 2375,
+      "n_pre1940": 1606,
+      "all_eras": {
+        "label": "whole_bldg_elec_strict_all",
+        "insufficient_n": false,
+        "n_top": 238,
+        "n_iqr": 1187,
+        "top_median": 0.11293260473588343,
+        "iqr_median": 0.22448979591836735,
+        "top_mean": 0.24932207160275505,
+        "iqr_mean": 0.39524435727118035,
+        "rate_ratio_mean": 0.6308048856765668,
+        "mann_whitney_p": 4.538443463169246e-07,
+        "permutation_p": 0.000999900009999
+      },
+      "pre1940": {
+        "label": "whole_bldg_elec_strict_pre1940",
+        "insufficient_n": false,
+        "n_top": 161,
+        "n_iqr": 802,
+        "top_median": 0.26666666666666666,
+        "iqr_median": 0.2771867612293144,
+        "top_mean": 0.38730775388235306,
+        "iqr_mean": 0.4568287814914478,
+        "rate_ratio_mean": 0.8478181970450208,
+        "mann_whitney_p": 0.26361138620709,
+        "permutation_p": 0.13038696130386962
+      }
+    },
+    {
+      "subset": "whole_bldg_agg_meter_ge2",
+      "n_all": 0,
+      "n_pre1940": 0,
+      "all_eras": {
+        "label": "whole_bldg_agg_meter_ge2_all",
+        "insufficient_n": true,
+        "n": 0
+      },
+      "pre1940": {
+        "label": "whole_bldg_agg_meter_ge2_pre1940",
+        "insufficient_n": true,
+        "n": 0
+      }
+    }
+  ],
+  "nonthermal_decomposition_pre1940": {
+    "total_nonthermal_open_class_c": 43906,
+    "buckets": [
+      {
+        "bucket": "lead",
+        "total_open_class_c": 12064,
+        "top_mean_per_unit": 0.1317955108306052,
+        "iqr_mean_per_unit": 0.10245343763875311,
+        "top_median_per_unit": 0.046536796536796536,
+        "iqr_median_per_unit": 0.03333333333333333,
+        "rate_ratio_mean": 1.2863942281303542,
+        "mann_whitney_p": 0.07085433227488988,
+        "permutation_p": 0.020897910208979104
+      },
+      {
+        "bucket": "pest",
+        "total_open_class_c": 17957,
+        "top_mean_per_unit": 0.23066273379118285,
+        "iqr_mean_per_unit": 0.13725513011914664,
+        "top_median_per_unit": 0.1111111111111111,
+        "iqr_median_per_unit": 0.07692307692307693,
+        "rate_ratio_mean": 1.6805399812083683,
+        "mann_whitney_p": 2.6903513777159898e-05,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "bucket": "plaster_ceiling",
+        "total_open_class_c": 3013,
+        "top_mean_per_unit": 0.04567222095718164,
+        "iqr_mean_per_unit": 0.023687834155333425,
+        "top_median_per_unit": 0.0,
+        "iqr_median_per_unit": 0.0,
+        "rate_ratio_mean": 1.9280876697162423,
+        "mann_whitney_p": 0.0029196698412200894,
+        "permutation_p": 0.0025997400259974
+      },
+      {
+        "bucket": "doors",
+        "total_open_class_c": 6817,
+        "top_mean_per_unit": 0.08005223426236703,
+        "iqr_mean_per_unit": 0.053690935208292254,
+        "top_median_per_unit": 0.039230769230769236,
+        "iqr_median_per_unit": 0.023122159850307404,
+        "rate_ratio_mean": 1.4909823036571623,
+        "mann_whitney_p": 0.000604564345777511,
+        "permutation_p": 0.00029997000299970003
+      },
+      {
+        "bucket": "other_non_thermal",
+        "total_open_class_c": 4055,
+        "top_mean_per_unit": 0.04122537702024218,
+        "iqr_mean_per_unit": 0.03135478264117001,
+        "top_median_per_unit": 0.023529411764705882,
+        "iqr_median_per_unit": 0.0125,
+        "rate_ratio_mean": 1.3148034700808835,
+        "mann_whitney_p": 0.00045844880973453384,
+        "permutation_p": 0.0570942905709429
+      }
+    ],
+    "top_orders_in_other_non_thermal": [
+      {
+        "ordernumber": "510",
+        "n": 1750
+      },
+      {
+        "ordernumber": "790",
+        "n": 929
+      },
+      {
+        "ordernumber": "742",
+        "n": 864
+      },
+      {
+        "ordernumber": "505",
+        "n": 132
+      },
+      {
+        "ordernumber": "506",
+        "n": 110
+      },
+      {
+        "ordernumber": "688",
+        "n": 74
+      }
+    ]
+  }
+}
