@@ -1,0 +1,85 @@
+{
+  "source": "https://www.nyc.gov/assets/buildings/excel/cbl26.xlsx",
+  "xlsx_sha256": "5593fd422fa4688fb48c50263ade31215a8e671b33cdd119a46fe668a6dd780a",
+  "sheet_names": [
+    "Data_Dictionary",
+    "Sustainability_CBL"
+  ],
+  "chosen_sheet": "Sustainability_CBL",
+  "header_row_idx": 1,
+  "headers": [
+    "BBL",
+    "BIN",
+    "On LL97 CBL (Y/N)",
+    "LL97 Compliance Pathway",
+    "On LL84 CBL (Y/N)",
+    "Required to Report Water Data from DEP (Y/N)",
+    "On LL88 CBL (Y/N)",
+    "On LL87 (Y/N)",
+    "DOF BBL Address",
+    "DOF BBL Zip Code",
+    "DOF BBL Building Count",
+    "DOF BBL Gross Square Footage (GSF)"
+  ],
+  "total_rows": 61148,
+  "bronx_col_c_distinct": [
+    {
+      "value": "Y",
+      "count": 9162
+    },
+    {
+      "value": "N",
+      "count": 509
+    }
+  ],
+  "bronx_col_d_distinct": [
+    {
+      "value": "3",
+      "count": 3776
+    },
+    {
+      "value": "0",
+      "count": 2870
+    },
+    {
+      "value": "4",
+      "count": 1382
+    },
+    {
+      "value": "2",
+      "count": 783
+    },
+    {
+      "value": null,
+      "count": 509
+    },
+    {
+      "value": "1",
+      "count": 351
+    }
+  ],
+  "bronx_col_e_distinct": [
+    {
+      "value": "Y",
+      "count": 8942
+    },
+    {
+      "value": "N",
+      "count": 729
+    }
+  ],
+  "bronx_col_f_distinct": [
+    {
+      "value": "N",
+      "count": 5335
+    },
+    {
+      "value": "Y",
+      "count": 3607
+    },
+    {
+      "value": null,
+      "count": 729
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+campus_type,row_count,sum_gfa_msqft,eui_null,eui_le_0,eui_0_to_500,eui_500_to_1000,eui_gt_1000
+campus_child_only,724,94.82,495,1,226,2,0
+campus_parent_self,216,96.38,4,0,212,0,0
+multi_bin_string_only,116,13.59,13,1,102,0,0
+ll84_multi_bldg_only,55,21.22,1,0,54,0,0
+pluto_multi_building_lot_only,46,5.48,3,0,43,0,0

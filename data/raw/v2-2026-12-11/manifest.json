@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "metadata": {
+        "row_count": 61148,
+        "source": "https://www.nyc.gov/assets/buildings/excel/cbl26.xlsx",
+        "xlsx_sha256": "5593fd422fa4688fb48c50263ade31215a8e671b33cdd119a46fe668a6dd780a"
+      },
+      "path": "dob_cbl_2026.parquet",
+      "row_count": 61148,
+      "sha256": "01ff87037255a7db18b59276ef62b491a60f3b3a0ca30cd540a39f531ecddff4",
+      "size_bytes": 1511119,
+      "source": "https://www.nyc.gov/assets/buildings/excel/cbl26.xlsx",
+      "utc_timestamp": "2026-12-12T00:43:41Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 5235756,
+        "dataset_id": "ygpa-z7cr",
+        "expected_count": 5235756,
+        "source_url": "https://data.cityofnewyork.us/resource/ygpa-z7cr.csv",
+        "where_clause": "borough='BRONX'"
+      },
+      "path": "hpd_complaints_bronx.parquet",
+      "row_count": 5235756,
+      "sha256": "07384da90874d37747aecabc09939124364cccd7999a5a53273fc3ba13811b04",
+      "size_bytes": 198247338,
+      "source": "https://data.cityofnewyork.us/resource/ygpa-z7cr.csv",
+      "utc_timestamp": "2026-12-12T01:15:08Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 744753,
+        "dataset_id": "feu5-w2e2",
+        "source_url": "https://data.cityofnewyork.us/resource/feu5-w2e2.csv"
+      },
+      "path": "hpd_contacts.parquet",
+      "row_count": 744753,
+      "sha256": "e7910dfaf6462b39431d2de372034df0ecc9910242f024dbb395c73b606e9092",
+      "size_bytes": 12364106,
+      "source": "https://data.cityofnewyork.us/resource/feu5-w2e2.csv",
+      "utc_timestamp": "2026-12-12T00:43:41Z"
+    },
+    {
+      "metadata": {
+        "actual_rows": 25811,
+        "dataset_id": "tesw-yqqr",
+        "source_url": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv"
+      },
+      "path": "hpd_registrations_bronx.parquet",
+      "row_count": 25811,
+      "sha256": "e3c427aa229c6437e0ca480f90ca82d0b500f92d3a242610ffd32c55b3d8df65",
+      "size_bytes": 742321,
+      "source": "https://data.cityofnewyork.us/resource/tesw-yqqr.csv",
+      "utc_timestamp": "2026-12-12T00:43:41Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T01:15:08Z",
+  "run_metadata": {
+    "red_team_protocol_sha256": "26a2a426ed1c755dfe4a4568bccae501a1366b08b3040243e87858d394768f8d",
+    "scope": "bronx_v2_red_team",
+    "v1_raw_dir": "C:\\Users\\mcder\\.gemini\\antigravity\\scratch\\nyc-civic-audit\\data\\raw\\2026-12-11",
+    "v1_raw_manifest_sha256": "13e849c163aa2e21f3a662d958db902456ff92479983b68c406447198b9a26ed"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}

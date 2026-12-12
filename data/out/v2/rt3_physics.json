@@ -1,0 +1,652 @@
+{
+  "generated_utc": "2026-12-12T01:20:21Z",
+  "gfa_discrepancy_audit": {
+    "total_audit_buildings": 3324,
+    "flagged_gt_15pct_n": 186,
+    "era_with_flagged": [
+      {
+        "label": "with_gfa_flagged_all_eras",
+        "insufficient_n": false,
+        "n_top": 333,
+        "n_iqr": 1665,
+        "top_median": 0.3548387096774194,
+        "iqr_median": 0.18421052631578946,
+        "top_mean": 0.5631872577980813,
+        "iqr_mean": 0.3353790547305472,
+        "rate_ratio_mean": 1.6792559041904438,
+        "mann_whitney_p": 8.891511471866006e-13,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "with_gfa_flagged_pre-1940",
+        "insufficient_n": false,
+        "n_top": 228,
+        "n_iqr": 1143,
+        "top_median": 0.40890090976149496,
+        "iqr_median": 0.25,
+        "top_mean": 0.6060734923915603,
+        "iqr_mean": 0.404679979280935,
+        "rate_ratio_mean": 1.4976611728321128,
+        "mann_whitney_p": 4.315525864801016e-06,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "with_gfa_flagged_1940-1979",
+        "insufficient_n": false,
+        "n_top": 49,
+        "n_iqr": 242,
+        "top_median": 0.21238938053097345,
+        "iqr_median": 0.08958667736757625,
+        "top_mean": 0.30447058958634826,
+        "iqr_mean": 0.22266307712140448,
+        "rate_ratio_mean": 1.3674049309052672,
+        "mann_whitney_p": 0.011879481503082085,
+        "permutation_p": 0.32896710328967105
+      },
+      {
+        "label": "with_gfa_flagged_1980+",
+        "insufficient_n": false,
+        "n_top": 56,
+        "n_iqr": 279,
+        "top_median": 0.07275132275132275,
+        "iqr_median": 0.06818181818181818,
+        "top_mean": 0.20828451962797825,
+        "iqr_mean": 0.19084912193434841,
+        "rate_ratio_mean": 1.091356970977459,
+        "mann_whitney_p": 0.43940978915330486,
+        "permutation_p": 0.8581141885811419
+      }
+    ],
+    "era_without_flagged": [
+      {
+        "label": "without_gfa_flagged_all_eras",
+        "insufficient_n": false,
+        "n_top": 317,
+        "n_iqr": 1575,
+        "top_median": 0.3548387096774194,
+        "iqr_median": 0.19148936170212766,
+        "top_mean": 0.5504288780049204,
+        "iqr_mean": 0.338705524838822,
+        "rate_ratio_mean": 1.625095658734383,
+        "mann_whitney_p": 1.2223467757480707e-11,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "without_gfa_flagged_pre-1940",
+        "insufficient_n": false,
+        "n_top": 220,
+        "n_iqr": 1098,
+        "top_median": 0.40890090976149496,
+        "iqr_median": 0.2521186440677966,
+        "top_mean": 0.6101129059329737,
+        "iqr_mean": 0.40712770092267137,
+        "rate_ratio_mean": 1.4985787126503014,
+        "mann_whitney_p": 4.809966754617734e-06,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "without_gfa_flagged_1940-1979",
+        "insufficient_n": false,
+        "n_top": 47,
+        "n_iqr": 231,
+        "top_median": 0.19718309859154928,
+        "iqr_median": 0.08695652173913043,
+        "top_mean": 0.31048596585020327,
+        "iqr_mean": 0.22316927769333764,
+        "rate_ratio_mean": 1.3912576545453073,
+        "mann_whitney_p": 0.011229866656198134,
+        "permutation_p": 0.3053694630536946
+      },
+      {
+        "label": "without_gfa_flagged_1980+",
+        "insufficient_n": false,
+        "n_top": 49,
+        "n_iqr": 244,
+        "top_median": 0.058823529411764705,
+        "iqr_median": 0.07154605263157895,
+        "top_mean": 0.2212797769386402,
+        "iqr_mean": 0.21982039946319495,
+        "rate_ratio_mean": 1.0066389537959584,
+        "mann_whitney_p": 0.6325085795265137,
+        "permutation_p": 0.9882011798820118
+      }
+    ],
+    "glm_with_flagged": {
+      "n_buildings": 3324,
+      "nb2_alpha_hat": 1.4999804412265774,
+      "irr": 1.3449131031498303,
+      "ci95_low": 1.1667963402581867,
+      "ci95_high": 1.5502201992027673,
+      "owner_clustered_p": 4.346680618432992e-05
+    },
+    "glm_without_flagged": {
+      "n_buildings": 3138,
+      "nb2_alpha_hat": 1.501687587549722,
+      "irr": 1.3042796305578297,
+      "ci95_low": 1.1245464908249412,
+      "ci95_high": 1.5127390184110112,
+      "owner_clustered_p": 0.00044533736583943846
+    }
+  },
+  "thermal_vs_electric_split": {
+    "metered_areas_breakdown": [
+      {
+        "metered_areas_energy": "Whole Property",
+        "n": 3242
+      },
+      {
+        "metered_areas_energy": "",
+        "n": 79
+      },
+      {
+        "metered_areas_energy": "Common areas (all energy or water loads)",
+        "n": 2
+      },
+      {
+        "metered_areas_energy": "Common Area Hot Water, Tenant Heating, Tenant Hot Water, Common Area Heating",
+        "n": 1
+      }
+    ],
+    "comparisons": {
+      "thermal_eui": [
+        {
+          "era": "all_eras",
+          "all_open_c": {
+            "label": "thermal_eui_all_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1662,
+            "top_median": 0.36538461538461536,
+            "iqr_median": 0.18181818181818182,
+            "top_mean": 0.576869792784577,
+            "iqr_mean": 0.3240792563478604,
+            "rate_ratio_mean": 1.7800268961533783,
+            "mann_whitney_p": 6.049949298072849e-16,
+            "permutation_p": 9.999000099990002e-05
+          },
+          "thermal_c": {
+            "label": "thermal_eui_thermal_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1662,
+            "top_median": 0.021739130434782608,
+            "iqr_median": 0.015665903141361258,
+            "top_mean": 0.06661169904293776,
+            "iqr_mean": 0.04518227832426067,
+            "rate_ratio_mean": 1.474288183629964,
+            "mann_whitney_p": 0.0029055289974085907,
+            "permutation_p": 0.10338966103389662
+          },
+          "nonthermal_c": {
+            "label": "thermal_eui_nonthermal_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1662,
+            "top_median": 0.32727272727272727,
+            "iqr_median": 0.1543878656554713,
+            "top_mean": 0.49921140138777825,
+            "iqr_mean": 0.2751218382975734,
+            "rate_ratio_mean": 1.8145102710742584,
+            "mann_whitney_p": 9.629339301795943e-17,
+            "permutation_p": 9.999000099990002e-05
+          }
+        },
+        {
+          "era": "pre-1940",
+          "all_open_c": {
+            "label": "thermal_eui_all_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1140,
+            "top_median": 0.4010513296227582,
+            "iqr_median": 0.24440019910403185,
+            "top_mean": 0.6118199367835405,
+            "iqr_mean": 0.4009610498346422,
+            "rate_ratio_mean": 1.5258837162259458,
+            "mann_whitney_p": 4.0314966818423484e-06,
+            "permutation_p": 0.00019998000199980003
+          },
+          "thermal_c": {
+            "label": "thermal_eui_thermal_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1140,
+            "top_median": 0.022474747474747474,
+            "iqr_median": 0.02040816326530612,
+            "top_mean": 0.07194139620330012,
+            "iqr_mean": 0.04833163204785965,
+            "rate_ratio_mean": 1.4884950736209623,
+            "mann_whitney_p": 0.15767408828090002,
+            "permutation_p": 0.0032996700329967
+          },
+          "nonthermal_c": {
+            "label": "thermal_eui_nonthermal_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1140,
+            "top_median": 0.3448275862068966,
+            "iqr_median": 0.2084832134292566,
+            "top_mean": 0.5294080768615789,
+            "iqr_mean": 0.34844211976269546,
+            "rate_ratio_mean": 1.5193572959036332,
+            "mann_whitney_p": 1.8493027903109422e-06,
+            "permutation_p": 9.999000099990002e-05
+          }
+        },
+        {
+          "era": "1940-1979",
+          "all_open_c": {
+            "label": "thermal_eui_all_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.1794871794871795,
+            "iqr_median": 0.08971993962770416,
+            "top_mean": 0.2987914603140675,
+            "iqr_mean": 0.22755156424088305,
+            "rate_ratio_mean": 1.3130714407999888,
+            "mann_whitney_p": 0.02722543212533164,
+            "permutation_p": 0.39366063393660633
+          },
+          "thermal_c": {
+            "label": "thermal_eui_thermal_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.02,
+            "iqr_median": 0.010869565217391304,
+            "top_mean": 0.04190550310571923,
+            "iqr_mean": 0.0620886063426483,
+            "rate_ratio_mean": 0.6749306446734428,
+            "mann_whitney_p": 0.061312204672483585,
+            "permutation_p": 0.901009899010099
+          },
+          "nonthermal_c": {
+            "label": "thermal_eui_nonthermal_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.1388888888888889,
+            "iqr_median": 0.06777829241932995,
+            "top_mean": 0.25131374204046114,
+            "iqr_mean": 0.16249218089433412,
+            "rate_ratio_mean": 1.5466205244908748,
+            "mann_whitney_p": 0.023181140373463745,
+            "permutation_p": 0.04989501049895011
+          }
+        },
+        {
+          "era": "1980+",
+          "all_open_c": {
+            "label": "thermal_eui_all_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.09562357703010371,
+            "iqr_median": 0.06634897360703812,
+            "top_mean": 0.22036639519634285,
+            "iqr_mean": 0.1873288820426063,
+            "rate_ratio_mean": 1.1763610223554446,
+            "mann_whitney_p": 0.10398903728767864,
+            "permutation_p": 0.7294270572942706
+          },
+          "thermal_c": {
+            "label": "thermal_eui_thermal_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.011237373737373737,
+            "iqr_median": 0.0,
+            "top_mean": 0.02728228480129267,
+            "iqr_mean": 0.06060276079641497,
+            "rate_ratio_mean": 0.4501822102287226,
+            "mann_whitney_p": 0.20585530288840892,
+            "permutation_p": 0.6996300369963003
+          },
+          "nonthermal_c": {
+            "label": "thermal_eui_nonthermal_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.07491582491582491,
+            "iqr_median": 0.05216106965174129,
+            "top_mean": 0.188448396127366,
+            "iqr_mean": 0.12493675541652818,
+            "rate_ratio_mean": 1.5083503289251876,
+            "mann_whitney_p": 0.11646452884338254,
+            "permutation_p": 0.11148885111488852
+          }
+        }
+      ],
+      "electric_eui": [
+        {
+          "era": "all_eras",
+          "all_open_c": {
+            "label": "electric_eui_all_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1661,
+            "top_median": 0.13043478260869565,
+            "iqr_median": 0.2261904761904762,
+            "top_mean": 0.29363977366859795,
+            "iqr_mean": 0.40339596589315607,
+            "rate_ratio_mean": 0.7279194600234841,
+            "mann_whitney_p": 9.116132265179816e-07,
+            "permutation_p": 0.0030996900309969004
+          },
+          "thermal_c": {
+            "label": "electric_eui_thermal_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1661,
+            "top_median": 0.0,
+            "iqr_median": 0.018518518518518517,
+            "top_mean": 0.04056793600450183,
+            "iqr_mean": 0.058251187689745444,
+            "rate_ratio_mean": 0.6964310533988206,
+            "mann_whitney_p": 2.3487579387654767e-05,
+            "permutation_p": 0.18958104189581043
+          },
+          "nonthermal_c": {
+            "label": "electric_eui_nonthermal_c_all_eras",
+            "insufficient_n": false,
+            "n_top": 333,
+            "n_iqr": 1661,
+            "top_median": 0.1144578313253012,
+            "iqr_median": 0.18867924528301888,
+            "top_mean": 0.2489214639444708,
+            "iqr_mean": 0.33987562328305876,
+            "rate_ratio_mean": 0.732389871153429,
+            "mann_whitney_p": 7.641485326760819e-07,
+            "permutation_p": 0.0005999400059994001
+          }
+        },
+        {
+          "era": "pre-1940",
+          "all_open_c": {
+            "label": "electric_eui_all_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1139,
+            "top_median": 0.29864864864864865,
+            "iqr_median": 0.28,
+            "top_mean": 0.44388040004438223,
+            "iqr_mean": 0.45686768912324205,
+            "rate_ratio_mean": 0.9715731941915541,
+            "mann_whitney_p": 0.8697629852322238,
+            "permutation_p": 0.7530246975302469
+          },
+          "thermal_c": {
+            "label": "electric_eui_thermal_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1139,
+            "top_median": 0.020833333333333332,
+            "iqr_median": 0.022988505747126436,
+            "top_mean": 0.05409479464833328,
+            "iqr_mean": 0.05701906263270578,
+            "rate_ratio_mean": 0.948714204524731,
+            "mann_whitney_p": 0.39327642329796764,
+            "permutation_p": 0.7399260073992601
+          },
+          "nonthermal_c": {
+            "label": "electric_eui_nonthermal_c_pre-1940",
+            "insufficient_n": false,
+            "n_top": 228,
+            "n_iqr": 1139,
+            "top_median": 0.2644284128745838,
+            "iqr_median": 0.23529411764705882,
+            "top_mean": 0.3858672396205291,
+            "iqr_mean": 0.39450698438790627,
+            "rate_ratio_mean": 0.9780998940214403,
+            "mann_whitney_p": 0.8360937346260929,
+            "permutation_p": 0.8034196580341966
+          }
+        },
+        {
+          "era": "1940-1979",
+          "all_open_c": {
+            "label": "electric_eui_all_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.07894736842105263,
+            "iqr_median": 0.1195578231292517,
+            "top_mean": 0.41612984416150617,
+            "iqr_mean": 0.21521591988017494,
+            "rate_ratio_mean": 1.9335458287342007,
+            "mann_whitney_p": 0.4406866469421833,
+            "permutation_p": 0.12458754124587541
+          },
+          "thermal_c": {
+            "label": "electric_eui_thermal_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.010869565217391304,
+            "iqr_median": 0.012579113924050634,
+            "top_mean": 0.19110013186242497,
+            "iqr_mean": 0.033761970806429356,
+            "rate_ratio_mean": 5.660218503181497,
+            "mann_whitney_p": 0.7606349813642441,
+            "permutation_p": 0.10568943105689431
+          },
+          "nonthermal_c": {
+            "label": "electric_eui_nonthermal_c_1940-1979",
+            "insufficient_n": false,
+            "n_top": 49,
+            "n_iqr": 242,
+            "top_median": 0.05263157894736842,
+            "iqr_median": 0.09175084175084175,
+            "top_mean": 0.2213722466763652,
+            "iqr_mean": 0.17778428587620243,
+            "rate_ratio_mean": 1.2451733041834454,
+            "mann_whitney_p": 0.37727247588164925,
+            "permutation_p": 0.33256674332566744
+          }
+        },
+        {
+          "era": "1980+",
+          "all_open_c": {
+            "label": "electric_eui_all_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.04706533776301218,
+            "iqr_median": 0.08630952380952381,
+            "top_mean": 0.13286083032886947,
+            "iqr_mean": 0.18214413594447523,
+            "rate_ratio_mean": 0.7294268884361489,
+            "mann_whitney_p": 0.1460809394630799,
+            "permutation_p": 0.2565743425657434
+          },
+          "thermal_c": {
+            "label": "electric_eui_thermal_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.0,
+            "iqr_median": 0.011904761904761904,
+            "top_mean": 0.016462707908997284,
+            "iqr_mean": 0.03076411186438695,
+            "rate_ratio_mean": 0.5351270331341756,
+            "mann_whitney_p": 0.012208269190457035,
+            "permutation_p": 0.11888811118888111
+          },
+          "nonthermal_c": {
+            "label": "electric_eui_nonthermal_c_1980+",
+            "insufficient_n": false,
+            "n_top": 56,
+            "n_iqr": 278,
+            "top_median": 0.04001600640256102,
+            "iqr_median": 0.06403688524590165,
+            "top_mean": 0.11222994447143263,
+            "iqr_mean": 0.1488162315739735,
+            "rate_ratio_mean": 0.7541512325935052,
+            "mann_whitney_p": 0.24465194525098277,
+            "permutation_p": 0.3398660133986601
+          }
+        }
+      ]
+    }
+  },
+  "oil_delivery_sawtooth": {
+    "oil_heated_buildings_n": 669,
+    "oil_heated_2yr_panel_n": 581,
+    "delivery_timing_artifact_n": 114,
+    "all_buildings_2yr_avg_thermal_pre1940": {
+      "label": "2yr_avg_thermal_pre1940",
+      "insufficient_n": false,
+      "n_top": 228,
+      "n_iqr": 1140,
+      "top_median": 0.4124040920716112,
+      "iqr_median": 0.2386128364389234,
+      "top_mean": 0.6543355621406323,
+      "iqr_mean": 0.3959288520169021,
+      "rate_ratio_mean": 1.65265945840365,
+      "mann_whitney_p": 8.735967308218637e-10,
+      "permutation_p": 9.999000099990002e-05
+    },
+    "all_buildings_2yr_avg_thermal_all": {
+      "label": "2yr_avg_thermal_all",
+      "insufficient_n": false,
+      "n_top": 333,
+      "n_iqr": 1662,
+      "top_median": 0.39344262295081966,
+      "iqr_median": 0.18708333333333332,
+      "top_mean": 0.6117665611658634,
+      "iqr_mean": 0.338432979348185,
+      "rate_ratio_mean": 1.8076446401414934,
+      "mann_whitney_p": 6.413486726948211e-19,
+      "permutation_p": 9.999000099990002e-05
+    }
+  },
+  "prospective_time_split": {
+    "total_prospective_2025_2026_class_c": 97606,
+    "total_legacy_pre2025_open_class_c": 30894,
+    "site_eui_comparisons": [
+      {
+        "label": "prosp_site_eui_all_eras",
+        "insufficient_n": false,
+        "n_top": 333,
+        "n_iqr": 1665,
+        "top_median": 0.41379310344827586,
+        "iqr_median": 0.2619047619047619,
+        "top_mean": 0.8095408429894543,
+        "iqr_mean": 0.4837253884974353,
+        "rate_ratio_mean": 1.6735545874573141,
+        "mann_whitney_p": 1.103466117155948e-07,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "prosp_site_eui_pre-1940",
+        "insufficient_n": false,
+        "n_top": 228,
+        "n_iqr": 1143,
+        "top_median": 0.4542986425339367,
+        "iqr_median": 0.3157894736842105,
+        "top_mean": 0.8490304613715913,
+        "iqr_mean": 0.5728784727130928,
+        "rate_ratio_mean": 1.4820428796192524,
+        "mann_whitney_p": 0.0004883251297921036,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "prosp_site_eui_1940-1979",
+        "insufficient_n": false,
+        "n_top": 49,
+        "n_iqr": 242,
+        "top_median": 0.18636363636363637,
+        "iqr_median": 0.13113275613275616,
+        "top_mean": 0.41918684748028096,
+        "iqr_mean": 0.34304852302002103,
+        "rate_ratio_mean": 1.2219462243707615,
+        "mann_whitney_p": 0.06373934252665267,
+        "permutation_p": 0.5673432656734326
+      },
+      {
+        "label": "prosp_site_eui_1980+",
+        "insufficient_n": false,
+        "n_top": 56,
+        "n_iqr": 279,
+        "top_median": 0.13139386189258312,
+        "iqr_median": 0.14285714285714285,
+        "top_mean": 0.5865148873495176,
+        "iqr_mean": 0.3615559278848259,
+        "rate_ratio_mean": 1.6221968500993649,
+        "mann_whitney_p": 0.2609926529316461,
+        "permutation_p": 0.0964903509649035
+      }
+    ],
+    "thermal_eui_comparisons": [
+      {
+        "label": "prosp_thermal_eui_all_eras",
+        "insufficient_n": false,
+        "n_top": 333,
+        "n_iqr": 1662,
+        "top_median": 0.4444444444444444,
+        "iqr_median": 0.2555665512122711,
+        "top_mean": 0.832064480168329,
+        "iqr_mean": 0.480567230844739,
+        "rate_ratio_mean": 1.7314215925745284,
+        "mann_whitney_p": 2.2199114956907154e-09,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "prosp_thermal_eui_pre-1940",
+        "insufficient_n": false,
+        "n_top": 228,
+        "n_iqr": 1140,
+        "top_median": 0.46661828737300437,
+        "iqr_median": 0.3249528598365808,
+        "top_mean": 0.8701869668479836,
+        "iqr_mean": 0.577529522537095,
+        "rate_ratio_mean": 1.5067402321274252,
+        "mann_whitney_p": 0.0005151870401309211,
+        "permutation_p": 9.999000099990002e-05
+      },
+      {
+        "label": "prosp_thermal_eui_1940-1979",
+        "insufficient_n": false,
+        "n_top": 49,
+        "n_iqr": 242,
+        "top_median": 0.18636363636363637,
+        "iqr_median": 0.13214285714285715,
+        "top_mean": 0.3737423897420068,
+        "iqr_mean": 0.3391188933858258,
+        "rate_ratio_mean": 1.1020983997986475,
+        "mann_whitney_p": 0.13728877374917814,
+        "permutation_p": 0.7887211278872113
+      },
+      {
+        "label": "prosp_thermal_eui_1980+",
+        "insufficient_n": false,
+        "n_top": 56,
+        "n_iqr": 278,
+        "top_median": 0.19112850619699934,
+        "iqr_median": 0.13704850361197113,
+        "top_mean": 0.6222648164667114,
+        "iqr_mean": 0.3336410848558276,
+        "rate_ratio_mean": 1.865072512684112,
+        "mann_whitney_p": 0.03435474031152605,
+        "permutation_p": 0.03949605039496051
+      }
+    ],
+    "owner_glm_prospective_site_eui": {
+      "n_buildings": 3324,
+      "nb2_alpha_hat": 1.6672471232132386,
+      "irr": 1.3275542714000153,
+      "ci95_low": 1.1395232931032866,
+      "ci95_high": 1.5466119509613934,
+      "owner_clustered_p": 0.0002767431752484062
+    },
+    "owner_glm_prospective_thermal_eui": {
+      "n_buildings": 3324,
+      "nb2_alpha_hat": 1.6626863333175772,
+      "irr": 1.366794135629498,
+      "ci95_low": 1.163467540758255,
+      "ci95_high": 1.605653912762956,
+      "owner_clustered_p": 0.00014326275384383708
+    }
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "generated_utc": "2026-12-12T01:16:46Z",
+  "cbl_nonfiler_audit": {
+    "bronx_cbl_ll84_covered_bins": 8942,
+    "filed_cy2024_bins": 6508,
+    "nonfiler_total_bins": 2434,
+    "nonfiler_single_bldg_res_bins": 474,
+    "nonfiler_single_bldg_mf_3plus_bins": 473,
+    "nonfiler_campus_multibldg_bins": 1802,
+    "nonfiler_campus_total_open_class_c": 2204,
+    "comparisons_single_bldg_mf": [
+      {
+        "era": "all_eras",
+        "nonfiler_vs_iqr": {
+          "label": "nonfiler_vs_iqr_all_eras",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 473,
+            "median": 0.0,
+            "iqr": 0.3548387096774194,
+            "mean": 0.3624283490671845,
+            "total_events": 8167,
+            "total_units": 36992
+          },
+          "group_b": {
+            "n": 1665,
+            "median": 0.18421052631578946,
+            "iqr": 0.36446629213483145,
+            "mean": 0.33537905473054713,
+            "total_events": 31179,
+            "total_units": 105141
+          },
+          "rate_ratio_mean": 1.0806529029022685,
+          "mann_whitney_u": 260199.5,
+          "mann_whitney_p": 1.1754946519322709e-29,
+          "permutation_p": 0.3962603739626037
+        },
+        "nonfiler_vs_top_decile": {
+          "label": "nonfiler_vs_top_all_eras",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 473,
+            "median": 0.0,
+            "iqr": 0.3548387096774194,
+            "mean": 0.3624283490671845,
+            "total_events": 8167,
+            "total_units": 36992
+          },
+          "group_b": {
+            "n": 333,
+            "median": 0.3548387096774194,
+            "iqr": 0.6178571428571429,
+            "mean": 0.5631872577980813,
+            "total_events": 8457,
+            "total_units": 17350
+          },
+          "rate_ratio_mean": 0.6435308044507027,
+          "mann_whitney_u": 42244.5,
+          "mann_whitney_p": 3.496546604591551e-30,
+          "permutation_p": 0.00029997000299970003
+        }
+      },
+      {
+        "era": "pre-1940",
+        "nonfiler_vs_iqr": {
+          "label": "nonfiler_vs_iqr_pre-1940",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 178,
+            "median": 0.425,
+            "iqr": 0.933698210922787,
+            "mean": 0.8555440242202677,
+            "total_events": 6869,
+            "total_units": 8447
+          },
+          "group_b": {
+            "n": 1149,
+            "median": 0.24,
+            "iqr": 0.4263322884012539,
+            "mean": 0.3924344277888049,
+            "total_events": 23668,
+            "total_units": 62573
+          },
+          "rate_ratio_mean": 2.18009421100203,
+          "mann_whitney_u": 126963.5,
+          "mann_whitney_p": 2.066499319365033e-07,
+          "permutation_p": 9.999000099990002e-05
+        },
+        "nonfiler_vs_top_decile": {
+          "label": "nonfiler_vs_top_pre-1940",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 178,
+            "median": 0.425,
+            "iqr": 0.933698210922787,
+            "mean": 0.8555440242202677,
+            "total_events": 6869,
+            "total_units": 8447
+          },
+          "group_b": {
+            "n": 298,
+            "median": 0.3936910084451068,
+            "iqr": 0.6051585879172086,
+            "mean": 0.6043745074031482,
+            "total_events": 7848,
+            "total_units": 13997
+          },
+          "rate_ratio_mean": 1.4155858887833215,
+          "mann_whitney_u": 28317.5,
+          "mann_whitney_p": 0.21632429432786027,
+          "permutation_p": 0.003999600039996
+        }
+      },
+      {
+        "era": "1940-1979",
+        "nonfiler_vs_iqr": {
+          "label": "nonfiler_vs_iqr_1940-1979",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 19,
+            "median": 0.11711711711711711,
+            "iqr": 0.8172545472816802,
+            "mean": 0.48310019863672843,
+            "total_events": 754,
+            "total_units": 1985
+          },
+          "group_b": {
+            "n": 277,
+            "median": 0.09090909090909091,
+            "iqr": 0.23171171171171173,
+            "mean": 0.2265391560436349,
+            "total_events": 4162,
+            "total_units": 23456
+          },
+          "rate_ratio_mean": 2.1325240504722105,
+          "mann_whitney_u": 2678.5,
+          "mann_whitney_p": 0.8972794592750393,
+          "permutation_p": 0.061993800619938005
+        },
+        "nonfiler_vs_top_decile": {
+          "label": "nonfiler_vs_top_1940-1979",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 19,
+            "median": 0.11711711711711711,
+            "iqr": 0.8172545472816802,
+            "mean": 0.48310019863672843,
+            "total_events": 754,
+            "total_units": 1985
+          },
+          "group_b": {
+            "n": 21,
+            "median": 0.17307692307692307,
+            "iqr": 0.4123159303882195,
+            "mean": 0.2759071508294867,
+            "total_events": 493,
+            "total_units": 2452
+          },
+          "rate_ratio_mean": 1.7509520763935875,
+          "mann_whitney_u": 190.0,
+          "mann_whitney_p": 0.806348525322204,
+          "permutation_p": 0.2511748825117488
+        }
+      },
+      {
+        "era": "1980+",
+        "nonfiler_vs_iqr": {
+          "label": "nonfiler_vs_iqr_1980+",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 276,
+            "median": 0.0,
+            "iqr": 0.0,
+            "mean": 0.03609735153432179,
+            "total_events": 544,
+            "total_units": 26560
+          },
+          "group_b": {
+            "n": 239,
+            "median": 0.09345794392523364,
+            "iqr": 0.18159937622518466,
+            "mean": 0.18722854549346202,
+            "total_events": 3349,
+            "total_units": 19112
+          },
+          "rate_ratio_mean": 0.19279833339079322,
+          "mann_whitney_u": 10206.0,
+          "mann_whitney_p": 5.758703917326126e-47,
+          "permutation_p": 9.999000099990002e-05
+        },
+        "nonfiler_vs_top_decile": {
+          "label": "nonfiler_vs_top_1980+",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 276,
+            "median": 0.0,
+            "iqr": 0.0,
+            "mean": 0.03609735153432179,
+            "total_events": 544,
+            "total_units": 26560
+          },
+          "group_b": {
+            "n": 14,
+            "median": 0.03896103896103896,
+            "iqr": 0.08063856078561961,
+            "mean": 0.1174073909431215,
+            "total_events": 116,
+            "total_units": 901
+          },
+          "rate_ratio_mean": 0.3074538258993363,
+          "mann_whitney_u": 830.0,
+          "mann_whitney_p": 1.4382267254643347e-06,
+          "permutation_p": 0.0683931606839316
+        }
+      }
+    ]
+  },
+  "complaint_yield_audit": {
+    "total_bronx_problem_rows": 5235756,
+    "duplicate_excluded_rows": 907701,
+    "mapped_problem_rows": 5157005,
+    "building_id_bin_conflicts_quarantined": 164,
+    "active_1to1_building_ids": 33001,
+    "bin_agreement_rate_vs_ygpa_bin": 0.9989311998460338,
+    "audit_buildings_unobserved_n": 38,
+    "comparisons": [
+      {
+        "era": "all_eras",
+        "unobserved_top_n": 1,
+        "unobserved_iqr_n": 4,
+        "class_c_per_complaint": {
+          "label": "yield_complaint_all_eras",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 330,
+            "median": 0.06747280334728034,
+            "iqr": 0.1255833470631848,
+            "mean": 0.1084912112452108,
+            "total_events": 8452,
+            "total_units": 100808
+          },
+          "group_b": {
+            "n": 1657,
+            "median": 0.048484848484848485,
+            "iqr": 0.07782051282051283,
+            "mean": 0.07537365813602355,
+            "total_events": 31148,
+            "total_units": 497050
+          },
+          "rate_ratio_mean": 1.4393783442143866,
+          "mann_whitney_u": 317758.5,
+          "mann_whitney_p": 3.1398955840013932e-06,
+          "permutation_p": 9.999000099990002e-05
+        },
+        "class_c_per_problem": {
+          "label": "yield_problem_all_eras",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 330,
+            "median": 0.030816714150047483,
+            "iqr": 0.055666664964559166,
+            "mean": 0.052062457947677755,
+            "total_events": 8452,
+            "total_units": 236654
+          },
+          "group_b": {
+            "n": 1657,
+            "median": 0.023622047244094488,
+            "iqr": 0.041456622977579335,
+            "mean": 0.04059024664597999,
+            "total_events": 31148,
+            "total_units": 1059479
+          },
+          "rate_ratio_mean": 1.2826346782702776,
+          "mann_whitney_u": 305218.0,
+          "mann_whitney_p": 0.0008274153193760042,
+          "permutation_p": 0.0021997800219978004
+        },
+        "open_class_c_per_unit_excl_unobserved": {
+          "label": "excl_unobserved_all_eras",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 332,
+            "median": 0.35538545653362497,
+            "iqr": 0.615785522616918,
+            "mean": 0.5648836049601238,
+            "total_events": 8457,
+            "total_units": 17218
+          },
+          "group_b": {
+            "n": 1661,
+            "median": 0.18461538461538463,
+            "iqr": 0.3683094859565448,
+            "mean": 0.3361867104914877,
+            "total_events": 31179,
+            "total_units": 104836
+          },
+          "rate_ratio_mean": 1.6802675041327273,
+          "mann_whitney_u": 344516.0,
+          "mann_whitney_p": 6.557578842944721e-13,
+          "permutation_p": 9.999000099990002e-05
+        }
+      },
+      {
+        "era": "pre-1940",
+        "unobserved_top_n": 0,
+        "unobserved_iqr_n": 2,
+        "class_c_per_complaint": {
+          "label": "yield_complaint_pre-1940",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 297,
+            "median": 0.06862745098039216,
+            "iqr": 0.12488527091070514,
+            "mean": 0.10807482302767377,
+            "total_events": 7846,
+            "total_units": 94205
+          },
+          "group_b": {
+            "n": 1147,
+            "median": 0.047619047619047616,
+            "iqr": 0.07596211051408477,
+            "mean": 0.07553052591866227,
+            "total_events": 23668,
+            "total_units": 378705
+          },
+          "rate_ratio_mean": 1.4308760823942623,
+          "mann_whitney_u": 198555.5,
+          "mann_whitney_p": 1.0456763062320827e-05,
+          "permutation_p": 9.999000099990002e-05
+        },
+        "class_c_per_problem": {
+          "label": "yield_problem_pre-1940",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 297,
+            "median": 0.030864197530864196,
+            "iqr": 0.05523469405191122,
+            "mean": 0.05100950786251419,
+            "total_events": 7846,
+            "total_units": 223580
+          },
+          "group_b": {
+            "n": 1147,
+            "median": 0.022988505747126436,
+            "iqr": 0.03795687630837655,
+            "mean": 0.038552704749997946,
+            "total_events": 23668,
+            "total_units": 830809
+          },
+          "rate_ratio_mean": 1.3231110033211588,
+          "mann_whitney_u": 192287.0,
+          "mann_whitney_p": 0.0006065729330403123,
+          "permutation_p": 0.0007999200079992001
+        },
+        "open_class_c_per_unit_excl_unobserved": {
+          "label": "excl_unobserved_pre-1940",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 298,
+            "median": 0.3936910084451068,
+            "iqr": 0.6051585879172086,
+            "mean": 0.6043745074031482,
+            "total_events": 7848,
+            "total_units": 13997
+          },
+          "group_b": {
+            "n": 1147,
+            "median": 0.24074074074074073,
+            "iqr": 0.42720526963215744,
+            "mean": 0.3931187075233974,
+            "total_events": 23668,
+            "total_units": 62481
+          },
+          "rate_ratio_mean": 1.5373842451066195,
+          "mann_whitney_u": 206124.5,
+          "mann_whitney_p": 4.0478298840449995e-08,
+          "permutation_p": 9.999000099990002e-05
+        }
+      },
+      {
+        "era": "1940-1979",
+        "unobserved_top_n": 1,
+        "unobserved_iqr_n": 2,
+        "class_c_per_complaint": {
+          "label": "yield_complaint_1940-1979",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 20,
+            "median": 0.062380952380952384,
+            "iqr": 0.2796615060171076,
+            "mean": 0.1586589965250595,
+            "total_events": 493,
+            "total_units": 4367
+          },
+          "group_b": {
+            "n": 275,
+            "median": 0.03910614525139665,
+            "iqr": 0.07516383333179931,
+            "mean": 0.07115455874380622,
+            "total_events": 4162,
+            "total_units": 72062
+          },
+          "rate_ratio_mean": 2.229779782576057,
+          "mann_whitney_u": 3469.5,
+          "mann_whitney_p": 0.05062020441577856,
+          "permutation_p": 0.0024997500249975004
+        },
+        "class_c_per_problem": {
+          "label": "yield_problem_1940-1979",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 20,
+            "median": 0.03764005602240896,
+            "iqr": 0.1674759168084332,
+            "mean": 0.08479852234443555,
+            "total_events": 493,
+            "total_units": 9193
+          },
+          "group_b": {
+            "n": 275,
+            "median": 0.021595680863827234,
+            "iqr": 0.04325029232089243,
+            "mean": 0.04239326195283875,
+            "total_events": 4162,
+            "total_units": 140002
+          },
+          "rate_ratio_mean": 2.0002830270237615,
+          "mann_whitney_u": 3440.0,
+          "mann_whitney_p": 0.06086379309655246,
+          "permutation_p": 0.019998000199980003
+        },
+        "open_class_c_per_unit_excl_unobserved": {
+          "label": "excl_unobserved_1940-1979",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 20,
+            "median": 0.19273315180394826,
+            "iqr": 0.42493054543574216,
+            "mean": 0.289702508370961,
+            "total_events": 493,
+            "total_units": 2320
+          },
+          "group_b": {
+            "n": 275,
+            "median": 0.09259259259259259,
+            "iqr": 0.2303013084902849,
+            "mean": 0.22818671354213405,
+            "total_events": 4162,
+            "total_units": 23243
+          },
+          "rate_ratio_mean": 1.2695853490938167,
+          "mann_whitney_u": 3188.5,
+          "mann_whitney_p": 0.23374819095442667,
+          "permutation_p": 0.4697530246975302
+        }
+      },
+      {
+        "era": "1980+",
+        "unobserved_top_n": 0,
+        "unobserved_iqr_n": 0,
+        "class_c_per_complaint": {
+          "label": "yield_complaint_1980+",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 13,
+            "median": 0.030534351145038167,
+            "iqr": 0.06776878092667567,
+            "mean": 0.04082287239994354,
+            "total_events": 113,
+            "total_units": 2236
+          },
+          "group_b": {
+            "n": 235,
+            "median": 0.0603448275862069,
+            "iqr": 0.09113820274272555,
+            "mean": 0.07954525382186685,
+            "total_events": 3318,
+            "total_units": 46283
+          },
+          "rate_ratio_mean": 0.5132031194640729,
+          "mann_whitney_u": 1135.5,
+          "mann_whitney_p": 0.11934098429094955,
+          "permutation_p": 0.12968703129687031
+        },
+        "class_c_per_problem": {
+          "label": "yield_problem_1980+",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 13,
+            "median": 0.018691588785046728,
+            "iqr": 0.03914691943127962,
+            "mean": 0.025755141590633333,
+            "total_events": 113,
+            "total_units": 3881
+          },
+          "group_b": {
+            "n": 235,
+            "median": 0.03317535545023697,
+            "iqr": 0.05282589332139676,
+            "mean": 0.04842527364727888,
+            "total_events": 3318,
+            "total_units": 88668
+          },
+          "rate_ratio_mean": 0.5318532999571509,
+          "mann_whitney_u": 1188.0,
+          "mann_whitney_p": 0.17744107688007071,
+          "permutation_p": 0.15758424157584242
+        },
+        "open_class_c_per_unit_excl_unobserved": {
+          "label": "excl_unobserved_1980+",
+          "insufficient_n": false,
+          "group_a": {
+            "n": 14,
+            "median": 0.03896103896103896,
+            "iqr": 0.08063856078561961,
+            "mean": 0.1174073909431215,
+            "total_events": 116,
+            "total_units": 901
+          },
+          "group_b": {
+            "n": 239,
+            "median": 0.09345794392523364,
+            "iqr": 0.18159937622518466,
+            "mean": 0.18722854549346202,
+            "total_events": 3349,
+            "total_units": 19112
+          },
+          "rate_ratio_mean": 0.627080612273524,
+          "mann_whitney_u": 1290.5,
+          "mann_whitney_p": 0.15053069252374163,
+          "permutation_p": 0.37996200379962003
+        }
+      }
+    ]
+  }
+}

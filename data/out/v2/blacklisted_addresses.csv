@@ -1,0 +1,362 @@
+norm_addr,reg_degree,entity_degree,reasons
+1601 BRONXDALE AVE 10462,165,146,high_degree_ge_15_entities
+31 SPENCER ST 11205,72,99,high_degree_ge_15_entities
+825 NORTHERN BLVD 11021,164,98,high_degree_ge_15_entities
+1245 51 ST 11219,79,95,high_degree_ge_15_entities
+4419 THIRD AVE 10457,74,86,high_degree_ge_15_entities
+1995 BROADWAY 10023,31,84,high_degree_ge_15_entities
+1369 65TH ST 11219,66,81,high_degree_ge_15_entities
+3397 EAST TREMONT AVE 10461,68,80,high_degree_ge_15_entities
+3331 WHITE PLAINS RD 10467,69,78,high_degree_ge_15_entities
+111 BROOK ST 10583,77,77,high_degree_ge_15_entities
+2751 GRAND CONCOURSE 10468,136,72,high_degree_ge_15_entities
+8714 116TH ST 11418,115,70,high_degree_ge_15_entities
+1702 EAST 5TH ST 11223,41,67,high_degree_ge_15_entities
+244 WEST 54TH ST 10019,61,67,high_degree_ge_15_entities
+1245 51 11219,68,67,high_degree_ge_15_entities
+261 LENOX RD OFFICE 11226,71,67,high_degree_ge_15_entities
+1763 PITMAN AVE 10466,164,65,high_degree_ge_15_entities
+119 PONDFIELD RD 10708,108,65,high_degree_ge_15_entities
+5676 RIVERDALE AVE 10471,52,64,high_degree_ge_15_entities
+1118 LONGWOOD AVE 10474,54,63,high_degree_ge_15_entities
+452 EAST 149TH ST 10455,56,62,high_degree_ge_15_entities
+11 GRACE AVE 11021,55,60,high_degree_ge_15_entities
+5925 BROADWAY 10463,141,60,high_degree_ge_15_entities
+660 EAST 183RD ST 10458,75,59,high_degree_ge_15_entities
+515 MADISON AVE 10022,53,59,high_degree_ge_15_entities
+455 PARK AVE 11205,41,59,high_degree_ge_15_entities
+670 MYRTLE AVE 11205,36,57,high_degree_ge_15_entities
+20 S BROADWAY 10701,61,55,high_degree_ge_15_entities
+3605 SEDGWICK AVE 10463,66,55,high_degree_ge_15_entities
+5804A TYNDALL AVE 10471,39,53,high_degree_ge_15_entities
+17 BARSTOW RD 11021,83,53,high_degree_ge_15_entities
+2828 UNIVERSITY AVE 10468,44,51,high_degree_ge_15_entities
+931 MORRIS PARK AVE 10462,28,51,high_degree_ge_15_entities
+332 EAST 149TH ST 10451,48,50,high_degree_ge_15_entities
+20 TUCKAHOE RD 10710,29,50,high_degree_ge_15_entities
+2918 AVE M 11210,32,50,high_degree_ge_15_entities
+17214 89 AVE 11432,51,49,high_degree_ge_15_entities
+279 WEST 231ST ST 10463,59,48,high_degree_ge_15_entities
+223 SPENCER ST 11205,38,48,high_degree_ge_15_entities
+3651 BELL BLVD 11361,42,48,high_degree_ge_15_entities
+2094 BOSTON POST RD 10538,33,47,high_degree_ge_15_entities
+450 WEST 14TH ST 10014,51,45,high_degree_ge_15_entities
+104 LINDEN BLVD 11226,32,43,high_degree_ge_15_entities
+1175 GRAND CONCOURSE 10452,26,41,high_degree_ge_15_entities
+300 PENN ST 11211,28,41,high_degree_ge_15_entities
+4118 14TH AVE 11219,48,41,high_degree_ge_15_entities
+1826 MONROE AVE 10457,26,39,high_degree_ge_15_entities
+1314 59TH ST 11219,35,39,high_degree_ge_15_entities
+981 MORRIS PARK AVE 10462,29,38,high_degree_ge_15_entities
+8714 116 ST 11418,124,38,high_degree_ge_15_entities
+1605 DR MARTIN LUTHER KING JR BLVD 10453,59,37,high_degree_ge_15_entities
+338 JERICHO TURNPIKE 11791,36,37,high_degree_ge_15_entities
+2266 ANDREWS AVE NORTH 10468,36,37,high_degree_ge_15_entities
+5600A BROADWAY 10463,39,37,high_degree_ge_15_entities
+5014 16TH AVE 11204,35,37,high_degree_ge_15_entities
+257 PARK AVE SOUTH 10010,56,36,high_degree_ge_15_entities
+1417 AVE J 11230,25,36,high_degree_ge_15_entities
+617 EAST 188 ST 10458,32,36,high_degree_ge_15_entities
+14 PENN PLAZA 10122,36,35,high_degree_ge_15_entities
+3154 ALBANY CRESCENT 10463,34,35,high_degree_ge_15_entities
+367 WILLOUGHBY AVE 11205,29,34,high_degree_ge_15_entities
+4058 BRONX BLVD 10466,36,34,high_degree_ge_15_entities
+314 MCDONALD AVE 11218,19,33,high_degree_ge_15_entities
+6801 MAIN ST 11367,24,33,high_degree_ge_15_entities
+2432 GRAND CONCOURSE 10458,39,33,high_degree_ge_15_entities
+2385 ARTHUR AVE 10458,32,33,high_degree_ge_15_entities
+209 EMPIRE BLVD 11225,34,33,high_degree_ge_15_entities
+754 MACE AVE 10467,29,31,high_degree_ge_15_entities
+1144 EVERGREEN AVE 10472,28,31,high_degree_ge_15_entities
+1624 WEBSTER AVE 10457,24,30,high_degree_ge_15_entities
+3810 14TH AVE 11218,24,30,high_degree_ge_15_entities
+9906 METROPOLITAN AVE 11375,22,29,high_degree_ge_15_entities
+39 RANDOLPH ST 10705,16,29,high_degree_ge_15_entities
+4310 11TH ST 11101,15,28,high_degree_ge_15_entities
+726 EAST 237TH ST 10466,26,28,high_degree_ge_15_entities
+1809 PAULDING AVE 10462,28,28,high_degree_ge_15_entities
+1465 NELSON AVE 10452,54,28,high_degree_ge_15_entities
+3240 EAST TREMONT AVE 10461,17,27,high_degree_ge_15_entities
+1 SOUND SHORE DRIVE 06830,23,27,high_degree_ge_15_entities
+1369 65 ST 11219,21,27,high_degree_ge_15_entities
+231 CENTRAL AVE 10606,25,26,high_degree_ge_15_entities
+1454 43RD ST 11219,26,26,high_degree_ge_15_entities
+100 MAMARONECK AVE 10543,13,26,high_degree_ge_15_entities
+863 PROSPECT AVE 10459,45,26,high_degree_ge_15_entities
+2465 ARTHUR AVE 10458,21,26,high_degree_ge_15_entities
+1510 ST PETERS AVE 10461,18,26,high_degree_ge_15_entities
+2259 7TH AVE 10027,35,26,high_degree_ge_15_entities
+3240 E TREMONT AVE 10461,16,25,high_degree_ge_15_entities
+9 EAST 167 ST 10452,20,25,high_degree_ge_15_entities
+1021 MCDONALD AVE 11230,19,25,high_degree_ge_15_entities
+2049 BARTOW AVE 10475,127,25,high_degree_ge_15_entities
+4711 12TH AVE 11219,33,25,high_degree_ge_15_entities
+955 EAST 163RD ST 10459,46,25,high_degree_ge_15_entities
+920 PROSPECT AVE 10459,52,25,high_degree_ge_15_entities
+3092 HULL AVE 10467,16,25,high_degree_ge_15_entities
+24972 JERICHO TURNPIKE 11001,58,25,high_degree_ge_15_entities
+73 MARKET ST 10710,23,24,high_degree_ge_15_entities
+110 CHESTNUT RIDGE RD 07645,21,24,high_degree_ge_15_entities
+1920 ANTHONY AVE 10457,34,24,high_degree_ge_15_entities
+1419 60TH ST 11219,28,24,high_degree_ge_15_entities
+1626 BRONXDALE AVE 10462,27,24,high_degree_ge_15_entities
+900 GRAND CONCOURSE 10451,27,24,high_degree_ge_15_entities
+1919 WILLIAMSBRIDGE RD 10461,18,23,high_degree_ge_15_entities
+225 WEST 35TH ST 10001,14,23,high_degree_ge_15_entities
+1651 CONEY ISLAND AVE 11230,44,23,high_degree_ge_15_entities
+207 ROCKAWAY TURNPIKE 11559,17,23,high_degree_ge_15_entities
+230413 PO BOX 230413 GREAT NECK 11023,19,23,po_box|high_degree_ge_15_entities
+3867 EAST TREMONT AVE 10465,21,23,high_degree_ge_15_entities
+1044 NORTHERN BLVD 11576,57,23,high_degree_ge_15_entities
+2562 BRIGGS AVE 10458,14,23,high_degree_ge_15_entities
+11655 QUEENS BLVD 11375,15,23,high_degree_ge_15_entities
+4118 14 AVE 11219,20,23,high_degree_ge_15_entities
+696 EAST 187TH ST 10458,38,23,high_degree_ge_15_entities
+869 MORRIS PARK AVE 10462,45,22,high_degree_ge_15_entities
+542 MAIN ST 10801,49,22,high_degree_ge_15_entities
+1955 WILLIAMSBRIDGE RD 10461,18,22,high_degree_ge_15_entities
+909 THIRD AVE 10022,46,22,high_degree_ge_15_entities
+14724 HILLSIDE AVE 11435,16,22,high_degree_ge_15_entities
+95 GUERNSEY ST 11222,16,21,high_degree_ge_15_entities
+345 KEAR ST 10598,16,21,high_degree_ge_15_entities
+24 CHURCH ST 07042,24,21,high_degree_ge_15_entities
+250 SKILLMAN ST 11205,12,21,high_degree_ge_15_entities
+66 MINEOLA AVE 11577,16,21,high_degree_ge_15_entities
+22110 JAMAICA AVE 11428,49,21,high_degree_ge_15_entities
+199 LEE AVE 11211,17,21,high_degree_ge_15_entities
+280 E 204TH ST 10467,13,21,high_degree_ge_15_entities
+5600 A BROADWAY 10463,46,21,high_degree_ge_15_entities
+1853 WALLACE AVE 10462,34,20,high_degree_ge_15_entities
+4502 13TH AVE 11219,24,20,high_degree_ge_15_entities
+2000 WILLIAMSBRIDGE RD 10461,12,20,high_degree_ge_15_entities
+2361 NOSTRAND AVE 11210,23,20,high_degree_ge_15_entities
+915 YONKERS AVE 10704,11,20,high_degree_ge_15_entities
+210 EAST 23 ST 10010,28,20,high_degree_ge_15_entities
+2447 THIRD AVE 10451,16,20,high_degree_ge_15_entities
+228 PARK AVE SOUTH 10003,16,20,high_degree_ge_15_entities
+271 EAST 205TH ST 10467,15,19,high_degree_ge_15_entities
+180 MAIDEN LANE 10038,16,19,high_degree_ge_15_entities
+3205 GRAND CONCOURSE 10468,8,19,high_degree_ge_15_entities
+681 VAN NEST AVE 10462,15,19,high_degree_ge_15_entities
+13 WEST 38TH ST 10018,12,19,high_degree_ge_15_entities
+943 BRUCKNER BLVD 10459,22,19,high_degree_ge_15_entities
+9 PARK PL 11021,21,19,high_degree_ge_15_entities
+1178 EAST 180TH ST 10460,23,19,high_degree_ge_15_entities
+450 LEXINGTON AVE 10163,20,19,high_degree_ge_15_entities
+18508 UNION TURNPIKE 11366,12,18,high_degree_ge_15_entities
+4318 MARTHA AVE 10470,12,18,high_degree_ge_15_entities
+2001 MARCUS AVE 11042,259,18,high_degree_ge_15_entities
+733 YONKERS AVE 10704,8,18,high_degree_ge_15_entities
+1432 DORIS ST 10462,30,18,high_degree_ge_15_entities
+2419 CROTONA AVE 10458,14,18,high_degree_ge_15_entities
+60 CUTTER MILL RD 11021,19,18,high_degree_ge_15_entities
+18 MAIN ST 11576,14,18,high_degree_ge_15_entities
+3240 LUCERNE ST 10465,16,18,high_degree_ge_15_entities
+3677 EAST TREMONT AVE 10465,17,18,high_degree_ge_15_entities
+1391 STEBBINS AVE 10459,16,17,high_degree_ge_15_entities
+70 EMERSON DR 11023,16,17,high_degree_ge_15_entities
+11835 QUEENS BLVD 11375,13,17,high_degree_ge_15_entities
+2365 NOSTRAND AVE 11210,29,17,high_degree_ge_15_entities
+1430 BROADWAY 10018,5,17,high_degree_ge_15_entities
+1846 VICTOR ST 10462,19,17,high_degree_ge_15_entities
+1644 MAYFLOWER AVE 10461,13,17,high_degree_ge_15_entities
+109 MONTGOMERY AVE 10583,22,17,high_degree_ge_15_entities
+220 CENTUCK STATION 10710,14,17,high_degree_ge_15_entities
+1140 CASTLE HILL AVE 10462,41,17,high_degree_ge_15_entities
+3030 NORTHERN BLVD 11101,13,17,high_degree_ge_15_entities
+499 CHESTNUT ST 11516,15,17,high_degree_ge_15_entities
+3110 37TH AVE 11101,18,17,high_degree_ge_15_entities
+3671 BRONXWOOD AVE 10469,18,17,high_degree_ge_15_entities
+1509 BRYANT AVE 10460,22,16,high_degree_ge_15_entities
+2126 MULINER AVE 10462,13,16,high_degree_ge_15_entities
+5314 16TH AVE 11204,13,16,high_degree_ge_15_entities
+254 E 202 ST 10458,8,16,high_degree_ge_15_entities
+524 NORTH AVE 10801,15,16,high_degree_ge_15_entities
+150 BROADWAY 10038,22,16,high_degree_ge_15_entities
+12420 METROPOLITAN AVE 11415,15,16,high_degree_ge_15_entities
+745 NEREID AVE 10466,12,16,high_degree_ge_15_entities
+178 WALWORTH ST 11205,9,16,high_degree_ge_15_entities
+10035 METROPOLITAN AVE 11375,18,16,high_degree_ge_15_entities
+145 WEST 30TH ST 10001,27,16,high_degree_ge_15_entities
+2027 WILLIAMSBRIDGE RD 10461,13,16,high_degree_ge_15_entities
+19115 JAMAICA AVE 11423,14,16,high_degree_ge_15_entities
+3211 BAINBRIDGE AVE 10467,12,16,high_degree_ge_15_entities
+1902 WHITESTONE EXPRESSWAY 11357,14,16,high_degree_ge_15_entities
+1127 LONGWOOD AVE 10474,58,16,high_degree_ge_15_entities
+3153 PERRY AVE 10467,11,16,high_degree_ge_15_entities
+24825 NORTHERN BLVD 11362,15,16,high_degree_ge_15_entities
+2430 WESTCHESTER AVE 10461,16,16,high_degree_ge_15_entities
+798 WESTCHESTER 10455,23,15,high_degree_ge_15_entities
+1285 52ND ST 11219,15,15,high_degree_ge_15_entities
+1 STATE ST 10004,10,15,high_degree_ge_15_entities
+55 WEST 116 ST 10026,8,15,high_degree_ge_15_entities
+1499 CONEY ISLAND AVE 11230,10,15,high_degree_ge_15_entities
+3301 VERNON BLVD 11106,49,15,high_degree_ge_15_entities
+295 HEYWARD ST 11206,13,15,high_degree_ge_15_entities
+3184 WESTCHESTER AVE 10461,14,15,high_degree_ge_15_entities
+1972 CROTONA AVE 10457,11,15,high_degree_ge_15_entities
+1858 COLDEN AVE 10462,15,15,high_degree_ge_15_entities
+895 MAMARONECK AVE 10543,8,15,high_degree_ge_15_entities
+17214 89TH AVE 11432,50,15,high_degree_ge_15_entities
+8807 82ND AVE 11385,12,15,high_degree_ge_15_entities
+1601 BRONXDALE 10462,15,15,high_degree_ge_15_entities
+146 SPENCER ST 11205,10,15,high_degree_ge_15_entities
+73 GARDEN ST 11577,19,15,high_degree_ge_15_entities
+55 NORTHERN BLVD 11021,8,15,high_degree_ge_15_entities
+16 MIDDLE NECK RD 11021,14,15,high_degree_ge_15_entities
+27720 JEFFERSON AVE 92590,18,15,high_degree_ge_15_entities
+463 7TH AVE 10018,24,15,high_degree_ge_15_entities
+174 EAST 206 ST 10458,27,15,high_degree_ge_15_entities
+2611 MERRICK RD PO BOX 1201 11710,12,13,po_box
+721205 PO BOX 11372,10,11,po_box
+PO BOX 670095 10467,15,11,po_box
+PO BOX 112 10502,12,8,po_box
+PO BOX 1183 07620,6,8,po_box
+PO BOX 250 11753,4,7,po_box
+8607 PO BOX 10803,5,6,po_box
+POBOX 190311 11219,3,5,po_box
+PO BOX 723 10710,3,5,po_box
+PO BOX 610509 11361,4,5,po_box
+PO BOX 8607 10803,3,5,po_box
+PO BOX 622479 10462,22,5,po_box
+PO BOX 650212 11365,1,4,po_box
+231261 P O BOX 11023,4,4,po_box
+POB15 PO BOX 15 07020,1,3,po_box
+751237 P O BOX 11375,2,3,po_box
+PO BOX 788 10530,2,3,po_box
+721205 P O BOX 11372,1,3,po_box
+231261 PO BOX 11023,2,3,po_box
+PO BOX 370 10040,2,3,po_box
+655 COURTLANDT AVE PO BOX 1325 10451,1,3,po_box
+PO BOX 580 10468,3,3,po_box
+PO BOX 2302 06484,1,3,po_box
+510 P O BOX 510 10707,1,3,po_box
+0 P O BOX 14 10470,1,3,po_box
+21235 42ND AVE PO BOX 610285 11361,1,3,po_box
+PO BOX 396 08836,1,3,po_box
+1003 PO BOX 10473,1,3,po_box
+POBOX 159 11577,1,2,po_box
+POBOX 1023 CORNELL STATION 10473,4,2,po_box
+799 PO BOX 10027,1,2,po_box
+PO PO BOX 230413 GREAT NECK 11023,1,2,po_box
+PO BOX 1026 BRONX NY 10451 10451,1,2,po_box
+528 PO BOX 10462,2,2,po_box
+NONE PO BOX 326 10982,2,2,po_box
+229 E 85TH ST POBOX 1304 10028,1,2,po_box
+1525 EAST GUNHILL P O BOX 9 10469,1,2,po_box
+PO BOX 32 10914,1,2,po_box
+559 P O BOX 559 10702,1,2,po_box
+PO BOX 4 10465,1,2,po_box
+PO BOX 29 10451,1,2,po_box
+528 PO BOX 528 10462,2,2,po_box
+PO BOX 230228 11223,1,2,po_box
+220436 P O BOX 11022,1,2,po_box
+5366 PO BOX 07054,1,2,po_box
+PO BOX 1483 10573,1,2,po_box
+404 PO BOX 10470,2,2,po_box
+PO BOX 1676 06840,1,2,po_box
+292 PO BOX 8 292 KATONAH AVE 10536,3,2,po_box
+PO BOX 162 10458,2,2,po_box
+230413 PO BOX 230413 11023,1,2,po_box
+PO BOX 71 FLEETWOOD STATION 10552,2,2,po_box
+PO BOX 71 FLEETWOOD STA 10552,1,2,po_box
+2038 HILLSIDE AVE P O BOX 2242 11040,1,2,po_box
+412 PO BOX 10546,1,2,po_box
+PO BOX 580047 10458,2,2,po_box
+0 PO BOX 7067 06897,1,2,po_box
+PO BOX 1082 10471,1,2,po_box
+151 PO BOX 07653,1,2,po_box
+PO BOX 1493 10802,1,2,po_box
+PO BOX 313 10709,2,2,po_box
+PO BOX 434 10577,1,2,po_box
+POBOX 205 11576,1,2,po_box
+JAF POST OFFICE P O BOX 8486 10016,2,2,po_box
+PO BOX 305 10708,6,2,po_box
+PO BOX 355 10804,1,2,po_box
+PO BOX 597 CROTONA AVE 10457,1,1,po_box
+4592 PO BOX 10163,1,1,po_box
+PO BOX 8311 07620,1,1,po_box
+PO BOX 410 10472,1,1,po_box
+2 PO BOX 230 SOUNDVIEW STATION 10472,1,1,po_box
+NONE P O BOX 326 10952,1,1,po_box
+0 PO BOX 11375 11375,1,1,po_box
+PO BOX 256 WOODLAWN STATION 10470,1,1,po_box
+404 PO BOX 10708,1,1,po_box
+194 PO BOX 194 10461,1,1,po_box
+BOX 113 P O BOX 113 11548,1,1,po_box
+PO BOX 940 10523,2,1,po_box
+1984 PO BOX 1984 10101,1,1,po_box
+PO BOX 1725 P O BOX 1725 10451,1,1,po_box
+PO BOX 525 11557,1,1,po_box
+PO BOX 814 10469,1,1,po_box
+PO BOX 159 11577,1,1,po_box
+PO BOX 580 10467,1,1,po_box
+PO BOX 77 11507,3,1,po_box
+PO BOX 142 10009,1,1,po_box
+PO BOX 326 10982,1,1,po_box
+P O BOX 6304 10451,1,1,po_box
+PO BOX 125 10459,1,1,po_box
+PO BOX 230315 11223,1,1,po_box
+450 PO BOX 10163,1,1,po_box
+582 PO BOX 582 11570,1,1,po_box
+FDR PO BOX 8374 10150,1,1,po_box
+661274 P O BOX 10466,1,1,po_box
+PO BOX 181 10274,1,1,po_box
+PO BOX 170 07401,1,1,po_box
+1 PO BOX 230 SOUNDVIEW STATION 10472,1,1,po_box
+POBOX 303 11577,1,1,po_box
+P O BOX 185 OLD CHELSEA STATION 10113,2,1,po_box
+00 PO BOX 580 10468,1,1,po_box
+POBOX 294 10710,1,1,po_box
+1525 EAST GUN HILL P O BOX 9 10469,1,1,po_box
+POBOX 2022 10101,1,1,po_box
+PO BOX 2022 10101,1,1,po_box
+PO BOX 467 P O BOX 467 10475,1,1,po_box
+PO BOX 221 11208,1,1,po_box
+150 VETS HWY PO BOX 280 11725,1,1,po_box
+1026 PO BOX 10473,1,1,po_box
+P O BOX 1725 P O BOX 1725 10451,1,1,po_box
+PO PO BOX 61 10710,1,1,po_box
+PO BOX 524272 10452,1,1,po_box
+236261 P O BOX 11023,1,1,po_box
+P O BOX 20214 10009,1,1,po_box
+8608 PO BOX 10803,1,1,po_box
+00 P O BOX 7967 06897,1,1,po_box
+NONE P O BOX 326 10982,2,1,po_box
+POBOX 878 10452,1,1,po_box
+1525 GUN HIL P O BOX 884 10469,1,1,po_box
+PILGRIM STA P O BOX 610094 10461,1,1,po_box
+1894 PO BOX 194 10461,1,1,po_box
+PO BOX 61 PO BOX 61 10710,1,1,po_box
+PO BOX 603 10456,1,1,po_box
+PO PO BOX 10163,1,1,po_box
+PO BOX 220197 11422,1,1,po_box
+1 PO BOX 112 10502,1,1,po_box
+924 P O BOX 924 10472,1,1,po_box
+PO BOX 754094 11375,1,1,po_box
+PO BOX 580180 10458,2,1,po_box
+1361 P O BOX 10461,1,1,po_box
+230315 PO BOX 11223,1,1,po_box
+PO BOX 230416 11023,1,1,po_box
+8652 PO BOX 10591,1,1,po_box
+POBOX 650068 11365,1,1,po_box
+1 P O BOX 230 10472,1,1,po_box
+PO BOX 1593 10459,1,1,po_box
+61 PO BOX 61 10710,1,1,po_box
+582 P O BOX 11570,1,1,po_box
+1 255 NORTH AVE P O BOX 1817 10802,1,1,po_box
+308 PO BOX 308 10578,1,1,po_box
+PO BOX 29 10457,1,1,po_box
+PO BOX 110 11746,1,1,po_box
+PO BOX 190533 11219,1,1,po_box
+151 PO BOX 151 07653,1,1,po_box
+POBOX 610289 11361,1,1,po_box
+PO P O BOX 29 10451,1,1,po_box
+P O BOX 69 10460,1,1,po_box
+00 P O BOX 580 10468,1,1,po_box
+230413 PO BOX 230413 GREAT NECK 10018,1,1,po_box
+PO BOX 857 10523,2,1,po_box
+0 PO BOX 1441 11582,1,1,po_box
+417 PO BOX 10456,1,1,po_box
+PO BOX 63 10952,1,1,po_box
+PO BOX 71 10710,1,0,po_box

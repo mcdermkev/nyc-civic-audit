@@ -5,6 +5,9 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import shutil
+import sys
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +17,15 @@ import polars as pl
 from scipy.stats import mannwhitneyu
 
 from src.profile_raw import find_latest_raw_dir, run_profile
-from src.receipts import make_entry, sha256_file, verify_manifest, write_manifest
+from src.receipts import ManifestVerificationError, make_entry, sha256_file, verify_manifest, write_manifest
+
+
+class AuditInvariantError(RuntimeError):
+    """Fail-closed invariant error carrying an exact pre-declared error code."""
+
+    def __init__(self, code: str, message: str) -> None:
+        self.code = code
+        super().__init__(f"{code}: {message}")
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SQL_PATH = REPO_ROOT / "sql" / "build_audit.sql"
@@ -298,11 +309,20 @@ def _render_briefing(summary: dict[str, Any], audit_df: pl.DataFrame, campus_df:
     return "\n".join(lines) + "\n"
 
 
-def run_build_audit(raw_dir: Path, out_dir: Path, target_year: int | None = None) -> dict[str, Any]:
-    """Execute SQL pipeline, compute statistics, write outputs and fail-closed manifest."""
+def run_build_audit(
+    raw_dir: Path,
+    out_dir: Path,
+    target_year: int | None = None,
+    *,
+    strict_guards: bool = False,
+    custom_sql_path: Path | None = None,
+) -> dict[str, Any]:
+    """Execute SQL pipeline, enforce fail-closed guards via atomic staging, and sign outputs."""
     raw_manifest_path = raw_dir / "manifest.json"
-    verify_manifest(raw_manifest_path, base_dir=raw_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        verify_manifest(raw_manifest_path, base_dir=raw_dir)
+    except ManifestVerificationError as exc:
+        raise AuditInvariantError("ERR_MANIFEST_CORRUPT", str(exc)) from exc
 
     profile_json = out_dir / "raw_profile.json"
     if target_year is None:
@@ -310,6 +330,7 @@ def run_build_audit(raw_dir: Path, out_dir: Path, target_year: int | None = None
             prof = json.loads(profile_json.read_text(encoding="utf-8"))
             target_year = int(prof["recommended_report_year"])
         else:
+            out_dir.mkdir(parents=True, exist_ok=True)
             prof = run_profile(raw_dir, out_dir)
             target_year = int(prof["recommended_report_year"])
 
@@ -317,78 +338,138 @@ def run_build_audit(raw_dir: Path, out_dir: Path, target_year: int | None = None
     hpd_path = (raw_dir / "hpd_bronx.parquet").resolve().as_posix()
     pluto_path = (raw_dir / "pluto_bronx.parquet").resolve().as_posix()
     cbl_file = raw_dir / "dob_cbl_2026.parquet"
+    sql_file = custom_sql_path.resolve() if custom_sql_path else SQL_PATH
 
-    con = duckdb.connect(":memory:")
+    out_dir.parent.mkdir(parents=True, exist_ok=True)
+    stage_dir = Path(tempfile.mkdtemp(prefix=".stage_audit_", dir=str(out_dir.parent)))
     try:
-        con.execute(f"SET VARIABLE target_year = {int(target_year)}")
-        con.execute(f"CREATE OR REPLACE TEMP VIEW raw_ll84 AS SELECT * FROM read_parquet('{ll84_path}')")
-        con.execute(f"CREATE OR REPLACE TEMP VIEW raw_hpd AS SELECT * FROM read_parquet('{hpd_path}')")
-        con.execute(f"CREATE OR REPLACE TEMP VIEW raw_pluto AS SELECT * FROM read_parquet('{pluto_path}')")
-        if cbl_file.is_file():
+        con = duckdb.connect(":memory:")
+        try:
+            con.execute(f"SET VARIABLE target_year = {int(target_year)}")
+            con.execute(f"CREATE OR REPLACE TEMP VIEW raw_ll84 AS SELECT * FROM read_parquet('{ll84_path}')")
+            con.execute(f"CREATE OR REPLACE TEMP VIEW raw_hpd AS SELECT * FROM read_parquet('{hpd_path}')")
+            con.execute(f"CREATE OR REPLACE TEMP VIEW raw_pluto AS SELECT * FROM read_parquet('{pluto_path}')")
+            if cbl_file.is_file():
+                con.execute(
+                    f"CREATE OR REPLACE TEMP VIEW raw_cbl AS SELECT * FROM read_parquet('{cbl_file.resolve().as_posix()}')"
+                )
+            else:
+                con.execute(
+                    """
+                    CREATE OR REPLACE TEMP VIEW raw_cbl AS
+                    SELECT
+                        CAST(NULL AS VARCHAR) AS bin_7,
+                        CAST(NULL AS VARCHAR) AS bbl_10,
+                        CAST(NULL AS VARCHAR) AS ll97_pathway_col_c,
+                        CAST(NULL AS VARCHAR) AS ll97_pathway_col_d,
+                        CAST(NULL AS VARCHAR) AS ll84_coverage_col_e,
+                        CAST(NULL AS VARCHAR) AS ll84_coverage_col_f
+                    WHERE 1=0
+                    """
+                )
+
+            if strict_guards:
+                hpd_dups = con.execute(
+                    "SELECT COUNT(*) - COUNT(DISTINCT violationid) FROM raw_hpd WHERE violationid IS NOT NULL"
+                ).fetchone()[0]
+                if int(hpd_dups) > 0:
+                    raise AuditInvariantError("ERR_DUP_VIOLATION_ID", f"Found {hpd_dups} duplicate violationid rows in raw_hpd")
+
+                pluto_dups = con.execute(
+                    """
+                    SELECT COUNT(*) - COUNT(DISTINCT REGEXP_REPLACE(REGEXP_REPLACE(TRIM(bbl), '\\.0+$', ''), '[^0-9]', '', 'g'))
+                    FROM raw_pluto
+                    """
+                ).fetchone()[0]
+                if int(pluto_dups) > 0:
+                    raise AuditInvariantError("ERR_CAMPUS_FANOUT", f"Found {pluto_dups} duplicate BBL rows in raw_pluto")
+
+            sql_text = sql_file.read_text(encoding="utf-8")
+            con.execute(sql_text)
+
+            # Post-SQL fail-closed invariant gates before emitting any output
+            bin_dups = con.execute(
+                "SELECT COUNT(*) - COUNT(DISTINCT bin_7) FROM bronx_bin_audit"
+            ).fetchone()[0]
+            if int(bin_dups) > 0:
+                raise AuditInvariantError("ERR_CAMPUS_FANOUT", f"Found {bin_dups} duplicate bin_7 rows in bronx_bin_audit")
+
+            zero_units = con.execute(
+                "SELECT COUNT(*) FROM bronx_bin_audit WHERE pluto_unitsres IS NULL OR pluto_unitsres <= 0"
+            ).fetchone()[0]
+            if int(zero_units) > 0:
+                raise AuditInvariantError("ERR_ZERO_UNIT_LEAK", f"Found {zero_units} zero/null unit rows in bronx_bin_audit")
+
+            bad_eui = con.execute(
+                "SELECT COUNT(*) FROM bronx_bin_audit WHERE site_eui_kbtu_ft IS NULL OR site_eui_kbtu_ft <= 0"
+            ).fetchone()[0]
+            if int(bad_eui) > 0:
+                raise AuditInvariantError("ERR_NEGATIVE_EUI_LEAK", f"Found {bad_eui} <=0 or null EUI rows in bronx_bin_audit")
+
+            if strict_guards:
+                swapped = con.execute(
+                    "SELECT COUNT(*) FROM bronx_bin_audit WHERE LEFT(bbl_10, 1) != LEFT(bin_7, 1)"
+                ).fetchone()[0]
+                if int(swapped) > 0:
+                    raise AuditInvariantError("ERR_BBL_BIN_SWAP", f"Found {swapped} BBL/BIN borough mismatches in bronx_bin_audit")
+
+            excl_out = stage_dir / "exclusion_ledger.parquet"
+            audit_out = stage_dir / "bronx_bin_audit.parquet"
+            campus_out = stage_dir / "bronx_campus_ledger.parquet"
+            excl_csv = stage_dir / "exclusion_ledger_summary.csv"
+            hpd_csv = stage_dir / "hpd_status_matrix.csv"
+
+            con.execute(f"COPY exclusion_ledger TO '{excl_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
+            con.execute(f"COPY bronx_bin_audit TO '{audit_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
+            con.execute(f"COPY bronx_campus_ledger TO '{campus_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
             con.execute(
-                f"CREATE OR REPLACE TEMP VIEW raw_cbl AS SELECT * FROM read_parquet('{cbl_file.resolve().as_posix()}')"
+                f"""
+                COPY (
+                    SELECT exclusion_reason, COUNT(*) AS row_count
+                    FROM exclusion_ledger
+                    GROUP BY exclusion_reason
+                    ORDER BY row_count DESC, exclusion_reason
+                ) TO '{excl_csv.resolve().as_posix()}' (HEADER, DELIMITER ',')
+                """
             )
-        else:
             con.execute(
-                """
-                CREATE OR REPLACE TEMP VIEW raw_cbl AS
-                SELECT
-                    CAST(NULL AS VARCHAR) AS bin_7,
-                    CAST(NULL AS VARCHAR) AS bbl_10,
-                    CAST(NULL AS VARCHAR) AS ll97_pathway_col_c,
-                    CAST(NULL AS VARCHAR) AS ll97_pathway_col_d,
-                    CAST(NULL AS VARCHAR) AS ll84_coverage_col_e,
-                    CAST(NULL AS VARCHAR) AS ll84_coverage_col_f
-                WHERE 1=0
+                f"""
+                COPY (
+                    SELECT
+                        COALESCE(NULLIF(TRIM(violationstatus), ''), '<NULL>') AS violationstatus,
+                        COALESCE(NULLIF(TRIM(currentstatus), ''), '<NULL>') AS currentstatus,
+                        COUNT(*) AS row_count,
+                        SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'A' THEN 1 ELSE 0 END) AS class_a,
+                        SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'B' THEN 1 ELSE 0 END) AS class_b,
+                        SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'C' THEN 1 ELSE 0 END) AS class_c,
+                        (UPPER(COALESCE(currentstatus, '')) LIKE '%NO ACCESS%') AS is_no_access,
+                        (UPPER(COALESCE(currentstatus, '')) LIKE '%CERTIF%') AS is_certification_status
+                    FROM raw_hpd
+                    GROUP BY 1, 2, 7, 8
+                    ORDER BY row_count DESC, 1, 2
+                ) TO '{hpd_csv.resolve().as_posix()}' (HEADER, DELIMITER ',')
                 """
             )
+        finally:
+            con.close()
 
-        sql_text = SQL_PATH.read_text(encoding="utf-8")
-        con.execute(sql_text)
+        exclusion_df = pl.read_parquet(excl_out)
+        audit_df = pl.read_parquet(audit_out)
+        campus_df = pl.read_parquet(campus_out)
 
-        excl_out = out_dir / "exclusion_ledger.parquet"
-        audit_out = out_dir / "bronx_bin_audit.parquet"
-        campus_out = out_dir / "bronx_campus_ledger.parquet"
-        excl_csv = out_dir / "exclusion_ledger_summary.csv"
-        hpd_csv = out_dir / "hpd_status_matrix.csv"
-
-        con.execute(f"COPY exclusion_ledger TO '{excl_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
-        con.execute(f"COPY bronx_bin_audit TO '{audit_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
-        con.execute(f"COPY bronx_campus_ledger TO '{campus_out.resolve().as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)")
-        con.execute(
-            f"""
-            COPY (
-                SELECT exclusion_reason, COUNT(*) AS row_count
-                FROM exclusion_ledger
-                GROUP BY exclusion_reason
-                ORDER BY row_count DESC, exclusion_reason
-            ) TO '{excl_csv.resolve().as_posix()}' (HEADER, DELIMITER ',')
-            """
-        )
-        con.execute(
-            f"""
-            COPY (
-                SELECT
-                    COALESCE(NULLIF(TRIM(violationstatus), ''), '<NULL>') AS violationstatus,
-                    COALESCE(NULLIF(TRIM(currentstatus), ''), '<NULL>') AS currentstatus,
-                    COUNT(*) AS row_count,
-                    SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'A' THEN 1 ELSE 0 END) AS class_a,
-                    SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'B' THEN 1 ELSE 0 END) AS class_b,
-                    SUM(CASE WHEN UPPER(TRIM(COALESCE(class, ''))) = 'C' THEN 1 ELSE 0 END) AS class_c,
-                    (UPPER(COALESCE(currentstatus, '')) LIKE '%NO ACCESS%') AS is_no_access,
-                    (UPPER(COALESCE(currentstatus, '')) LIKE '%CERTIF%') AS is_certification_status
-                FROM raw_hpd
-                GROUP BY 1, 2, 7, 8
-                ORDER BY row_count DESC, 1, 2
-            ) TO '{hpd_csv.resolve().as_posix()}' (HEADER, DELIMITER ',')
-            """
-        )
+        # Commit staged artifacts to out_dir only after all guards succeeded
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for staged_file in stage_dir.iterdir():
+            shutil.move(str(staged_file), str(out_dir / staged_file.name))
     finally:
-        con.close()
+        if stage_dir.exists():
+            shutil.rmtree(stage_dir, ignore_errors=True)
 
-    exclusion_df = pl.read_parquet(excl_out)
-    audit_df = pl.read_parquet(audit_out)
-    campus_df = pl.read_parquet(campus_out)
+    excl_out = out_dir / "exclusion_ledger.parquet"
+    audit_out = out_dir / "bronx_bin_audit.parquet"
+    campus_out = out_dir / "bronx_campus_ledger.parquet"
+    excl_csv = out_dir / "exclusion_ledger_summary.csv"
+    hpd_csv = out_dir / "hpd_status_matrix.csv"
 
     excl_counts = (
         exclusion_df.group_by("exclusion_reason")
@@ -493,10 +574,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--raw-dir", type=Path, default=None, help="Raw snapshot directory")
     parser.add_argument("--out-dir", type=Path, default=REPO_ROOT / "data" / "out", help="Output directory")
     parser.add_argument("--year", type=int, default=None, help="Override LL84 report_year (default: from raw_profile.json)")
+    parser.add_argument("--strict-guards", action="store_true", help="Enable strict pre/post poison-pill guards")
+    parser.add_argument("--custom-sql", type=Path, default=None, help="Optional custom SQL file (for poison-pill tests)")
     args = parser.parse_args(argv)
 
     raw_dir = args.raw_dir.resolve() if args.raw_dir else find_latest_raw_dir(REPO_ROOT / "data" / "raw")
-    run_build_audit(raw_dir, args.out_dir.resolve(), target_year=args.year)
+    try:
+        run_build_audit(
+            raw_dir,
+            args.out_dir.resolve(),
+            target_year=args.year,
+            strict_guards=args.strict_guards,
+            custom_sql_path=args.custom_sql,
+        )
+    except AuditInvariantError as exc:
+        print(f"[FAIL] {exc}", file=sys.stderr)
+        return 1
     return 0
 
 

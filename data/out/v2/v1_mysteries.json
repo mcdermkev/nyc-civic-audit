@@ -1,0 +1,130 @@
+{
+  "generated_utc": "2026-12-12T01:15:17Z",
+  "duplicate_bin_forensics": {
+    "duplicate_bins_n": 225,
+    "excluded_duplicate_rows_n": 227,
+    "distinct_eui_gt_0_01_bins_n": 189,
+    "distinct_eui_gt_10pct_bins_n": 81,
+    "median_abs_eui_span": 4.800000000000004,
+    "max_abs_eui_span": 302.5,
+    "classification_counts": [
+      {
+        "dup_class": "distinct_pid_split_mixed_use_or_gfa",
+        "bin_count": 140,
+        "excluded_row_count": 140
+      },
+      {
+        "dup_class": "distinct_pid_diff_eui_same_gfa",
+        "bin_count": 49,
+        "excluded_row_count": 51
+      },
+      {
+        "dup_class": "distinct_pid_identical_eui",
+        "bin_count": 36,
+        "excluded_row_count": 36
+      }
+    ],
+    "pre1940_sensitivity": {
+      "kept": {
+        "top_mean": 0.6060734923915602,
+        "iqr_mean": 0.40467997928093513,
+        "rate_ratio": 1.497661172832112
+      },
+      "alternate": {
+        "top_mean": 0.6079627109855652,
+        "iqr_mean": 0.4093280620127459,
+        "rate_ratio": 1.4852700496420743
+      },
+      "averaged": {
+        "top_mean": 0.6056005642208625,
+        "iqr_mean": 0.4098583604973052,
+        "rate_ratio": 1.4775849966462848
+      }
+    }
+  },
+  "bbl_bin_borough_mismatches": [
+    {
+      "property_id": "9783302",
+      "bin_7": "3256588",
+      "bbl_10": "2023160001",
+      "ll84_address": "101 Lincoln Ave",
+      "pluto_address": "101 LINCOLN AVENUE",
+      "site_eui": 29.4,
+      "open_class_c": 0.0
+    }
+  ],
+  "campus_profile": {
+    "total_campus_ledger_rows": 1157,
+    "breakdown": [
+      {
+        "campus_type": "campus_child_only",
+        "row_count": 724,
+        "sum_gfa_msqft": 94.82,
+        "eui_null": 495.0,
+        "eui_le_0": 1.0,
+        "eui_0_to_500": 226.0,
+        "eui_500_to_1000": 2.0,
+        "eui_gt_1000": 0.0
+      },
+      {
+        "campus_type": "campus_parent_self",
+        "row_count": 216,
+        "sum_gfa_msqft": 96.38,
+        "eui_null": 4.0,
+        "eui_le_0": 0.0,
+        "eui_0_to_500": 212.0,
+        "eui_500_to_1000": 0.0,
+        "eui_gt_1000": 0.0
+      },
+      {
+        "campus_type": "multi_bin_string_only",
+        "row_count": 116,
+        "sum_gfa_msqft": 13.59,
+        "eui_null": 13.0,
+        "eui_le_0": 1.0,
+        "eui_0_to_500": 102.0,
+        "eui_500_to_1000": 0.0,
+        "eui_gt_1000": 0.0
+      },
+      {
+        "campus_type": "ll84_multi_bldg_only",
+        "row_count": 55,
+        "sum_gfa_msqft": 21.22,
+        "eui_null": 1.0,
+        "eui_le_0": 0.0,
+        "eui_0_to_500": 54.0,
+        "eui_500_to_1000": 0.0,
+        "eui_gt_1000": 0.0
+      },
+      {
+        "campus_type": "pluto_multi_building_lot_only",
+        "row_count": 46,
+        "sum_gfa_msqft": 5.48,
+        "eui_null": 3.0,
+        "eui_le_0": 0.0,
+        "eui_0_to_500": 43.0,
+        "eui_500_to_1000": 0.0,
+        "eui_gt_1000": 0.0
+      }
+    ],
+    "total_raw_mf_gfa_sqft": 479562890.0,
+    "campus_ledger_raw_gfa_sqft": 231497100.0,
+    "included_gfa_sqft": 217218485.0,
+    "campus_ledger_dedup_gfa_sqft": 137591521.0,
+    "campus_share_of_raw_mf_gfa": 0.4827252167072394
+  },
+  "clarified_pivot_audit": {
+    "apparent_top_decile_n": 424,
+    "structural_campus_rollups_n": 152,
+    "structural_campus_share": 0.3584905660377358,
+    "non_campus_top_decile_n": 272,
+    "true_meter_eui_gt_1000_n": 2,
+    "meter_anomaly_500_to_1000_n": 4,
+    "gfa_discrepancy_gt_15pct_n": 42,
+    "non_campus_true_meter_or_gfa_defect_n": 10,
+    "non_campus_true_defect_share_of_non_campus": 0.03676470588235294,
+    "non_campus_true_defect_share_of_all_apparent": 0.02358490566037736,
+    "v1_combined_strict_share": 0.3632075471698113,
+    "combined_structural_plus_meter_gfa_share": 0.38207547169811323
+  }
+}

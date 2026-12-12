@@ -1,0 +1,209 @@
+{
+  "entries": [
+    {
+      "path": "RED_TEAM_REPORT.md",
+      "row_count": null,
+      "sha256": "c70e6acbb1c9276973df2392130c2fbda4292141cc83d9f84006fd83b4552071",
+      "size_bytes": 1917,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "ambiguous_cluster_links.csv",
+      "row_count": null,
+      "sha256": "d34e5dcae6c083f5e7ba03461c9ac486f704ca658cbb9b73e496bad3ddea451a",
+      "size_bytes": 46,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "bin_clusters.parquet",
+      "row_count": 3324,
+      "sha256": "b7e35c211da1855e0e42cb8e811ba72544582c81dea3034af44b892a684bc537",
+      "size_bytes": 118908,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "bin_complaint_yield.parquet",
+      "row_count": 3324,
+      "sha256": "48fb4fc10534068dff79f5f17b8e73593559f3e5c2167136231417a9d98c4584",
+      "size_bytes": 141650,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "bin_statute_counts.parquet",
+      "row_count": 14997,
+      "sha256": "b573e3075965a04a5b1bf5e6ad863b6b76ca219d68f854ff25479444f70f5cba",
+      "size_bytes": 109053,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "blacklisted_addresses.csv",
+      "row_count": null,
+      "sha256": "91d4f65763e76cbca84f9627e398ae0e34552c1f2c8260a88ccdef5f6cb11ef8",
+      "size_bytes": 16656,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "building_id_bin_conflicts.csv",
+      "row_count": null,
+      "sha256": "51277dc0074661785c30ddc72d09e4a246b6deab21677eacb58fe619e94f4503",
+      "size_bytes": 4647,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "campus_profile.csv",
+      "row_count": null,
+      "sha256": "09e39a4c8965d3f8bd5196d9f97b3120983709b7bdb8b0c7d586b85d9497f120",
+      "size_bytes": 313,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "cbl_nonfilers_bronx.parquet",
+      "row_count": 2434,
+      "sha256": "3e4b904086cae2aed0c9b5b8c6f16167a15945b3368d9b3793fd6ab0810b8c07",
+      "size_bytes": 37413,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "cbl_schema_inspect.json",
+      "row_count": null,
+      "sha256": "3eb1e9e1a8a59989534e869a6a80d7d114d7c3b3cb48f15c617e8c7f232a4781",
+      "size_bytes": 1552,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "complaint_status_matrix.csv",
+      "row_count": null,
+      "sha256": "6f8d332ee0ad2b8f1eea92f7ed55c8b0855b2face1daca2a4dad2052b79bf661",
+      "size_bytes": 25011,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "duplicate_bin_forensics.csv",
+      "row_count": null,
+      "sha256": "e23581d6082942e57e30eb9c06c1c9ab34d7f3af6e56be988da044938204e727",
+      "size_bytes": 27023,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "gold_set_150_key_sealed.csv",
+      "row_count": null,
+      "sha256": "741c2fc5b4077a4a6ecad88d63cd293a8d7382d51e35422a7a42404ef992b9a8",
+      "size_bytes": 11218,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "gold_set_150_unlabeled.csv",
+      "row_count": null,
+      "sha256": "a7b902a75f16fab2610b1752b84c4181009df9d61e14487aa50ac80634114686",
+      "size_bytes": 40386,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt1_selection.json",
+      "row_count": null,
+      "sha256": "f05990f280088f2e3965260ee14d76461e22c12e66e5f91b4d862be9fe1d1bc3",
+      "size_bytes": 17929,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt1_selection.md",
+      "row_count": null,
+      "sha256": "1aa87d7124000ecd0859357ee452c13fae007a84c7d01e71888df3633e492713",
+      "size_bytes": 1773,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt2_portfolio_glm.json",
+      "row_count": null,
+      "sha256": "44a95c68fdecd5cd85a42b6c31902b0adb085fe74974d4e3e0ddeabc74147ec6",
+      "size_bytes": 5615,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt2_portfolio_glm.md",
+      "row_count": null,
+      "sha256": "c6ce0a900085c63c78faf87c2707aa6976db2e8b803645f7349333e304af0a5c",
+      "size_bytes": 927,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt3_building_physics.parquet",
+      "row_count": 3324,
+      "sha256": "6a242ba56253702724bd4ab43c1599bf79e9f79f097542b94ca64530a02414e7",
+      "size_bytes": 373744,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt3_physics.json",
+      "row_count": null,
+      "sha256": "81ba9c0ee103b23e18152abf00bb45e674394355aab022c0e7be304c2735fdd0",
+      "size_bytes": 23651,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "rt3_physics.md",
+      "row_count": null,
+      "sha256": "2ad24fe90d7ea8bd7bcad1386386912f3ff2a615899fe979d1cbb56f542dce2c",
+      "size_bytes": 2312,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "statute_classification_summary.csv",
+      "row_count": null,
+      "sha256": "a4c2a3ea1478685f282ac5ea50638edf2b4f75f2b3db789d814337664ec78587",
+      "size_bytes": 330,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "v1_mysteries.json",
+      "row_count": null,
+      "sha256": "c6fa7849f178f19dd0914b69080dfc5d8d199ee677a7e82465fc0f422fef34d5",
+      "size_bytes": 3873,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    },
+    {
+      "path": "v1_mysteries.md",
+      "row_count": null,
+      "sha256": "d5bf8e5e7c0fad5a2a0002caf2f7f5b81e20ca29a37f2134444051871c5fdc80",
+      "size_bytes": 2003,
+      "source": "v2_red_team_pipeline",
+      "utc_timestamp": "2026-12-12T01:20:22Z"
+    }
+  ],
+  "generated_utc": "2026-12-12T01:20:22Z",
+  "run_metadata": {
+    "git_branch": "feat/v2-red-team",
+    "git_commit": "a1a6d375204f0bb5f369beee7066c78025f02d5c",
+    "red_team_protocol_sha256": "26a2a426ed1c755dfe4a4568bccae501a1366b08b3040243e87858d394768f8d",
+    "snapshot_sha256": "5063b0b8d410cd65c3dfc8e65e3498c54c8e13aa142e5e437bf2edf300f07c29",
+    "v1_out_manifest_sha256": "af4b33561b71e46f2b6e4d64043223766af88fd4f57ade05efb5b6d496097811",
+    "v1_raw_manifest_sha256": "13e849c163aa2e21f3a662d958db902456ff92479983b68c406447198b9a26ed",
+    "v1_tag_commit": "a1a6d375204f0bb5f369beee7066c78025f02d5c"
+  },
+  "schema_version": "1.0",
+  "spec_path": "EXPERIMENT_SPEC.md",
+  "spec_sha256": "465321f3dfb76d8ca588cd3326b75b73961d22086f275e8e50f29a7aa55a8f5d"
+}
