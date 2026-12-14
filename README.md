@@ -1,6 +1,8 @@
 # NYC Energy-Waste vs. Housing-Hazard Audit
 
-**The buildings most likely to hurt tenants are the ones that refuse to file energy paperwork.** Across New York City, pre-1940 multifamily buildings that are legally required to file Local Law 84 energy benchmarking — and don't — carry **2.75x the rate of immediately hazardous (HPD Class C) violations per apartment** as median filers. Among buildings that do file, high heating-energy waste is a public marker of owner capital starvation: it tracks collapsing plaster, pests, broken doors, and lead — not just boiler failures.
+> **Reporter package:** [One-page briefing (`BRIEFING.md`)](BRIEFING.md) | [Per-borough building CSVs (`reporter/`)](reporter/)
+
+**Across New York City's powered boroughs, delinquent pre-1940 non-filers carry roughly 2x to 4x the rate of immediately hazardous (HPD Class C) violations per apartment as median filers** (**Manhattan 3.39x**, **Brooklyn 1.93x**, **Queens 4.20x**; Bronx discovery reference **2.60x**). Among buildings that do file Local Law 84 energy benchmarking, high heating-energy use is an observational marker associated with broader building-decay hazards — collapsing plaster, pests, broken doors, and lead, not just boiler failures — though within-owner fixed effects erase the association in Bronx, Manhattan, and Queens while a modest residual building-level effect persists in Brooklyn (association, not causation).
 
 Pre-registered, red-teamed, and replicated out-of-sample. Bronx was the discovery borough; Manhattan, Brooklyn, Queens, and Staten Island were untouched holdouts run with frozen code.
 
@@ -8,10 +10,10 @@ Pre-registered, red-teamed, and replicated out-of-sample. Bronx was the discover
 
 | Hypothesis | Verdict | Result |
 |---|---|---|
-| **H1** Non-filers carry the highest hazard | **PASS** | Truly delinquent pre-1940 non-filers vs. median filers: Manhattan 3.39x, Brooklyn 1.93x, Queens 4.20x, pooled holdout 2.75x ($p = 1.3 \times 10^{-20}$) |
+| **H1** Non-filers carry the highest hazard | **PASS** | Truly delinquent pre-1940 non-filers vs. median filers: Manhattan 3.39x ($p = 2.25 \times 10^{-14}$), Brooklyn 1.93x ($p = 1.66 \times 10^{-6}$), Queens 4.20x ($p = 0.00054$); Bronx discovery reference 2.60x ($p = 3.73 \times 10^{-11}$) |
 | **H2** Thermal waste marks owner capital distress | **MIXED** | Within-owner fixed effects erase the association in Bronx, Manhattan, and Queens; a modest residual building-level effect survives in Brooklyn |
-| **H3** Campus buildings invert the pattern | **RETRACTED** | Retracted before holdout ingestion: the apparent reversal was NYCHA/public housing sitting outside HPD enforcement jurisdiction (Bronx: 0.016 Class C/unit vs. 0.165 private rental; holdout NYCHA: 0.012) |
-| **H4** Electric use is null; thermal predicts broad decay | **PASS** | Whole-building electric EUI shows no positive hazard signal (pooled 0.48x); thermal EUI predicts plaster/ceiling, pest, and door hazards in every powered borough |
+| **H3** Campus buildings invert the pattern | **RETRACTED** | Retracted before holdout ingestion: the apparent reversal was NYCHA/public housing sitting outside HPD enforcement jurisdiction (Bronx: 0.016 Class C/unit vs. 0.165 private rental; holdouts: Manhattan 0.0164, Brooklyn 0.0106, Queens 0.0043, Staten Island 0.0076) |
+| **H4** Electric use is null; thermal predicts broad decay | **PASS** | Whole-building electric EUI shows no positive hazard signal in any powered borough (Manhattan 0.70x, Brooklyn 0.42x, Queens 1.62x null at $p = 0.088$); thermal EUI predicts plaster/ceiling, pest, and door hazards in every powered borough |
 
 Staten Island was pre-registered as underpowered (11 pre-1940 filers) and excluded from falsification counts; its numbers are reported in full.
 
@@ -21,8 +23,8 @@ Deterministic Python/DuckDB pipeline with zero LLM calls in ingestion, joins, or
 
 ## What this means
 
-- **Enforcement:** DOB already knows which pre-1940 buildings refuse to file LL84. Routing that delinquency list to HPD as a proactive inspection trigger flags some of the city's highest-hazard buildings without waiting for tenant 311 complaints.
-- **Oversight:** The signal lives at the owner-portfolio level. Retrofit and habitability enforcement that follows the owner, not the individual building, matches where the capital decisions are made.
+- **Enforcement:** Public DOB Covered Buildings List and LL84 filing records identify delinquent pre-1940 non-filers that carry substantially higher open HPD Class C violation rates in every powered borough — an observable administrative risk signal independent of tenant 311 complaints (association, not causation).
+- **Oversight:** The thermal-EUI association largely operates at the owner-portfolio level in Bronx, Manhattan, and Queens (where within-owner fixed effects erase it), while a modest residual building-level thermal effect survives in Brooklyn.
 - **Data quality:** Over a third of the apparent worst energy performers are campus/multi-building reporting structures, not single buildings; naive per-building joins manufacture findings. Jurisdiction (NYCHA) and reporting structure must be stratified before any citywide claim.
 
 ## Reproduce
